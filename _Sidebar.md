@@ -1,5 +1,7 @@
 # Riskium
 
+Documentation **0.4.0** · Model **0.3.1**
+
 - [Home](Home)
 - [Scope](Scope)
 - [Overview](Overview)
