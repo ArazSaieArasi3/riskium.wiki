@@ -24,10 +24,11 @@ Heterogeneous real-world referents are optional boundaries. A vulnerability mode
 
 ## Current limits
 
-The native exchange now has official schema and SDK interoperability checks, preserved source fields and explicit generalization-set decisions. See the [native review](https://github.com/ArazSaieArasi3/riskium/blob/main/evaluation/native-model-review.md) for its scope and legacy-tool limitations. A [bounded OWL mapping](https://github.com/ArazSaieArasi3/riskium/blob/8afe169968b5c1396c02834dbc499af691b894b4/evaluation/owl-mapping-review.md) and scoped HermiT/SHACL modules have executed. Complete semantic verification and independent semantic review remain open; the engineering evidence retains its documented scope.
+The native exchange now has official schema and SDK interoperability checks, preserved source fields and explicit generalization-set decisions. See the [native review](https://github.com/ArazSaieArasi3/riskium/blob/main/evaluation/native-model-review.md) for its scope and legacy-tool limitations. A [bounded OWL mapping](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/evaluation/owl-mapping-review.md) and scoped HermiT/SHACL modules have executed. Complete semantic verification and independent semantic review remain open; the engineering evidence retains its documented scope.
+
 
 ---
 
-[Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Decisions.html) · [WIDOCO](https://arazsaiearasi3.github.io/riskium/current/widoco/index-en.html) · [OWL explorer](https://arazsaiearasi3.github.io/riskium/current/explore/index.html) · [Published v0.3.1](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.1).
+Documentation **0.4.0** · Model **0.3.1** · [Published source v0.3.4](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.4) · [Target v0.3.5](https://github.com/ArazSaieArasi3/riskium/issues/51) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Decisions.html).
 
-Explanatory source: [docs/modeling-decisions.md](https://github.com/ArazSaieArasi3/riskium/blob/main/docs/modeling-decisions.md). Source SHA-256: `c5b760e9b2f5620e8cd2662026b89e98e00843dcc26e0dc1b401256f39cb76a0`. This current explanation and later development evidence are separate from the immutable v0.3.1 source assets.
+Reviewed explanatory source: [documentation/0.4.0/guides/Decisions.md](https://github.com/ArazSaieArasi3/riskium/blob/2c4b0c46f22c90a3a5782e7c918e79f791aa4816/documentation/0.4.0/guides/Decisions.md). Source SHA-256: `e84534e23df1602392b470bee9c6bc919138f359c25ffe545457ce6775a542c3`. Actual channel/source closure: [#55](https://github.com/ArazSaieArasi3/riskium/issues/55).
