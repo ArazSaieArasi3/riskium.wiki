@@ -14,10 +14,11 @@ Riskium models risk-related knowledge, documentary history, assessment informati
 
 Three heterogeneous phenomenon notions remain optional boundaries rather than typed core classes. The external object anchor supplies a boundary for bearer references; external kinds retain their own identity criteria.
 
-See the [model](https://github.com/ArazSaieArasi3/riskium/blob/8afe169968b5c1396c02834dbc499af691b894b4/ontology/riskium-model.json), [requirements](Requirements) and [interpretation constraints](https://github.com/ArazSaieArasi3/riskium/blob/8afe169968b5c1396c02834dbc499af691b894b4/ontology/riskium-model.json).
+See the [model](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/ontology/riskium-model.json), [requirements](Requirements) and [interpretation constraints](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/ontology/riskium-model.json).
+
 
 ---
 
-[Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Overview.html) · [WIDOCO](https://arazsaiearasi3.github.io/riskium/current/widoco/index-en.html) · [OWL explorer](https://arazsaiearasi3.github.io/riskium/current/explore/index.html) · [Published v0.3.1](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.1).
+Documentation **0.4.0** · Model **0.3.1** · [Published source v0.3.4](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.4) · [Target v0.3.5](https://github.com/ArazSaieArasi3/riskium/issues/51) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Overview.html).
 
-Explanatory source: [docs/overview.md](https://github.com/ArazSaieArasi3/riskium/blob/main/docs/overview.md). Source SHA-256: `def7d12867cc66f190b08ae499e809f3598723f25844847207f2e3753d16b856`. This current explanation and later development evidence are separate from the immutable v0.3.1 source assets.
+Reviewed explanatory source: [documentation/0.4.0/guides/Overview.md](https://github.com/ArazSaieArasi3/riskium/blob/2c4b0c46f22c90a3a5782e7c918e79f791aa4816/documentation/0.4.0/guides/Overview.md). Source SHA-256: `aadd840e932765f437d101bc41f36ca92d40ce39f8f85fe15f5c7ceec31ea700`. Actual channel/source closure: [#55](https://github.com/ArazSaieArasi3/riskium/issues/55).
