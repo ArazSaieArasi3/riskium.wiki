@@ -1,5 +1,7 @@
 # Scope and limitations
 
+Assessment selection is a **v0.3.6 development feature**, not part of the published v0.3.5 source. Choosing a version records an application decision, not its validity or comparability. The six qualitative reader criteria and actual successor Wiki/Pages readback remain pending; a local source review alone does not establish that the public reading paths have changed.
+
 Riskium's published **[v0.3.5 package](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5)** supports a bounded conceptual model and selected formal, data and software checks. Successful software tests, source agreement and readable documentation do not establish whole-model semantic correctness or operational readiness.
 
 ## Semantic and implementation limits
@@ -18,15 +20,15 @@ The approved manuscript **7.0.8** has been checked against its actual Word/PDF b
 
 ## Documentation and future work
 
-Documentation **0.4.1** updates status and reading paths for the existing release. Four frozen snapshots and all prior source-release assets remain unchanged. Current Wiki and Pages are maintained conveniences; cite an exact release or commit for reproducibility.
+Documentation **0.4.2** updates status and reading paths for the existing release. Four frozen snapshots and all prior source-release assets remain unchanged. Current Wiki and Pages are maintained conveniences; cite an exact release or commit for reproducibility.
 
 Research/submission readiness still needs adequate source and related-work evidence, supported cases and independent scrutiny, a final manuscript/reproduction package, and venue/coauthor decisions. [The work plan](Work-Plan) explains these priorities without assigning a submission date.
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Limitations.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Limitations.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Limitations.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Limitations.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `f0e9c6d76eb5dd95af24a15453a92a1bfaef7c199ca3ffd228cb6efdcf055475`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
+Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `7e46f92642a66b6ea2d176d924c31bac92d78aeccc09ae9b28fa8a20d04c88cb`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
 
 </details>
