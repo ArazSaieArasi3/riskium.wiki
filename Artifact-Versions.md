@@ -1,35 +1,32 @@
 # Versions and artifact roles
 
-The latest published source remains **v0.3.5**. The next **v0.3.6** source is an unreleased development candidate with SQL **0.8.0 / schema 9**. Documentation **0.4.2** explains the published baseline and the separate candidate. Source publication is tracked in [#61](https://github.com/ArazSaieArasi3/riskium/issues/61). The native model stays **0.3.1**, and the approved article remains **7.0.8**.
-
-Riskium versions several artifacts separately. Source release **v0.3.5** packages the research and engineering files; it does not mean that the ontology or paper has that version.
+**[v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6) is the published source distribution.** It selects SQL **0.8.0 / schema 9**, current consistency **0.4.0** and the reviewed **0.4.2** reader checkpoint. Maintained documentation **0.4.3** updates the explanation after publication. Source, model, documentation and manuscript versions describe different artifacts.
 
 | Artifact | Version | Role |
 | --- | --- | --- |
-| Published source distribution | **v0.3.5** | 29 selected components and six independently verified assets |
-| Native conceptual model / exchange / bounded OWL | **0.3.1** | Unchanged semantic source and its bounded representations |
+| Published source distribution | **v0.3.6** | 30 selected components and six independently verified assets |
+| Native conceptual model / exchange / bounded OWL | **0.3.1** | Unchanged semantic source and bounded representations |
 | Ontology requirements (ORSD) | **0.4.3** | Original definitions, priorities and acceptance populations |
-| Original relational requirements (DRSD) | **0.1.0** | Original database requirements; later profiles add explicit supplements |
-| Public SQL profiles | **0.1.0–0.7.0** | Additive database profiles, through migration 8 |
-| Current consistency | **0.3.0** | 450 accounting routes and 39 declared current claim routes |
-| Released documentation baseline | **0.4.0** | The explanatory sources included in the immutable v0.3.5 package |
-| Maintained documentation | **0.4.2** | Published baseline plus explicit assessment-selection candidate, examples and evidence limits |
-| Candidate SQL and consistency | **0.8.0 / schema 9; 0.4.0** | Unreleased assessment selection and 460 accounted routes |
-| Approved manuscript | **7.0.8** | Checked Word/PDF baseline; later SQL executions are not silently added to its claims |
+| Original relational requirements (DRSD) | **0.1.0** | Original requirements; later profiles have explicit supplements |
+| Public SQL profiles | **0.1.0–0.8.0** | Additive profiles through schema 9; whole-assessment selection is 0.8.0 |
+| Current consistency | **0.4.0** | 460 accounted routes and 49 scoped current claim routes |
+| Reader checkpoint selected in v0.3.6 | **0.4.2** | The release retains its R4 prepublication wording as a dated source |
+| Maintained Wiki/Pages explanation | **0.4.3** | Shared guides, current published status, reading paths and evidence links |
+| Approved manuscript | **7.0.8** | Checked baseline; later engineering is not silently added to its claims |
 
 ## Current views and frozen history
 
-Wiki and `/current/` are maintained reading surfaces. They point to exact semantic/evidence sources and the published release. For scholarly reproduction, use an immutable source tag or commit rather than assuming the current page will always retain the same wording.
+Wiki and `/current/` are maintained reading surfaces. They point to governed sources and exact publication evidence. Cite a specific source tag or commit for reproduction rather than assuming a current page will always retain the same wording. The release's `artifact-versions.json` binds 780 selected source files and 74 dependency edges; all 687 selected v0.3.5 hashes were preserved. Source-file accounting is not semantic validation.
 
-The [version index](https://arazsaiearasi3.github.io/riskium/versions/index.html) exposes four frozen documentation snapshots. They preserve their original content and version labels. Earlier 0.3.0 and 0.4.0 documentation source namespaces also remain intact. A historical statement that work was pending describes its own checkpoint.
+The [version index](https://arazsaiearasi3.github.io/riskium/versions/index.html) retains four frozen documentation snapshots. The old 0.4.1 repository landing and 0.4.2 guide namespaces also remain available. Their statements about a pending release describe their own checkpoints, not the current release state.
 
-There are twelve published source releases: seven development prereleases and five stable distributions. The latest is [v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5); its [publication record](https://github.com/ArazSaieArasi3/riskium/issues/59) verifies preservation of all eleven earlier releases. [Publication](Publication) explains downloads and citation. The selected next distribution is **v0.3.6**, covering context-qualified assessment selection; its publication remains pending [#61](https://github.com/ArazSaieArasi3/riskium/issues/61).
+At this maintenance checkpoint there are **thirteen published source releases**: seven development prereleases and six stable source distributions. The [v0.3.6 completion record](https://github.com/ArazSaieArasi3/riskium/issues/61#issuecomment-6507087968) verifies all six public downloads, the exact tag/Latest source and twelve prior inventories. Documentation 0.4.3 is not a fourteenth source release. The next **proposed** source distribution is v0.3.7; its declaration, implementation and publication gates remain [planned work](Work-Plan).
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Artifact-Versions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Artifact-Versions.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Artifact-Versions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Artifact-Versions.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `ffe4206676eace09ba4832c7761b35025e0d2242c24678c8ad311fb6bef9fe58`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `e069f3aaa3f7bd5248479a717f91c2557010c812849f0031d9064f6618a00d49`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
