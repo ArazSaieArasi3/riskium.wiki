@@ -2,7 +2,7 @@
 
 The source register distinguishes **eleven selected sources and thirteen inspected-portion interpretation rows** by edition, inspected portion, correspondence, divergence and access limits. Standards supply selected semantic anchors; the register does not establish a comprehensive normative crosswalk, compliance or an exhaustive literature search.
 
-[Full unchanged source register](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/references/README.md) · [machine-readable corpus](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/references/corpus.json) · [source review report](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/references/report.json). Historical follow-up links in the full register retain their dates. Normative/prior-art work, broader case/source adequacy and independent semantic adjudication remain open; [the work plan](Work-Plan) links their current tracking records.
+[Full unchanged source register](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/references/README.md) · [machine-readable corpus](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/references/corpus.json) · [source review report](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/references/report.json). Historical follow-up links in the full register retain their dates. Normative/prior-art work, broader case/source adequacy and independent semantic adjudication remain open; [the work plan](Work-Plan) links their current tracking records.
 
 ## Read the evidence at its declared strength
 
@@ -13,8 +13,8 @@ Related-work comparisons describe inspected contributions and unassessed documen
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/References.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/References.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/References.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/References.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `03304b523d0d1732c6c2ce311b1ff8c309364022adf096b51ef2a50bee22a94b`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `8c8a3e684a0668c14d10d6b2f58cb1c99a7b1cd2c70b06e82c7c70958f381e47`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
