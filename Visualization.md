@@ -25,8 +25,8 @@ The [text explorer](https://arazsaiearasi3.github.io/riskium/current/explore/ind
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Visualization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Visualization.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Visualization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Visualization.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `791010a7e15187915a3b6adfecc81049dda9d6366beab67bc49121f8afb65530`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `791010a7e15187915a3b6adfecc81049dda9d6366beab67bc49121f8afb65530`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
