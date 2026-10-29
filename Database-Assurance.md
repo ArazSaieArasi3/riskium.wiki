@@ -12,6 +12,14 @@ The current public SQLite implementation is a sequence of additive, separately v
 | 0.6.0, migration 7 | Qualified EvidenceReference and contextual EvidenceItem graphs | [62 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/qualified-evidence/report.json) |
 | 0.7.0, migration 8 | C065 correction, documentary SELECT/WITHDRAW/CLEAR and exact as-of retrieval | [43 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/evidence-lifecycle/report.json) |
 
+## Assessment selection in development
+
+The proposed **0.8.0 / migration 9** profile lets an application explicitly choose one *issued assessment version* for a named decision context. A later correction creates another version; it does not choose that version. A choice returns the original assessment and **all results owned by that version**, including their source and interpretation pins. It does not combine scores from different versions.
+
+For example, context X chooses A-v1, then A-v2; context Y independently chooses A-v3. At ledger sequence 1, asking for X returns A-v1. After X withdraws A-v2, X reports **WITHDRAWN** without falling back to A-v1, while Y still returns A-v3. The query needs an explicit as-of ledger sequence; an unknown assessment is an error, while a known assessment without a decision reports **NO_SELECTION**. An added correction does not change these choices.
+
+The decision context is application metadata, distinct from the assessment's native context. SELECT, WITHDRAW and CLEAR are documentary operations, not a claim that a version is true, comparable or approved. The internal [Python API and exact example](https://github.com/ArazSaieArasi3/riskium/blob/12fb2011801fe47f3245f3f7367952bc0e749448/implementation/relational/0.8.0/README.md) and [44 synthetic control outcomes](https://github.com/ArazSaieArasi3/riskium/blob/12fb2011801fe47f3245f3f7367952bc0e749448/evaluation/relational/assessment-selection/report.json) belong to the development source. [Traceability](Traceability) distinguishes their scope from the released component and approved paper.
+
 ## What the internal API does
 
 API here means internal Python functions, with SQL constraints and audited transactions. No HTTP service is deployed. In 0.7.0, callers explicitly declare correction edges and context-specific decisions. New issuance does not select a version. Withdrawal preserves history and does not silently choose a replacement; CLEAR removes a selection without undoing a withdrawal. Retrieval requires an explicit ledger boundary.
@@ -27,8 +35,8 @@ All 306 native IDs retain current dispositions. **236 are deferred**, with fourt
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Database-Assurance.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Database-Assurance.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Database-Assurance.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Database-Assurance.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `6190f844a3581183c5d7d03418ba1ecff4b7f900099211af4f01ba7b61209514`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
+Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `e583290192fa07b7d5fb70eb7bd983087f06daff17bc3748040b49404120da10`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
 
 </details>
