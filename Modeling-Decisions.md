@@ -24,11 +24,13 @@ Heterogeneous real-world referents are optional boundaries. A vulnerability mode
 
 ## Current limits
 
-The native exchange now has official schema and SDK interoperability checks, preserved source fields and explicit generalization-set decisions. See the [native review](https://github.com/ArazSaieArasi3/riskium/blob/main/evaluation/native-model-review.md) for its scope and legacy-tool limitations. A [bounded OWL mapping](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/evaluation/owl-mapping-review.md) and scoped HermiT/SHACL modules have executed. Complete semantic verification and independent semantic review remain open; the engineering evidence retains its documented scope.
+The native exchange now has official schema and SDK interoperability checks, preserved source fields and explicit generalization-set decisions. See the [native review](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/native-model-review.md) for its scope and legacy-tool limitations. A [bounded OWL mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/owl-mapping-review.md) and scoped HermiT/SHACL modules have executed. Complete semantic verification and independent semantic review remain open; the engineering evidence retains its documented scope.
 
+<details>
+<summary>Sources and publication record</summary>
 
----
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Decisions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Decisions.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Documentation **0.4.0** · Model **0.3.1** · [Published source v0.3.4](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.4) · [Target v0.3.5](https://github.com/ArazSaieArasi3/riskium/issues/51) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Decisions.html).
+Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `89d8b3f842fc23880985d3192370fb784b223103254572135f84d551c60b39b6`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
 
-Reviewed explanatory source: [documentation/0.4.0/guides/Decisions.md](https://github.com/ArazSaieArasi3/riskium/blob/2c4b0c46f22c90a3a5782e7c918e79f791aa4816/documentation/0.4.0/guides/Decisions.md). Source SHA-256: `e84534e23df1602392b470bee9c6bc919138f359c25ffe545457ce6775a542c3`. Actual channel/source closure: [#55](https://github.com/ArazSaieArasi3/riskium/issues/55).
+</details>
