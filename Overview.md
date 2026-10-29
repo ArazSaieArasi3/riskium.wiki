@@ -1,24 +1,28 @@
-# Purpose and scope
+# Problem, approach and contribution
 
-Risk knowledge often mixes a subject under analysis with the records, possible scenarios, numeric results and evidence describing it. Riskium makes those distinctions explicit so that information can be stored, interpreted and compared under declared conditions.
+Risk records can mix the subject being monitored with descriptions, possible scenarios, scores and source documents. Riskium makes their different identity and interpretation roles explicit. A continuing RiskCase can have several entries and scenarios; a scenario specification is different from an actual occurrence.
 
-A RiskCase is the identifiable subject of analysis and tracking. Several entries can record the same case, and several scenarios can concern it. An entry, a scenario specification and an actual occurrence are different entities. A description of a possible event is not evidence that it occurred.
+## What the model contributes
 
-The model also separates an information artifact, an issued version and its expressed content. A correction can supersede an issued version without rewriting the historical payload. Assessment results carry their method, scale, dimension, basis, context and time where required by their use.
+The conceptual model separates cases, records, information artifacts and issued versions. Assessment information carries the method, scale, dimension, basis, context and time needed to interpret a result. Responsibility information does not by itself establish a real mandate, and administrative closure does not establish that a risk ceased.
 
-Recorded responsibility does not by itself establish a real mandate. Administrative closure does not establish risk cessation. A reported score need not be a reproducible computation. These distinctions matter whenever incomplete or conflicting information is retained.
+These distinctions support traceable interpretation of incomplete or conflicting information. They do not establish predictive accuracy, risk reduction, regulatory compliance or production readiness. [Scope](Scope) states the boundaries, and [modeling decisions](Modeling-Decisions) explains the rationale.
 
-## Scope boundaries
+## How the artifacts fit together
 
-Riskium models risk-related knowledge, documentary history, assessment information, policy statements, responsibility information and evidence. It does not prescribe a complete management lifecycle, organizational committee structure or certification framework. It does not establish predictive accuracy, risk reduction or production readiness.
+The [conceptual source](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json) defines the design. A native OntoUML exchange preserves the source and records explicit generalization-set decisions. The bounded OWL export represents selected formal commitments; SHACL profiles and database checks address separate explicit-data and history tasks.
 
-Three heterogeneous phenomenon notions remain optional boundaries rather than typed core classes. The external object anchor supplies a boundary for bearer references; external kinds retain their own identity criteria.
+Use the [formal-method guide](Formalization) to understand those assumptions, then [evaluation](Evaluation) to inspect actual results and their populations. [Traceability](Traceability) connects requirements and claims to source and evidence. The [source register](References) records inspected comparisons and remaining related-work limits; it does not establish universal novelty or superiority.
 
-See the [model](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/ontology/riskium-model.json), [requirements](Requirements) and [interpretation constraints](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/ontology/riskium-model.json).
+## Where to continue
 
+For a concrete inspection task, read [using the model](Using-the-Model). For a review, continue through [evaluation](Evaluation), [limitations](Limitations), [reproduction](Reproduce) and the [exact published release](Publication).
 
----
+<details>
+<summary>Sources and publication record</summary>
 
-Documentation **0.4.0** · Model **0.3.1** · [Published source v0.3.4](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.4) · [Target v0.3.5](https://github.com/ArazSaieArasi3/riskium/issues/51) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Overview.html).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Overview.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Overview.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Reviewed explanatory source: [documentation/0.4.0/guides/Overview.md](https://github.com/ArazSaieArasi3/riskium/blob/2c4b0c46f22c90a3a5782e7c918e79f791aa4816/documentation/0.4.0/guides/Overview.md). Source SHA-256: `aadd840e932765f437d101bc41f36ca92d40ce39f8f85fe15f5c7ceec31ea700`. Actual channel/source closure: [#55](https://github.com/ArazSaieArasi3/riskium/issues/55).
+Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `8858527854cb13b2e18c7916c9b0065c9f412bd399bf9697409545250472e11b`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
+
+</details>
