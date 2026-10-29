@@ -1,36 +1,50 @@
-# Current work and release plan
+# Development and research priorities
 
-Published stable source is **v0.3.4** at cc02e45749995b8710802822ae709d49e0a83993. The target is **v0.3.5**, owned by [#51](https://github.com/ArazSaieArasi3/riskium/issues/51). Model 0.3.1, ORSD 0.4.3, original DRSD 0.1.0 and approved manuscript 7.0.8 remain unchanged.
+**[v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5) is published.** Its completed scope is evidence-reference lifecycle behavior and current artifact traceability, with model 0.3.1, ORSD 0.4.3, original DRSD 0.1.0 and approved manuscript 7.0.8 unchanged. Documentation 0.4.1 maintains the explanation of that release.
 
-## Completed source checkpoints
+## What the release added
 
-| Work | Result | Tracking |
+| Completed result | What it enables |
+| --- | --- |
+| Evidence-reference lifecycle 0.7.0 | Explicit documentary correction, selection, withdrawal, clearing and as-of retrieval; 43 fixed controls |
+| Current consistency 0.3.0 | Routes from requirements and source IDs to implementations, evidence, limits and paper dispositions |
+| Selected and verified source package | 29 compatible components, six public assets and preserved prior release history |
+| Shared documentation baseline | Common explanatory guides for native Wiki and Pages, alongside generated references |
+
+These are bounded engineering results. The [evaluation guide](Evaluation) explains what they do and do not support.
+
+## Documentation maintenance
+
+The maintained view aligns the released status, reader paths and common Wiki/Pages explanation. Its editorial, rendered and actual-channel verification is recorded separately from source publication; the tracking links below lead to that evidence.
+
+## What comes next
+
+| Priority | Required outcome | How it will be obtained |
 | --- | --- | --- |
-| v0.3.4 source publication | 28 components, six independently verified assets; all earlier inventories preserved | #45/#50 |
-| Lifecycle declaration | Nine ELC requirements and 43 literal expectations committed before implementation | #52 |
-| Lifecycle implementation 0.7.0 | Migration 8, internal Python API, 43 fixed controls and 20 focused regressions | #53 |
-| Current consistency 0.3.0 | 450 routes, 39 declared current claims, 306 native dispositions and actual 7.0.8 paper readback | #54 |
+| Define the next development package | One bounded problem, declared requirements, expected outcomes and acceptance limits | Review the open semantic/application work, choose scope, then commit fixed expectations before implementation |
+| Strengthen research evidence | Adequate sources and supported case claims, with actual independent scrutiny | Close the relevant source/case gaps and collect real independent assessments |
+| Prepare a conference submission | Venue-specific manuscript and reproducibility package with author approval | Choose venue/track, resolve retained-claim evidence, reproduce the final paper package and obtain coauthor approval |
 
-The #54 exact-source candidate passed 409 full software tests and ten hosted workflows. These dated source results do not replace checks after final component selection. The 450 routes are accounting, not 450 scientific tests or full original acceptance.
+The next source-release number, scope and deadline have not been fixed. A clean documentation surface does not establish a submission-ready paper or a submission date.
 
-## Ordered next work
+## Remaining scope
 
-| Order | Required result | Tracking |
-| --- | --- | --- |
-| Current documentation | Documentation 0.4.0, reconciled guide bodies, native Wiki Git and actual served Pages readback; all frozen snapshots preserved | #55 / R5 |
-| Final selection | Compatible exact component/dependency/hash matrix, affected R3/R4 replay and current-channel proof at the selected source | #51 / R6 |
-| Freeze and publish | Clean exact-source checks, only new v0.3.5 tag/six assets, independent download, Latest and all prior inventories verified | #51 / R6 |
-| Research, in parallel | Actual source/related-work adequacy, case evidence, independent semantic scrutiny and final venue/manuscript/coauthor decisions | #37/#13/#23 and submission gates |
+All 306 native IDs are accounted for, but 236 mappings remain deferred and fourteen source/scenario/evidence routes are partial. Broader native assertion semantics, reinstatement, rules/formulas, workflow, PostgreSQL/private migration and operational acceptance remain open. All eleven organizational case admissions remain withheld, and independent semantic ratings remain zero. [Limitations](Limitations) and [traceability](Traceability) keep these boundaries visible.
 
-Current source/accounting checks are distinct from live publication; #55 records the exact deployed source and actual Wiki/HTTP comparisons. v0.3.5 remains unreleased until R6 is executed.
+<details>
+<summary>Tracking and completed release records</summary>
 
-## Broader tasks remain visible
+The release plan is [#51](https://github.com/ArazSaieArasi3/riskium/issues/51). Declaration, implementation, consistency, documentation, selection, packaging, freeze and publication are recorded in [#52](https://github.com/ArazSaieArasi3/riskium/issues/52), [#53](https://github.com/ArazSaieArasi3/riskium/issues/53), [#54](https://github.com/ArazSaieArasi3/riskium/issues/54), [#55](https://github.com/ArazSaieArasi3/riskium/issues/55), [#56](https://github.com/ArazSaieArasi3/riskium/issues/56), [#57](https://github.com/ArazSaieArasi3/riskium/issues/57), [#58](https://github.com/ArazSaieArasi3/riskium/issues/58) and [#59](https://github.com/ArazSaieArasi3/riskium/issues/59). The current documentation transition is [#60](https://github.com/ArazSaieArasi3/riskium/issues/60).
 
-Native assertion semantics, reinstatement and the 236 deferred mappings retain #12/#35. Unimplemented formal/application policies retain #4/#5. Original source and organizational case adequacy retain #13/#37, independent review #23, and deployment/private migration #36. All eleven organizational admissions remain WITHHELD and independent semantic ratings remain zero. [Submission gates](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/docs/conference-readiness.md) do not require every unrelated deployment task to finish; they do require support for every retained paper claim and the chosen venue/coauthor conditions.
+Broader semantic/mapping work: [#12](https://github.com/ArazSaieArasi3/riskium/issues/12), [#35](https://github.com/ArazSaieArasi3/riskium/issues/35). Formal/application policies: [#4](https://github.com/ArazSaieArasi3/riskium/issues/4), [#5](https://github.com/ArazSaieArasi3/riskium/issues/5). Case/source and related work: [#13](https://github.com/ArazSaieArasi3/riskium/issues/13), [#37](https://github.com/ArazSaieArasi3/riskium/issues/37). Independent review: [#23](https://github.com/ArazSaieArasi3/riskium/issues/23). Deployment/private migration: [#36](https://github.com/ArazSaieArasi3/riskium/issues/36). [Submission criteria](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/docs/conference-readiness.md) remain separate from general deployment completion.
 
+</details>
 
----
+<details>
+<summary>Sources and publication record</summary>
 
-Documentation **0.4.0** · Model **0.3.1** · [Published source v0.3.4](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.4) · [Target v0.3.5](https://github.com/ArazSaieArasi3/riskium/issues/51) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Work-Plan.html).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Work-Plan.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Work-Plan.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Reviewed explanatory source: [documentation/0.4.0/guides/Work-Plan.md](https://github.com/ArazSaieArasi3/riskium/blob/2c4b0c46f22c90a3a5782e7c918e79f791aa4816/documentation/0.4.0/guides/Work-Plan.md). Source SHA-256: `cc937759c29efeb6329009a5e09f00ebf582a2e43a767c9bf34b0da98ea1dfde`. Actual channel/source closure: [#55](https://github.com/ArazSaieArasi3/riskium/issues/55).
+Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `56fdb97ab79083dd440e6a01368306840cbb2c2a97e3f9ddb127b360e03fd993`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
+
+</details>
