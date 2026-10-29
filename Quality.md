@@ -15,11 +15,13 @@ The original synthetic CQ suite has 32 answer cases and eight query mutants; ori
 - [Database assurance](Database-Assurance) separates implemented SQL behavior from supplementary metadata and deferred native meaning.
 - [Work plan](Work-Plan) retains source/related-work, independent-review and deployment tasks.
 
-The [historical quality synthesis](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/evaluation/quality/README.md) remains inspectable at its own dated checkpoint. Original owner/author acceptance concerns the declared bounded release scope and does not substitute for independent review or original MUST completion. No aggregate semantic-correctness percentage is reported.
+The [historical quality synthesis](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/quality/README.md) remains inspectable at its own dated checkpoint. Original owner/author acceptance concerns the declared bounded release scope and does not substitute for independent review or original MUST completion. No aggregate semantic-correctness percentage is reported.
 
+<details>
+<summary>Sources and publication record</summary>
 
----
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Quality.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Quality.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Documentation **0.4.0** · Model **0.3.1** · [Published source v0.3.4](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.4) · [Target v0.3.5](https://github.com/ArazSaieArasi3/riskium/issues/51) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Quality.html).
+Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `af845ecef2a99abd0d6e1a9dab03b6d218e0eaa4360c93135860f2509bbdbb9c`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
 
-Reviewed explanatory source: [documentation/0.4.0/guides/Quality.md](https://github.com/ArazSaieArasi3/riskium/blob/2c4b0c46f22c90a3a5782e7c918e79f791aa4816/documentation/0.4.0/guides/Quality.md). Source SHA-256: `18e1a2f0de00ee8ba3f037a86e04fd53974cd7ecff6b1d315122a16543a8dd64`. Actual channel/source closure: [#55](https://github.com/ArazSaieArasi3/riskium/issues/55).
+</details>
