@@ -2,7 +2,7 @@
 
 The governing ORSD remains **0.4.3** and the original relational requirements remain **0.1.0**. Their original priorities and acceptance criteria are unchanged. The public ledger accounts for twelve RKRS requirements, eight scope statements and eight competency-question contracts. Eleven RKRS requirements are MUST and one is SHOULD; a smaller passing implementation slice does not redefine those priorities.
 
-Read the unchanged [ORSD source](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/requirements/ontology-requirements.md), [original requirement definitions](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/requirements/requirements.json), [relational requirements](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/requirements/relational-requirements.json) and [bounded owner acceptance](https://github.com/ArazSaieArasi3/riskium/blob/ccc89a184a618ccc2c107ccbf27a15232060557e/evaluation/owner-review/accepted-scope.json). These documents retain their dates and original source roles. Historical pending-publication text describes its own checkpoint; v0.3.4 is now published.
+Read the unchanged [ORSD source](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/requirements/ontology-requirements.md), [original requirement definitions](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/requirements/requirements.json), [relational requirements](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/requirements/relational-requirements.json) and [bounded owner acceptance](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/owner-review/accepted-scope.json). These documents retain their dates and original source roles. Historical pending-publication text describes its own checkpoint; v0.3.5 is now published.
 
 ## Derived engineering requirements
 
@@ -15,9 +15,11 @@ Read the unchanged [ORSD source](https://github.com/ArazSaieArasi3/riskium/blob/
 
 Each supplement retains exact source requirements/CQs, native clause boundaries, fixed expectations, code/query and observed results. The ELC contract and 43 expectations were committed before implementation; their declaration-time null/NOT_RUN fields remain unchanged, with actual observations in a separate receipt. These engineering supplements do not complete the original independent source populations or certify whole-model semantics. [Current traceability](Traceability) joins all 27 derived requirements with the unchanged 423-row historical ledger.
 
+<details>
+<summary>Sources and publication record</summary>
 
----
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Requirements.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Requirements.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Documentation **0.4.0** · Model **0.3.1** · [Published source v0.3.4](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.4) · [Target v0.3.5](https://github.com/ArazSaieArasi3/riskium/issues/51) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Requirements.html).
+Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `6d9367d685d63acb9446d140e473da60980c8b092c782782e2ebb7aa6562e2c5`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
 
-Reviewed explanatory source: [documentation/0.4.0/guides/Requirements.md](https://github.com/ArazSaieArasi3/riskium/blob/2c4b0c46f22c90a3a5782e7c918e79f791aa4816/documentation/0.4.0/guides/Requirements.md). Source SHA-256: `3fc50d5964cbc51387931fa736d015a845036918efa240117719ecba9f71cad0`. Actual channel/source closure: [#55](https://github.com/ArazSaieArasi3/riskium/issues/55).
+</details>
