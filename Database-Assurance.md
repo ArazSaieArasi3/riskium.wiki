@@ -1,24 +1,25 @@
 # Database assurance
 
-The current public SQLite implementation is a sequence of additive, separately versioned profiles. It preserves original model identities and declares supplementary application fields explicitly. The [original DRSD](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/requirements/relational-requirements.json) and [earlier assessment assurance](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/docs/relational-assurance.md) retain their original source populations.
+The current public SQLite implementation is a sequence of additive, separately versioned profiles. It preserves original model identities and declares supplementary application fields explicitly. The [original DRSD](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/requirements/relational-requirements.json) and [earlier assessment assurance](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/docs/relational-assurance.md) retain their original source populations.
 
 | Profile | Bounded behavior | Actual evidence |
 | --- | --- | --- |
-| 0.1.0 | Identity, records and issued history | [Source and receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.1.0/README.md) |
-| 0.2.0 | Selected assessment/result mapping | [Assurance](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/assurance.json) |
-| 0.3.0 | Selected assessment corrections | [Correction receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/correction/report.json) |
-| 0.4.0, migration 5 | Version-owned scenarios/source references | [54 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/source-scenario/report.json) |
-| 0.5.0, migration 6 | Explicit same-artifact correction branches | [54 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/source-scenario-lineage/report.json) |
-| 0.6.0, migration 7 | Qualified EvidenceReference and contextual EvidenceItem graphs | [62 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/qualified-evidence/report.json) |
-| 0.7.0, migration 8 | C065 correction, documentary SELECT/WITHDRAW/CLEAR and exact as-of retrieval | [43 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/evidence-lifecycle/report.json) |
+| 0.1.0 | Identity, records and issued history | [Source and receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.1.0/README.md) |
+| 0.2.0 | Selected assessment/result mapping | [Assurance](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/assurance.json) |
+| 0.3.0 | Selected assessment corrections | [Correction receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/correction/report.json) |
+| 0.4.0, migration 5 | Version-owned scenarios/source references | [54 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/source-scenario/report.json) |
+| 0.5.0, migration 6 | Explicit same-artifact correction branches | [54 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/source-scenario-lineage/report.json) |
+| 0.6.0, migration 7 | Qualified EvidenceReference and contextual EvidenceItem graphs | [62 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/qualified-evidence/report.json) |
+| 0.7.0, migration 8 | C065 correction, documentary SELECT/WITHDRAW/CLEAR and exact as-of retrieval | [43 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/evidence-lifecycle/report.json) |
+| 0.8.0, migration 9 | Whole-assessment selection by decision context and ledger boundary | [44 fixed controls](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment-selection/report.json) |
 
-## Assessment selection in development
+## Assessment selection
 
-The proposed **0.8.0 / migration 9** profile lets an application explicitly choose one *issued assessment version* for a named decision context. A later correction creates another version; it does not choose that version. A choice returns the original assessment and **all results owned by that version**, including their source and interpretation pins. It does not combine scores from different versions.
+The released **0.8.0 / migration 9** profile lets an application explicitly choose one *issued assessment version* for a named decision context. A later correction creates another version; it does not choose that version. A choice returns the original assessment and **all results owned by that version**, including their source and interpretation pins. It does not combine scores from different versions.
 
 For example, context X chooses A-v1, then A-v2; context Y independently chooses A-v3. At ledger sequence 1, asking for X returns A-v1. After X withdraws A-v2, X reports **WITHDRAWN** without falling back to A-v1, while Y still returns A-v3. The query needs an explicit as-of ledger sequence; an unknown assessment is an error, while a known assessment without a decision reports **NO_SELECTION**. An added correction does not change these choices.
 
-The decision context is application metadata, distinct from the assessment's native context. SELECT, WITHDRAW and CLEAR are documentary operations, not a claim that a version is true, comparable or approved. The internal [Python API and exact example](https://github.com/ArazSaieArasi3/riskium/blob/12fb2011801fe47f3245f3f7367952bc0e749448/implementation/relational/0.8.0/README.md) and [44 synthetic control outcomes](https://github.com/ArazSaieArasi3/riskium/blob/12fb2011801fe47f3245f3f7367952bc0e749448/evaluation/relational/assessment-selection/report.json) belong to the development source. [Traceability](Traceability) distinguishes their scope from the released component and approved paper.
+The decision context is application metadata, distinct from the assessment's native context. SELECT, WITHDRAW and CLEAR are documentary operations, not a claim that a version is true, comparable or approved. The internal [Python API and exact example](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.8.0/README.md) and [44 synthetic control outcomes](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment-selection/report.json) belong to the exact published v0.3.6 source. Their component READMEs retain their original prepublication checkpoint wording. [Traceability](Traceability) distinguishes their bounded engineering scope from the approved paper claims.
 
 ## What the internal API does
 
@@ -30,13 +31,13 @@ Sources, locators, interpretations, immutable issued payloads and exact item/tar
 
 All 306 native IDs retain current dispositions. **236 are deferred**, with fourteen partial source/scenario/evidence routes. General assertions, reinstatement, unsupported native rules, formulas/workflow, PostgreSQL/private migration, real workloads, recovery objectives, roles and operational acceptance remain open; [the work plan](Work-Plan) links their tracking records. The fixed SQL controls and software regressions do not establish semantic truth, production performance, independent validation or complete native mapping.
 
-[Current accounting](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/evidence-lifecycle/mapping-accounting.json) · [Lifecycle design and dictionary](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.7.0/schema-dictionary.md) · [Work plan](Work-Plan).
+[Current accounting](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/evidence-lifecycle/mapping-accounting.json) · [Lifecycle design and dictionary](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.7.0/schema-dictionary.md) · [Work plan](Work-Plan).
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Database-Assurance.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Database-Assurance.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Database-Assurance.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Database-Assurance.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `e583290192fa07b7d5fb70eb7bd983087f06daff17bc3748040b49404120da10`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `9d41d25e0c6fb7f28e71fff253fe26ba466f4c9ced79b66ef133e97078b5a697`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
