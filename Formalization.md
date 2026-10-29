@@ -12,7 +12,7 @@ A well-formed ontology, a conforming record and a trustworthy risk assessment an
 | Can a selected assessment be compared or preserved? | Supplementary task metadata, SHACL profiles and SQLite schema/transactions | Declared compatibility/selection decisions and tested storage/history behavior within a named profile. |
 | Does a source support the claim? | SPARQL answer contracts, source locators and human interpretation | Reproducible retrieval and provenance joins; truth, normative meaning and adequacy still require judgment. |
 
-The conceptual catalog contains 80 concepts, 134 associations/bridges, 66 generalizations and 25 interpretation constraints. The bounded OWL export contains 77 typed local classes plus one local foundational proxy, 127 object properties and the 66 subclass links. Three optional boundary concepts and seven bridges are excluded. Stereotypes and abstractness annotations do not automatically acquire executable OWL semantics. The [reviewed mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/owl-mapping-review.md) records the exact axiom choices, restrictions and exclusions.
+The conceptual catalog contains 80 concepts, 134 associations/bridges, 66 generalizations and 25 interpretation constraints. The bounded OWL export contains 77 typed local classes plus one local foundational proxy, 127 object properties and the 66 subclass links. Three optional boundary concepts and seven bridges are excluded. Stereotypes and abstractness annotations do not automatically acquire executable OWL semantics. The [reviewed mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/owl-mapping-review.md) records the exact axiom choices, restrictions and exclusions.
 
 ## Read OWL results under its assumptions
 
@@ -36,7 +36,7 @@ A static graph cannot demonstrate that an issued payload survived an attempted u
 
 The assessment supplement covers selected subclauses of eleven constraints. It does not implement their complete original meanings. In particular, preserving a reported/computed distinction is not an arithmetic engine; storing a time token is not an interval or timezone policy. PostgreSQL, private migration and real workloads remain separate acceptance work.
 
-The later [assessment-correction overlay 0.3.0](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.3.0/README.md) adds migration 4 and an immutable application declaration between issued versions of one assessment identity. Its 36 fixed scenarios retain original values, source qualifiers and conflicting branches; three native graph comparisons show that no correction predicate was added to OWL. This does not implement general assertion/scenario correction or identify independent corroboration. Reproduce with `python tools/run_relational_correction.py --check` and `python tools/build_correction_inventory.py --check`. The original accepted-scope rows below remain unchanged.
+The later [assessment-correction overlay 0.3.0](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.3.0/README.md) adds migration 4 and an immutable application declaration between issued versions of one assessment identity. Its 36 fixed scenarios retain original values, source qualifiers and conflicting branches; three native graph comparisons show that no correction predicate was added to OWL. This does not implement general assertion/scenario correction or identify independent corroboration. Reproduce with `python tools/run_relational_correction.py --check` and `python tools/build_correction_inventory.py --check`. The original accepted-scope rows below remain unchanged.
 
 ## Reproduce without replacing historical evidence
 
@@ -110,9 +110,9 @@ Case identity is preserved across descriptions, scores, owners and administrativ
 
 **Remaining/excluded:** Actual organizational case grounding and real reassessment continuity require attributable evidence; no automatic identity adjudication.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/cq/report.json) · [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/hermit/report.json) · [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/history/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/cq/report.json) · [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/hermit/report.json) · [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/history/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -120,7 +120,7 @@ Case identity is preserved across descriptions, scores, owners and administrativ
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-01) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-01) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -141,7 +141,7 @@ A scenario, consequence statement, signal, plan or report alone must not create 
 
 **Remaining/excluded:** No claim that every external inference/application obeys the boundary or that a missing graph assertion proves nonoccurrence.
 
-**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/cq/report.json) · [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/hermit/report.json) · [evaluation/sources/cq0708/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/sources/cq0708/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/cq/report.json) · [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/hermit/report.json) · [evaluation/sources/cq0708/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/sources/cq0708/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -149,7 +149,7 @@ A scenario, consequence statement, signal, plan or report alone must not create 
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-02) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-02) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -170,9 +170,9 @@ Issued semantic content and effective dependency versions are immutable. Correct
 
 **Remaining/excluded:** No general native InformationContent/RX-007 admission, PostgreSQL/full private-schema migration or protection against administrative DDL/PRAGMA bypass.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/history/report.json.gz) · [evaluation/sources/cq0708/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/sources/cq0708/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/history/report.json.gz) · [evaluation/sources/cq0708/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/sources/cq0708/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -180,7 +180,7 @@ Issued semantic content and effective dependency versions are immutable. Correct
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-03) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-03) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -201,9 +201,9 @@ Results retain method/scale version, dimension, basis, relevant context and time
 
 **Remaining/excluded:** Not universal assessment readiness, full temporal semantics, all qualitative likelihood interpretations or reproduced version-specific method payload permissions.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/cq/report.json) · [evaluation/shacl/comparison/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/comparison/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/cq/report.json) · [evaluation/shacl/comparison/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/comparison/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -211,7 +211,7 @@ Results retain method/scale version, dimension, basis, relevant context and time
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-04) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-04) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -232,9 +232,9 @@ Recorded time, reference time and validity intervals are distinct. Workflow clos
 
 **Remaining/excluded:** Interval ordering, timezone/unknown-endpoint policy, actual cessation and treatment-effectiveness adjudication or workflow execution are not implemented/accepted claims.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/cq/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/cq/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -242,7 +242,7 @@ Recorded time, reference time and validity intervals are distinct. Workflow clos
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-05) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-05) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -263,7 +263,7 @@ An asserted ResponsibilityRelator requires at least two distinct mediated indivi
 
 **Remaining/excluded:** Explicit identity evidence is required; different names alone do not prove different individuals or actual mandate truth.
 
-**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/hermit/report.json) · [evaluation/shacl/coverage-status.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/coverage-status.json) · [evaluation/shacl/endpoints/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/endpoints/report.json) · [evaluation/shacl/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/hermit/report.json) · [evaluation/shacl/coverage-status.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/coverage-status.json) · [evaluation/shacl/endpoints/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/endpoints/report.json) · [evaluation/shacl/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -271,7 +271,7 @@ An asserted ResponsibilityRelator requires at least two distinct mediated indivi
 
 **SHACL cases:** S-C06-DISTINCT, S-C06-SUBTYPE-BEARER, S-C06-WRONG-BEARER-TYPE, S-C06-WRONG-AUTHORITY-TYPE, S-C06-REVERSE-DIFFERENCE, S-C06-UNRESOLVED-NAMES, S-C06-SAME-ACTOR, S-C06-ALIASED-SAME-ACTOR, S-C06-ALIAS-CHAIN, S-C06-IDENTITY-CONFLICT, S-C06-RAW-IDENTITY-CONFLICT, S-C06-MISSING-BEARER, S-C06-MISSING-AUTHORITY, S-C06-EXCESS-BEARER, S-C06-EXCESS-AUTHORITY, S-C06-INFORMATION-ONLY, S-C06-RAW-INCOMPLETE, S-C06-MANAGED-INCOMPLETE
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-06) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-06) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -292,7 +292,7 @@ ResponsibleAgentRole does not automatically mean Risk Owner. Ownership mapping r
 
 **Remaining/excluded:** Automatic source-to-owner mapping with validated accountability/authority/scope is deferred; no automatic Risk Owner population.
 
-**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/cq/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/cq/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -300,7 +300,7 @@ ResponsibleAgentRole does not automatically mean Risk Owner. Ownership mapping r
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-07) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-07) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -321,7 +321,7 @@ At least one of thresholdForIndicator or thresholdOnScale is present. If both ar
 
 **Remaining/excluded:** Global C-08 remains PARTIAL; no unit conversion, broad dimensional adequacy, numeric evaluation or full risk-record admission.
 
-**Evidence:** [evaluation/shacl/compatibility/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/compatibility/report.json.gz) · [evaluation/shacl/coverage-status.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/coverage-status.json) · [evaluation/shacl/endpoints/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/endpoints/report.json) · [evaluation/shacl/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/shacl/compatibility/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/compatibility/report.json.gz) · [evaluation/shacl/coverage-status.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/coverage-status.json) · [evaluation/shacl/endpoints/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/endpoints/report.json) · [evaluation/shacl/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -329,7 +329,7 @@ At least one of thresholdForIndicator or thresholdOnScale is present. If both ar
 
 **SHACL cases:** S-C08-INDICATOR-ONLY, S-C08-SCALE-ONLY, S-C08-DUAL-STRUCTURAL, S-C08-NO-ANCHOR, S-C08-RAW-NO-ANCHOR, S-C08-WRONG-INDICATOR-TYPE, S-C08-WRONG-SCALE-TYPE, S-C08-TWO-INDICATORS, S-C08-TWO-SCALES, S-C08-TASK-DUAL-UNKNOWN, S-C08-DELETED-ANCHOR-RULE
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-08) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-08) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -350,7 +350,7 @@ Every published RiskDescription has at least one case, pattern or scenario targe
 
 **Remaining/excluded:** Not HermiT discharge, target truth, occurrence evidence or a single universal target interpretation.
 
-**Evidence:** [evaluation/shacl/coverage-status.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/coverage-status.json) · [evaluation/shacl/endpoints/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/endpoints/report.json) · [evaluation/shacl/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/shacl/coverage-status.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/coverage-status.json) · [evaluation/shacl/endpoints/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/endpoints/report.json) · [evaluation/shacl/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -358,7 +358,7 @@ Every published RiskDescription has at least one case, pattern or scenario targe
 
 **SHACL cases:** S-C09-CASE, S-C09-PATTERN, S-C09-WRONG-PATTERN-TYPE, S-C09-SCENARIO, S-C09-WRONG-SCENARIO-TYPE, S-C09-MULTIPLE-TARGETS, S-C09-PUBLISHED-NO-TARGET, S-C09-ORDINARY-NO-TARGET, S-C09-UNTYPED-PUBLISHED, S-C09-WRONG-TARGET-TYPE, S-C09-DELETED-MINIMUM
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-09) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-09) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -379,7 +379,7 @@ Tolerance statements retain source framework/version, original meaning and conte
 
 **Remaining/excluded:** Complete normative appetite/tolerance definitions and ISO/COBIT/Risk IT equivalence/crosswalk/compliance are unassessed and unclaimed.
 
-**Evidence:** [evaluation/references/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/references/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json) · [references/corpus.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/references/corpus.json).
+**Evidence:** [evaluation/references/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/references/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json) · [references/corpus.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/references/corpus.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -387,7 +387,7 @@ Tolerance statements retain source framework/version, original meaning and conte
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-10) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-10) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -408,7 +408,7 @@ Vocabulary resources retain scheme-qualified identity. Labels are representation
 
 **Remaining/excluded:** Metadata key validation is not universal ontological identity adjudication or a HermiT PASS for this clause.
 
-**Evidence:** [evaluation/shacl/qualification/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/qualification/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/shacl/qualification/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/qualification/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -416,7 +416,7 @@ Vocabulary resources retain scheme-qualified identity. Labels are representation
 
 **SHACL cases:** VOC-RKM-C006, VOC-RKM-C017, VOC-RKM-C019, VOC-RKM-C027, VOC-RKM-C028, VOC-RKM-C029, VOC-RKM-C038, VOC-RKM-C039, VOC-RKM-C040, VOC-RKM-C042, VOC-RKM-C046, VOC-RKM-C059, VOC-RKM-C060, VOC-RKM-C061, VOC-RAW-INCOMPLETE, VOC-MISSING-SCHEME, VOC-MISSING-EDITION, VOC-MISSING-CODE, VOC-MISSING-LABEL, VOC-BLANK-CODE, VOC-SCHEME-MISMATCH, VOC-DELETED-AGREEMENT, VOC-DUPLICATE-KEY, VOC-DELETED-UNIQUENESS, VOC-OTHER-SCHEME, VOC-OTHER-EDITION, VOC-ASSERTED-ALIAS, VOC-WRONG-CANDIDATE, VOC-INTEGRATED
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-11) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-11) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -437,7 +437,7 @@ EvidenceReference states an evidential role such as support, challenge or contex
 
 **Remaining/excluded:** Conformance and source links do not establish truth, endorsement, evidential adequacy or independent corroboration.
 
-**Evidence:** [evaluation/shacl/qualification/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/qualification/report.json.gz) · [evaluation/sources/cq06/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/sources/cq06/report.json.gz) · [evaluation/sources/cq0708/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/sources/cq0708/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/shacl/qualification/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/qualification/report.json.gz) · [evaluation/sources/cq06/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/sources/cq06/report.json.gz) · [evaluation/sources/cq0708/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/sources/cq0708/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -445,7 +445,7 @@ EvidenceReference states an evidential role such as support, challenge or contex
 
 **SHACL cases:** EVIDENCE-SUPPORT, EVIDENCE-CHALLENGE, EVIDENCE-CONTEXT, EVIDENCE-RAW, EVIDENCE-MISSING-ROLE, EVIDENCE-MISSING-SOURCE, EVIDENCE-MISSING-ITEM, EVIDENCE-MISSING-TARGET, EVIDENCE-UNKNOWN-ROLE, EVIDENCE-LITERAL-SOURCE, EVIDENCE-MISSING-ITEM-PAIR, EVIDENCE-DELETED-ITEM-RULE, EVIDENCE-SUPPORT-WITHOUT-PAIR, EVIDENCE-DELETED-ROLE-RULE, EVIDENCE-CHALLENGE-WITH-SUPPORT-PAIR, EVIDENCE-OTHER-ITEM, EVIDENCE-OTHER-TARGET, EVIDENCE-INTEGRATED
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-12) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-12) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -466,9 +466,9 @@ A selected level belongs to the selected scale version and dimension. Results on
 
 **Remaining/excluded:** No general level ordering, numeric-code ranking, unit transformation or proof of scale meaning.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/shacl/comparison/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/comparison/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/shacl/comparison/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/comparison/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -476,7 +476,7 @@ A selected level belongs to the selected scale version and dimension. Results on
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-13) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-13) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -497,7 +497,7 @@ RiskSource, Consequence and RiskControl remain catalog notions and optional exte
 
 **Remaining/excluded:** Structural/boundary checks are not new HermiT runs or proof of external referent existence; external ontology import/mapping extension stays future work.
 
-**Evidence:** [evaluation/c14-boundary-review.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/c14-boundary-review.json) · [evaluation/shacl/admission/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/admission/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/c14-boundary-review.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/c14-boundary-review.json) · [evaluation/shacl/admission/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/admission/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -505,7 +505,7 @@ RiskSource, Consequence and RiskControl remain catalog notions and optional exte
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-14) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-14) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -526,7 +526,7 @@ Every asserted intrinsic Vulnerability has exactly one substantial-endurant bear
 
 **Remaining/excluded:** Full explicit-data bearer admission and real-world substantial-bearer/vulnerability grounding remain unexecuted/unaccepted; no automatic mode from a hypothesis.
 
-**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/hermit/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/hermit/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -534,7 +534,7 @@ Every asserted intrinsic Vulnerability has exactly one substantial-endurant bear
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-15) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-15) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -555,9 +555,9 @@ Raw source content is retained in staging. Managed records require identity, sub
 
 **Remaining/excluded:** No general complete RiskAssessment readiness or arbitrary multi-relation/conditional integration; only named executed profiles may be called supported.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/history/report.json.gz) · [evaluation/shacl/admission/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/admission/report.json.gz) · [evaluation/shacl/comparison/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/comparison/report.json.gz) · [evaluation/shacl/compatibility/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/compatibility/report.json.gz) · [evaluation/sources/cq06/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/sources/cq06/report.json.gz) · [evaluation/sources/cq0708/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/sources/cq0708/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/history/report.json.gz) · [evaluation/shacl/admission/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/admission/report.json.gz) · [evaluation/shacl/comparison/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/comparison/report.json.gz) · [evaluation/shacl/compatibility/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/compatibility/report.json.gz) · [evaluation/sources/cq06/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/sources/cq06/report.json.gz) · [evaluation/sources/cq0708/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/sources/cq0708/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -565,7 +565,7 @@ Raw source content is retained in staging. Managed records require identity, sub
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-16) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-16) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -586,9 +586,9 @@ Multiple classifications, descriptions, actors and evidence assertions are retai
 
 **Remaining/excluded:** A universal scalar-export selection policy across all contexts/times and complete multi-assertion admission is deferred.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/history/report.json.gz) · [evaluation/sources/cq06/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/sources/cq06/report.json.gz) · [evaluation/sources/cq0708/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/sources/cq0708/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/history/report.json.gz) · [evaluation/sources/cq06/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/sources/cq06/report.json.gz) · [evaluation/sources/cq0708/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/sources/cq0708/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -596,7 +596,7 @@ Multiple classifications, descriptions, actors and evidence assertions are retai
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-17) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-17) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -617,9 +617,9 @@ Direct comparison requires matching pinned method, scale, dimension, basis and t
 
 **Remaining/excluded:** Governed transformations, ranking/calculation, general temporal interpretation and universal assessment comparability are not claimed.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/cq/report.json) · [evaluation/shacl/comparison/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/comparison/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/cq/report.json) · [evaluation/shacl/comparison/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/comparison/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -627,7 +627,7 @@ Direct comparison requires matching pinned method, scale, dimension, basis and t
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-18) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-18) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -648,7 +648,7 @@ State labels are scheme/version qualified. Transition rules and authority are so
 
 **Remaining/excluded:** No executable transition authority engine, universal workflow scheme mapping or treatment-effectiveness acceptance is claimed.
 
-**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/cq/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/cq/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -656,7 +656,7 @@ State labels are scheme/version qualified. Transition rules and authority are so
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-19) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-19) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -677,7 +677,7 @@ In the terminology adopted by this profile, Risk Item denotes the managed risk s
 
 **Remaining/excluded:** No global Risk Item equivalence, automatic label-based import/class alignment or universal terminology standard.
 
-**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/hermit/report.json) · [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/history/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/hermit/report.json) · [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/history/report.json.gz) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -685,7 +685,7 @@ In the terminology adopted by this profile, Risk Item denotes the managed risk s
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-20) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-20) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -706,9 +706,9 @@ A reported RiskScoreResult may have no derivedFrom links. A computed RiskScoreRe
 
 **Remaining/excluded:** Complete current conditional computed-score admission, formula/input scalar schema and reproducible arithmetic engine are not executed public capabilities. Historical private calculation checks remain historical.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/cq/report.json) · [evaluation/manuscript-review/ledger.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/manuscript-review/ledger.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/cq/report.json) · [evaluation/manuscript-review/ledger.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/manuscript-review/ledger.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -716,7 +716,7 @@ A reported RiskScoreResult may have no derivedFrom links. A computed RiskScoreRe
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-21) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-21) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -737,7 +737,7 @@ Repeated mandates between the same participants are permitted when grounding ass
 
 **Remaining/excluded:** Actual assignment/scope/validity grounding and application deduplication of mandates are deferred; no new actual responsibility identities from names.
 
-**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/cq/report.json) · [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/hermit/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/cq/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/cq/report.json) · [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/hermit/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -745,7 +745,7 @@ Repeated mandates between the same participants are permitted when grounding ass
 
 **SHACL cases:** No executed case for this obligation.
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-22) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-22) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -766,7 +766,7 @@ Every analyzedInContext link is also a hasContext link for the same RiskCase and
 
 **Remaining/excluded:** Finite asserted-graph constraint checks, not all data or full task/semantic acceptance.
 
-**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/hermit/report.json) · [evaluation/shacl/coherence/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/coherence/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/hermit/report.json) · [evaluation/shacl/coherence/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/coherence/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -774,7 +774,7 @@ Every analyzedInContext link is also a hasContext link for the same RiskCase and
 
 **SHACL cases:** C23-MATCH, C23-GENERAL-ONLY, C23-UNSPECIFIED, C23-MISSING-GENERAL, C23-DIFFERENT-GENERAL, C23-MULTIPLE, C23-MISSING-ONE, C23-UNTYPED-SUBJECT, C23-WRONG-CONTEXT-TYPE, C23-CONTEXT-ALIASES, C23-LABELS-NOT-IDENTITY, C23-RAW-INCOMPLETE, C23-DELETED-RULE, C23-REVERSED-RULE, C23-INTEGRATED-VALID, C23-INTEGRATED-MISSING
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-23) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-23) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -795,9 +795,9 @@ For each EntryRevision, revisionOf and inherited versionOf identify the same Ris
 
 **Remaining/excluded:** Static graph evidence alone is not history; SQLite history is limited to declared profile and configured connection, not universal storage certification.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/hermit/report.json) · [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/history/report.json.gz) · [evaluation/shacl/coherence/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/coherence/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/hermit/report.json) · [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/history/report.json.gz) · [evaluation/shacl/coherence/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/coherence/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -805,7 +805,7 @@ For each EntryRevision, revisionOf and inherited versionOf identify the same Ris
 
 **SHACL cases:** C24-CHAIN-1, C24-CHAIN-2, C24-CHAIN-3, C24-CHAIN-6, C24-CHAIN-12, C24-BRANCH, C24-SKIPPED-PREDECESSOR, C24-BLANK-NODES, C24-MISSING-REVISION-OF, C24-MISSING-VERSION-OF, C24-DIFFERENT-ENTRY-TARGETS, C24-DELETED-EQUALITY, C24-WRONG-ENTRY-TYPE, C24-UNTYPED-REVISION, C24-MULTIPLE-ENTRY-TARGETS, C24-CYCLE-1, C24-CYCLE-2, C24-CYCLE-3, C24-CYCLE-8, C24-CYCLE-17, C24-DELETED-CYCLE, C24-WEAKENED-CYCLE, C24-CROSS-ENTRY, C24-DELETED-LINEAGE, C24-TWO-PREDECESSORS, C24-RELAXED-PREDECESSORS, C24-ENTRY-ALIASES, C24-ALIASED-SELF-LOOP, C24-LABELS-NOT-IDENTITY, C24-RAW-CONFLICT, C24-INTEGRATED-VALID, C24-INTEGRATED-CROSS-ENTRY
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-24) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-24) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -826,9 +826,9 @@ usesContextVersion targets a version of RiskContextSpecification; usesMethodVers
 
 **Remaining/excluded:** SQL bindings do not replace native assessment subject/required-role admission; no full conditional multi-relation risk-record acceptance.
 
-**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
+**Later SQL assessment overlay (0.2.0):** selected subclauses only; consult the [assessment method](Database-Assurance), [exact mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/implementation/relational/0.2.0/mapping.json) and [executed receipt](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/assessment/report.json.gz). This does not expand the earlier owner acceptance or change either historical engine outcome.
 
-**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/hermit/report.json) · [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/relational/history/report.json.gz) · [evaluation/shacl/coverage-status.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/coverage-status.json) · [evaluation/shacl/endpoints/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/endpoints/report.json) · [evaluation/shacl/report.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/shacl/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json).
+**Evidence:** [evaluation/hermit/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/hermit/report.json) · [evaluation/relational/history/report.json.gz](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/relational/history/report.json.gz) · [evaluation/shacl/coverage-status.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/coverage-status.json) · [evaluation/shacl/endpoints/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/endpoints/report.json) · [evaluation/shacl/report.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/shacl/report.json) · [ontology/riskium-model.json](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json).
 
 <details markdown="1"><summary>Original fixture identifiers and source route</summary>
 
@@ -836,7 +836,7 @@ usesContextVersion targets a version of RiskContextSpecification; usesMethodVers
 
 **SHACL cases:** S-C25-Context-VALID, S-C25-Context-UNTYPED-VERSION, S-C25-Context-UNTYPED-SOURCE, S-C25-Context-MISSING-TARGET, S-C25-Context-WRONG-KIND, S-C25-Context-TWO-TARGETS, S-C25-Context-ALIASED-TARGET, S-C25-Context-DIRECT-MATCH, S-C25-Context-DIRECT-MISMATCH, S-C25-Context-DIRECT-ALIAS, S-C25-Method-VALID, S-C25-Method-UNTYPED-VERSION, S-C25-Method-UNTYPED-SOURCE, S-C25-Method-MISSING-TARGET, S-C25-Method-WRONG-KIND, S-C25-Method-TWO-TARGETS, S-C25-Method-ALIASED-TARGET, S-C25-Method-DIRECT-MATCH, S-C25-Method-DIRECT-MISMATCH, S-C25-Method-DIRECT-ALIAS, S-C25-Scale-VALID, S-C25-Scale-UNTYPED-VERSION, S-C25-Scale-UNTYPED-SOURCE, S-C25-Scale-MISSING-TARGET, S-C25-Scale-WRONG-KIND, S-C25-Scale-TWO-TARGETS, S-C25-Scale-ALIASED-TARGET, S-C25-Scale-DIRECT-MATCH, S-C25-Scale-DIRECT-MISMATCH, S-C25-Scale-DIRECT-ALIAS, S-C25-Criteria-VALID, S-C25-Criteria-UNTYPED-VERSION, S-C25-Criteria-UNTYPED-SOURCE, S-C25-Criteria-MISSING-TARGET, S-C25-Criteria-WRONG-KIND, S-C25-Criteria-TWO-TARGETS, S-C25-Criteria-ALIASED-TARGET
 
-[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-25) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/derived/riskium.owl.ttl)
+[Conceptual clause](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html#C-25) · [Native exchange](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/native/riskium.ontouml.json) · [OWL export](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/derived/riskium.owl.ttl)
 
 </details>
 
@@ -844,18 +844,20 @@ usesContextVersion targets a version of RiskContextSpecification; usesMethodVers
 
 ## Source and review record
 
-Generated by `tools/build_formal_reference.py` from the conceptual source, reviewed OWL mapping, unchanged engine ledgers, [owner-accepted scope](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/owner-review/accepted-scope.json) and later SQL mapping. [Machine-readable routes and digests](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/formal-reference/register.json) preserve the original rows. The register is a reading aid, not a new execution receipt. The [historical consistency review](https://github.com/ArazSaieArasi3/riskium/issues/39) and [published-source verification](https://github.com/ArazSaieArasi3/riskium/issues/59) retain their separate dated evidence.
+Generated by `tools/build_formal_reference.py` from the conceptual source, reviewed OWL mapping, unchanged engine ledgers, [owner-accepted scope](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/owner-review/accepted-scope.json) and later SQL mapping. [Machine-readable routes and digests](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/formal-reference/register.json) preserve the original rows. The register is a reading aid, not a new execution receipt. The [historical consistency review](https://github.com/ArazSaieArasi3/riskium/issues/39) and [published-source verification](https://github.com/ArazSaieArasi3/riskium/issues/59) retain their separate dated evidence.
 
 
 ## Current engineering checkpoint
 
-The 25 detailed clauses above retain their original scientific populations and accepted bounded interpretations. Published source v0.3.5 includes SQL 0.7.0, a supplementary C065 lifecycle with 43 fixed controls, and consistency 0.3.0, which accounts for 450 routes. Those later engineering controls do not change the historical HermiT/SHACL denominators or complete every native clause. [Current traceability](Traceability) and [work plan](Work-Plan) bind their limits and next steps.
+The 25 detailed clauses above retain their original scientific populations and accepted bounded interpretations. The earlier v0.3.5 checkpoint includes SQL 0.7.0, a supplementary C065 lifecycle with 43 fixed controls, and consistency 0.3.0, which accounts for 450 routes. Those later engineering controls do not change the historical HermiT/SHACL denominators or complete every native clause. [Current traceability](Traceability) and [work plan](Work-Plan) bind their limits and next steps.
+
+The published v0.3.6 distribution additionally selects SQL 0.8.0 (44 assessment-selection controls) and consistency 0.4.0 (460 accounted routes). These documentary selection and history contracts introduce no new native OWL predicate and do not rerun or enlarge the historical engine populations. [Database assurance](Database-Assurance) explains the released task.
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Formalization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Formalization.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Formalization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Formalization.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `fe973f631aa188a302b8b338ed011c378b76e1276fc82218a2c1ce71a0fc5f74`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `d07964e190f5bfc1376ac3f9b8d58e7c194ae30f7dbb03dc19e27c1bdc8bf9d1`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
