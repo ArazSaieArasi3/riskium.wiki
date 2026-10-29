@@ -1,50 +1,31 @@
 # Development and research priorities
 
-**[v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5) is published.** Its completed scope is evidence-reference lifecycle behavior and current artifact traceability, with model 0.3.1, ORSD 0.4.3, original DRSD 0.1.0 and approved manuscript 7.0.8 unchanged. Documentation 0.4.2 maintains the explanation of that release.
+**[v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6) is published and independently verified.** It delivers context-qualified whole-assessment selection, preserving original bundles, correction branches and explicit history. Model 0.3.1, ORSD 0.4.3, original DRSD 0.1.0 and manuscript 7.0.8 retain their bounded meanings. Documentation 0.4.3 is the shared maintained explanation; its actual channel evidence is recorded in [#63](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
-## What the release added
+## Ordered next work
 
-| Completed result | What it enables |
-| --- | --- |
-| Evidence-reference lifecycle 0.7.0 | Explicit documentary correction, selection, withdrawal, clearing and as-of retrieval; 43 fixed controls |
-| Current consistency 0.3.0 | Routes from requirements and source IDs to implementations, evidence, limits and paper dispositions |
-| Selected and verified source package | 29 compatible components, six public assets and preserved prior release history |
-| Shared documentation baseline | Common explanatory guides for native Wiki and Pages, alongside generated references |
-
-These are bounded engineering results. The [evaluation guide](Evaluation) explains what they do and do not support.
-
-## Documentation maintenance
-
-The maintained view aligns the released status, reader paths and common Wiki/Pages explanation. Its editorial, rendered and actual-channel verification is recorded separately from source publication; the tracking links below lead to that evidence.
-
-## What comes next
-
-| Priority | Required outcome | How it will be obtained |
+| Order | Outcome | Tracking and dependency |
 | --- | --- | --- |
-| Define the next development package | One bounded problem, declared requirements, expected outcomes and acceptance limits | Review the open semantic/application work, choose scope, then commit fixed expectations before implementation |
-| Strengthen research evidence | Adequate sources and supported case claims, with actual independent scrutiny | Close the relevant source/case gaps and collect real independent assessments |
-| Prepare a conference submission | Venue-specific manuscript and reproducibility package with author approval | Choose venue/track, resolve retained-claim evidence, reproduce the final paper package and obtain coauthor approval |
+| 1 | Bind the maintained reader to the published release and verify actual Wiki/Pages outputs | [#63](https://github.com/ArazSaieArasi3/riskium/issues/63); source generation alone is not channel completion |
+| 2 | Declare the proposed v0.3.7 RiskNatureAssertion task and literal expected query/RDF/migration outcomes before code | [#64](https://github.com/ArazSaieArasi3/riskium/issues/64), under #35/#12 |
+| 3 | Implement only that declared SQL/API slice and execute populated upgrade, rejection, history and recovery checks | [#65](https://github.com/ArazSaieArasi3/riskium/issues/65), after #64 |
+| 4 | Reconcile trace/paper/reader boundaries, freeze exact components and verify a new public distribution | [#66](https://github.com/ArazSaieArasi3/riskium/issues/66), after #63/#64/#65 |
+| 5 | Consolidate legitimate sources, related work and the justified literature case population | [#37](https://github.com/ArazSaieArasi3/riskium/issues/37), then [#13](https://github.com/ArazSaieArasi3/riskium/issues/13) |
+| 6 | Resolve justified remaining formal/data routes and reconcile supported manuscript claims | [#4](https://github.com/ArazSaieArasi3/riskium/issues/4), [#5](https://github.com/ArazSaieArasi3/riskium/issues/5), informed by actual source/case findings |
+| Parallel when available | Obtain real independent judgments and preserve initial ratings/adjudication | [#23](https://github.com/ArazSaieArasi3/riskium/issues/23) |
+| Conditional deployment | Define a real target, operational workload and intended-user acceptance | [#36](https://github.com/ArazSaieArasi3/riskium/issues/36) |
 
-The selected next release is **v0.3.6**, with assessment selection as its bounded scope. Publication follows completed reader review and verified source assets; no deadline is claimed. A clean documentation surface does not establish a submission-ready paper or a submission date.
+The next **proposed** source release is **v0.3.7**, not an implemented or published result. Later research/deployment release numbers are not fixed until their finite supported scope is declared. A source release does not imply conference acceptance; a venue/track, supported manuscript package and author approval remain separate decisions. The [complete ordered plan](https://github.com/ArazSaieArasi3/riskium/blob/main/plans/post-v0.3.6.md) records dependencies and limits.
 
-## Remaining scope
+## Retained boundaries
 
-All 306 native IDs are accounted for, but 236 mappings remain deferred and fourteen source/scenario/evidence routes are partial. Broader native assertion semantics, reinstatement, rules/formulas, workflow, PostgreSQL/private migration and operational acceptance remain open. All eleven organizational case admissions remain withheld, and independent semantic ratings remain zero. [Limitations](Limitations) and [traceability](Traceability) keep these boundaries visible.
-
-<details>
-<summary>Tracking and completed release records</summary>
-
-The release plan is [#51](https://github.com/ArazSaieArasi3/riskium/issues/51). Declaration, implementation, consistency, documentation, selection, packaging, freeze and publication are recorded in [#52](https://github.com/ArazSaieArasi3/riskium/issues/52), [#53](https://github.com/ArazSaieArasi3/riskium/issues/53), [#54](https://github.com/ArazSaieArasi3/riskium/issues/54), [#55](https://github.com/ArazSaieArasi3/riskium/issues/55), [#56](https://github.com/ArazSaieArasi3/riskium/issues/56), [#57](https://github.com/ArazSaieArasi3/riskium/issues/57), [#58](https://github.com/ArazSaieArasi3/riskium/issues/58) and [#59](https://github.com/ArazSaieArasi3/riskium/issues/59). The current documentation transition is [#60](https://github.com/ArazSaieArasi3/riskium/issues/60).
-
-Broader semantic/mapping work: [#12](https://github.com/ArazSaieArasi3/riskium/issues/12), [#35](https://github.com/ArazSaieArasi3/riskium/issues/35). Formal/application policies: [#4](https://github.com/ArazSaieArasi3/riskium/issues/4), [#5](https://github.com/ArazSaieArasi3/riskium/issues/5). Case/source and related work: [#13](https://github.com/ArazSaieArasi3/riskium/issues/13), [#37](https://github.com/ArazSaieArasi3/riskium/issues/37). Independent review: [#23](https://github.com/ArazSaieArasi3/riskium/issues/23). Deployment/private migration: [#36](https://github.com/ArazSaieArasi3/riskium/issues/36). [Submission criteria](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/docs/conference-readiness.md) remain separate from general deployment completion.
-
-</details>
+All 306 native identifiers remain accounted for, but 236 mappings remain deferred and fourteen source/scenario/evidence routes are partial. Broad classification/record-state assertions, reinstatement, formulas, workflow/authority, PostgreSQL/private migration and real deployment acceptance remain open. Eleven organizational admissions remain WITHHELD; actual independent semantic ratings remain zero. [Evaluation](Evaluation), [traceability](Traceability) and [limitations](Limitations) explain these distinct populations.
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Work-Plan.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Work-Plan.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Work-Plan.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Work-Plan.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `1c1c370f0d1c9304de2b3d49cff13999724cd96f76566371b8a19f77c6c5305b`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `3f688a6ddd731e285eef28fc63de9733d0b1c6b5c78306b198ff0681929061ca`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
