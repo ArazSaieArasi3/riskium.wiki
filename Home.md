@@ -4,6 +4,8 @@ Riskium is a conceptual ontology for organizing enterprise risk information. It 
 
 **[Source release v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5) is published.** This documentation explains model **0.3.1** and the bounded engineering included in that release. The [version guide](Artifact-Versions) distinguishes the model, source package, documentation and manuscript.
 
+The next source release, **v0.3.6**, is being prepared. Its assessment selection feature can be inspected at the [exact candidate source](https://github.com/ArazSaieArasi3/riskium/commit/e80a263cbb4f2d2021fdca18a9b3fcde4093add4). It is outside the immutable v0.3.5 source package. [Assessment selection](Database-Assurance#assessment-selection-in-development) explains the proposed behavior and what its checks establish.
+
 ## Choose a reading path
 
 - **Researcher or reviewer:** [problem and scope](Overview) → [modeling rationale](Modeling-Decisions) → [formal method](Formalization) → [evidence](Evaluation) → [limitations](Limitations) → [reproduction](Reproduce).
@@ -21,8 +23,8 @@ The release supports source preservation, selected formal checks and finite soft
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Home.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Home.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Home.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Home.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `67073735b8c54691796d1cbaf10338b884c6a0405bd9743919436f13436c8bea`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
+Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `2b5e4ea89e7c09ab714b79275787b097eb4694c4c90b27c59234537e906da512`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
 
 </details>
