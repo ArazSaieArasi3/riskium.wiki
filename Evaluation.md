@@ -39,8 +39,8 @@ All eleven organizational case admissions remain withheld. Source-faithful extra
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Evaluation.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Evaluation.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Evaluation.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Evaluation.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `e2137c0b7500e8a055fee271180af98e641851fb74579ebb7670fc68e3bfa9ec`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
+Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `e2137c0b7500e8a055fee271180af98e641851fb74579ebb7670fc68e3bfa9ec`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
 
 </details>
