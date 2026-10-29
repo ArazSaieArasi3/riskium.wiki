@@ -22,9 +22,11 @@ The fixed projection contains 78 named classes, 127 object properties and 66 nam
 
 The [text explorer](https://arazsaiearasi3.github.io/riskium/current/explore/index.html) follows asserted parents, children, domains and ranges without requiring JavaScript. It provides a reading and keyboard alternative to the canvas. Neither explorer infers new facts, uploads an ontology or queries a remote conversion service.
 
+<details>
+<summary>Sources and publication record</summary>
 
----
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Visualization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Visualization.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Documentation **0.4.0** · Model **0.3.1** · [Published source v0.3.4](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.4) · [Target v0.3.5](https://github.com/ArazSaieArasi3/riskium/issues/51) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Visualization.html).
+Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `791010a7e15187915a3b6adfecc81049dda9d6366beab67bc49121f8afb65530`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
 
-Reviewed explanatory source: [documentation/0.4.0/guides/Visualization.md](https://github.com/ArazSaieArasi3/riskium/blob/2c4b0c46f22c90a3a5782e7c918e79f791aa4816/documentation/0.4.0/guides/Visualization.md). Source SHA-256: `791010a7e15187915a3b6adfecc81049dda9d6366beab67bc49121f8afb65530`. Actual channel/source closure: [#55](https://github.com/ArazSaieArasi3/riskium/issues/55).
+</details>
