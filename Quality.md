@@ -15,13 +15,13 @@ The original synthetic CQ suite has 32 answer cases and eight query mutants; ori
 - [Database assurance](Database-Assurance) separates implemented SQL behavior from supplementary metadata and deferred native meaning.
 - [Work plan](Work-Plan) retains source/related-work, independent-review and deployment tasks.
 
-The [historical quality synthesis](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/quality/README.md) remains inspectable at its own dated checkpoint. Original owner/author acceptance concerns the declared bounded release scope and does not substitute for independent review or original MUST completion. No aggregate semantic-correctness percentage is reported.
+The [historical quality synthesis](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/quality/README.md) remains inspectable at its own dated checkpoint. Original owner/author acceptance concerns the declared bounded release scope and does not substitute for independent review or original MUST completion. No aggregate semantic-correctness percentage is reported.
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Quality.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Quality.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Quality.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Quality.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `af845ecef2a99abd0d6e1a9dab03b6d218e0eaa4360c93135860f2509bbdbb9c`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `b419313e34613975d1e7f94bb38259a28f5a08d2dfaeaa5a311c22f34b758350`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
