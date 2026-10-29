@@ -1,8 +1,8 @@
 # Scope and limitations
 
-Assessment selection is a **v0.3.6 development feature**, not part of the published v0.3.5 source. Choosing a version records an application decision, not its validity or comparability. The six qualitative reader criteria and actual successor Wiki/Pages readback remain pending; a local source review alone does not establish that the public reading paths have changed.
+Assessment selection is included in **v0.3.6**. Choosing a version records an application decision, not its validity, comparability or authority. The six original reader criteria were accepted in the [R4 agent editorial/rendered review](https://github.com/ArazSaieArasi3/riskium/issues/61#issuecomment-6505377948); that is not an independent expert study. This maintained reader's actual channel and rendering observations have their own [verification record](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
-Riskium's published **[v0.3.5 package](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5)** supports a bounded conceptual model and selected formal, data and software checks. Successful software tests, source agreement and readable documentation do not establish whole-model semantic correctness or operational readiness.
+Riskium's published **[v0.3.6 package](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6)** supports a bounded conceptual model and selected formal, data and software checks. Successful software tests, source agreement and readable documentation do not establish whole-model semantic correctness or operational readiness.
 
 ## Semantic and implementation limits
 
@@ -20,15 +20,15 @@ The approved manuscript **7.0.8** has been checked against its actual Word/PDF b
 
 ## Documentation and future work
 
-Documentation **0.4.2** updates status and reading paths for the existing release. Four frozen snapshots and all prior source-release assets remain unchanged. Current Wiki and Pages are maintained conveniences; cite an exact release or commit for reproducibility.
+Documentation **0.4.3** updates status and reading paths for the existing release. Four frozen snapshots and all prior source-release assets remain unchanged. Current Wiki and Pages are maintained conveniences; cite an exact release or commit for reproducibility.
 
 Research/submission readiness still needs adequate source and related-work evidence, supported cases and independent scrutiny, a final manuscript/reproduction package, and venue/coauthor decisions. [The work plan](Work-Plan) explains these priorities without assigning a submission date.
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Limitations.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Limitations.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Limitations.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Limitations.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `7e46f92642a66b6ea2d176d924c31bac92d78aeccc09ae9b28fa8a20d04c88cb`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `b0ff07e6e8f17c6d8b97e799906a0cff1e8f81b8ca36faba9b143f8201ef7d09`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
