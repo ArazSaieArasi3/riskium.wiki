@@ -7,12 +7,12 @@
 | Need | Use |
 | --- | --- |
 | Cite or reproduce the released software/artifacts | [Exact v0.3.5 release](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5) and its checksums/source manifest |
-| Read the maintained explanation | This documentation **0.4.1**, on [Wiki](https://github.com/ArazSaieArasi3/riskium/wiki) or [Pages](https://arazsaiearasi3.github.io/riskium/current/index.html) |
+| Read the maintained explanation | This documentation **0.4.2**, on [Wiki](https://github.com/ArazSaieArasi3/riskium/wiki) or [Pages](https://arazsaiearasi3.github.io/riskium/current/index.html) |
 | Inspect conceptual or formal meaning | Model **0.3.1**, its [conceptual source](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json) and [bounded OWL mapping](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/owl-mapping-review.md) |
 | Compare an older documentation checkpoint | [Four frozen snapshots](https://arazsaiearasi3.github.io/riskium/versions/index.html) |
 | Identify the approved paper baseline | Manuscript **7.0.8**; see [paper alignment](Traceability) |
 
-Documentation 0.4.1 corrects published status, improves reader paths and organizes explanations. It is a documentation maintenance version, with no new source-distribution release, model revision or manuscript revision. The released 0.4.0 sources and all four frozen snapshots keep their original bytes and dated statements.
+Documentation 0.4.2 corrects published status, improves reader paths and organizes explanations. It is a documentation maintenance version, with no new source-distribution release, model revision or manuscript revision. The released 0.4.0 sources and all four frozen snapshots keep their original bytes and dated statements.
 
 ## Download and verify
 
@@ -36,8 +36,8 @@ Source commit: `8a9a95bba17327d04c5560879819b2e61b48ff19`. Release ID: `42754446
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Publication.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Publication.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Publication.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Publication.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `12f9911f289142fe1809a94fd04b547b2a17fdb7c4add7c7e79963b0ebcecd45`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
+Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `5969a5419c6974155af74d76e412b32e460e6de8ae0433c4722c9993d52af07f`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
 
 </details>
