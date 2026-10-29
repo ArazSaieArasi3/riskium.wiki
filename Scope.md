@@ -8,13 +8,13 @@ The model separates an information artifact, an issued version and its expressed
 
 Riskium models risk knowledge. It does not prescribe a complete management lifecycle, establish regulatory compliance, predict losses or certify treatment effectiveness. Three heterogeneous phenomenon notions remain optional conceptual boundaries, and the local external anchor does not import an external ontology or resolve real-world identity.
 
-The [conceptual model](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/ontology/riskium-model.json), [original requirements](Requirements), [mapping review](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/evaluation/owl-mapping-review.md) and [limits](Limitations) retain their separate authority and acceptance scopes.
+The [conceptual model](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json), [original requirements](Requirements), [mapping review](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/owl-mapping-review.md) and [limits](Limitations) retain their separate authority and acceptance scopes.
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Scope.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Scope.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Scope.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Scope.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `44fffe84fa23fd1f93a4123c7cdf11b458e6051ff9f67455ac102523a1576241`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `87f1b3136a9c5bd5fe1a092eefe56fb7ca1971e41cb4a92fe7b6208806d87ce2`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
