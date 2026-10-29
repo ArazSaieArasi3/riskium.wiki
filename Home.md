@@ -2,9 +2,9 @@
 
 Riskium is a conceptual ontology for organizing enterprise risk information. It separates a continuing risk case from register entries, possible scenarios, assessments and supporting evidence. These distinctions help readers track what a record says without treating a description as proof that an event occurred.
 
-**[Source release v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5) is published.** This documentation explains model **0.3.1** and the bounded engineering included in that release. The [version guide](Artifact-Versions) distinguishes the model, source package, documentation and manuscript.
+**[Source release v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6) is published.** Maintained documentation **0.4.3** explains native model **0.3.1** and the bounded software/evidence selected in that distribution. The [version guide](Artifact-Versions) distinguishes the model, source package, maintained explanation and manuscript.
 
-The next source release, **v0.3.6**, is being prepared. Its assessment selection feature can be inspected at the [exact candidate source](https://github.com/ArazSaieArasi3/riskium/commit/e80a263cbb4f2d2021fdca18a9b3fcde4093add4). It is outside the immutable v0.3.5 source package. [Assessment selection](Database-Assurance#assessment-selection-in-development) explains the proposed behavior and what its checks establish.
+The release adds [context-qualified assessment selection](Database-Assurance#assessment-selection): retrieve the complete version explicitly chosen for one decision context, preserve corrections and original result bundles, and report withdrawal without silently selecting a replacement. [Reproduction](Reproduce) provides an executable two-context example and exact expected answers. The [publication record](https://github.com/ArazSaieArasi3/riskium/issues/61#issuecomment-6507087968) independently verifies the six public assets; this documentation maintenance does not create another release.
 
 ## Choose a reading path
 
@@ -23,8 +23,8 @@ The release supports source preservation, selected formal checks and finite soft
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Home.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Home.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Home.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Home.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `2b5e4ea89e7c09ab714b79275787b097eb4694c4c90b27c59234537e906da512`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `78b74450b0d45c18848a0bf02812a1075d8598c8c0374a5f8463576a7aec4f2e`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
