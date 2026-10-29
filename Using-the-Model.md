@@ -1,16 +1,35 @@
 # Inspect and use the model
 
-Start with the [overview](Overview) and [scope](Scope), then inspect the complete conceptual source or selected diagram. The conceptual catalog has 80 concepts, 134 associations/bridges, 66 generalizations and 25 interpretation constraints; the imported anchor is listed separately. The bounded OWL export contains 77 local named classes, one anchor proxy and 127 object properties. Optional boundaries and seven bridges are excluded from that typed view.
+Begin with the [scope](Scope), then choose a question: identify a case, interpret an assessment, follow a documentary version or inspect supporting evidence. The [term search](https://arazsaiearasi3.github.io/riskium/current/reference/search.html) leads to definitions and the views that actually contain each term.
 
-Use the conceptual reference for full definitions, WIDOCO for asserted OWL commitments, and the hypertext explorer for named class/property neighborhoods. The [visualization guide](Visualization) explains the distinction and the deployed WebVOWL neighborhood view. None of these views is an independent ontology authority.
+## Keep the entities distinct
 
-For relational use, begin with the [database assurance guide](Database-Assurance), derived DRSD and exact mapping/schema/query trace. SQLite assessment 0.2.0 and later correction/source/scenario/evidence profiles through lifecycle 0.7.0 are selected, version-owned slices with explicit unknown/zero, issued-payload and historical preservation rules. It is not a complete automatic translation of OWL into relational constraints, a migrated private database, a PostgreSQL implementation or a production-accepted application.
+If case identity has been established, two register entries may document the same RiskCase. A scenario specification describes a possibility; neither that description nor its revision establishes that an occurrence happened. An issued payload stays historical when a correction is recorded.
 
-Follow [reproduction](Reproduce) before changing model, profile, schema, query or fixture. Each changed assumption invalidates its affected evidence. Record a concrete task and expected counterexamples first, preserve provenance and unresolved identity, and update the compatibility/trace records before a new release.
+Similarly, equal reported scores do not authorize comparison across incompatible scales, dimensions, contexts or versions. Check the method and basis before interpreting the values. These are illustrative inspection tasks, not empirical case results. [Modeling decisions](Modeling-Decisions) explains the underlying commitments.
 
+## Choose the appropriate view
 
----
+| Question | View |
+| --- | --- |
+| What does a term mean in the conceptual design? | [Conceptual reference](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html) and [selected diagram](https://arazsaiearasi3.github.io/riskium/current/reference/diagrams/index.html) |
+| What is asserted in the bounded OWL export? | [WIDOCO reference](https://arazsaiearasi3.github.io/riskium/current/widoco/index-en.html) and [formal-method guide](Formalization) |
+| Which named terms are connected? | [Text explorer](https://arazsaiearasi3.github.io/riskium/current/explore/index.html) or [WebVOWL](https://arazsaiearasi3.github.io/riskium/current/webvowl/index.html) |
+| What database behavior has been implemented? | [Database assurance](Database-Assurance) and its exact mapping/schema/query evidence |
 
-Documentation **0.4.0** · Model **0.3.1** · [Published source v0.3.4](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.4) · [Target v0.3.5](https://github.com/ArazSaieArasi3/riskium/issues/51) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Using-the-Model.html).
+The conceptual catalog has 80 concepts, 134 associations/bridges, 66 generalizations and 25 interpretation constraints; the imported anchor is separate. The bounded OWL export contains 77 local named classes, one anchor proxy and 127 object properties. Three optional boundaries and seven bridges are outside that export. [Visualization](Visualization) explains the projection limits.
 
-Reviewed explanatory source: [documentation/0.4.0/guides/Using-the-Model.md](https://github.com/ArazSaieArasi3/riskium/blob/2c4b0c46f22c90a3a5782e7c918e79f791aa4816/documentation/0.4.0/guides/Using-the-Model.md). Source SHA-256: `356e617449b9798ca21cd6d490a688f80aa93832de510c1f89ca02e3289df0a8`. Actual channel/source closure: [#55](https://github.com/ArazSaieArasi3/riskium/issues/55).
+## Before implementing a change
+
+SQLite profiles through lifecycle 0.7.0 implement selected, version-owned slices with explicit unknown/zero, issued-payload and history rules. They are not a complete automatic translation of OWL into relational constraints, a migrated private database, a PostgreSQL implementation or a production-accepted application.
+
+Follow [reproduction](Reproduce), declare the task and expected counterexamples, then inspect the affected source and [traceability](Traceability). A change in model, profile, schema, query or fixture requires the affected evidence to be checked again before acceptance.
+
+<details>
+<summary>Sources and publication record</summary>
+
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Using-the-Model.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Using-the-Model.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+
+Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `b1912bdf48b7fe9da22d5ee98055b5c70548c6c8724077c62eeb8f92af14b442`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
+
+</details>
