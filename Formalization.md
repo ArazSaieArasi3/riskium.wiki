@@ -854,8 +854,8 @@ The 25 detailed clauses above retain their original scientific populations and a
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/49e70f2042afd76081e65293f23070f88b216f0e/documentation/0.4.1/guides/Formalization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Formalization.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Formalization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Formalization.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
 
-Documentation **0.4.1** · Model **0.3.1**. Guide SHA-256: `fe973f631aa188a302b8b338ed011c378b76e1276fc82218a2c1ce71a0fc5f74`. [Documentation review and verification](https://github.com/ArazSaieArasi3/riskium/issues/60).
+Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `fe973f631aa188a302b8b338ed011c378b76e1276fc82218a2c1ce71a0fc5f74`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
 
 </details>
