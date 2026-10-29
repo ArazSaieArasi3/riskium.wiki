@@ -1,25 +1,37 @@
-# Riskium
+**Riskium**
 
-Documentation **0.4.0** · Model **0.3.1**
+[Home](Home) · [Published v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5)
+
+### Understand
 
 - [Home](Home)
 - [Scope](Scope)
 - [Overview](Overview)
 - [Modeling decisions](Modeling-Decisions)
+- [Using the model](Using-the-Model)
+
+### Inspect and evaluate
+
 - [Requirements](Requirements)
-- [Artifact versions](Artifact-Versions)
-- [Database assurance](Database-Assurance)
-- [Work and release plan](Work-Plan)
-- [Publication comparison](Publication-Comparison)
 - [Competency questions](Competency-Questions)
-- [Traceability](Traceability)
-- [References](References)
-- [Quality](Quality)
 - [Formalization](Formalization)
 - [Evaluation](Evaluation)
+- [Quality](Quality)
+- [Traceability](Traceability)
+- [Database assurance](Database-Assurance)
 - [Reproduce](Reproduce)
+
+### Sources and publication
+
+- [Visualization](Visualization)
+- [References](References)
 - [Citation](Citation)
 - [Limitations](Limitations)
-- [Using the model](Using-the-Model)
-- [Visualization](Visualization)
+- [Artifact versions](Artifact-Versions)
 - [Publication](Publication)
+- [Publication comparison](Publication-Comparison)
+- [Work and release plan](Work-Plan)
+
+### Reference tools
+
+[Find a term](https://arazsaiearasi3.github.io/riskium/current/reference/search.html) · [Formal reference](https://arazsaiearasi3.github.io/riskium/current/widoco/index-en.html) · [Versions](https://arazsaiearasi3.github.io/riskium/versions/index.html)
