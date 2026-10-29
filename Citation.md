@@ -10,13 +10,13 @@ Use **Riskium: An Ontology for Modeling Enterprise Risk Knowledge**, the ordered
 
 Copyright (c) 2026 Araz Saie Arasi, Hassan Haghighi, and Hossein Azgomi, for their respective original contributions. This notice does not assign equal ownership shares or transfer third-party rights. Affiliations identify the authors' institutions; they are not declarations of institutional ownership or endorsement. Araz Saie Arasi maintains the repository; maintenance does not confer exclusive ownership of others' contributions.
 
-The preferred artifact title is **Riskium: An Ontology for Modeling Enterprise Risk Knowledge**. Use [CITATION.cff](https://github.com/ArazSaieArasi3/riskium/blob/8a9a95bba17327d04c5560879819b2e61b48ff19/CITATION.cff), the exact version and an immutable commit or release URL. No article publication, DOI or ORCID is inferred. A full scholarly citation is requested as research practice; it is not an additional condition imposed on the standard licenses.
+The preferred artifact title is **Riskium: An Ontology for Modeling Enterprise Risk Knowledge**. Use [CITATION.cff](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/CITATION.cff), the exact version and an immutable commit or release URL. No article publication, DOI or ORCID is inferred. A full scholarly citation is requested as research practice; it is not an additional condition imposed on the standard licenses.
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/7eb0283dccff76aed9f00cd50afb680dfcd777b9/documentation/0.4.2/guides/Citation.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Citation.html) · [Published source v0.3.5](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Citation.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Citation.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.2** · Model **0.3.1**. Guide SHA-256: `e09498072cc3029a698ef53f81e21a3f401fc377c19b0dc18b41b658b73e4493`. [Reader development review](https://github.com/ArazSaieArasi3/riskium/issues/61).
+Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `035b5f5136571cef218fbcb16abd6907e782f7212bba6c2d6a79ce34bea5f2e5`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 </details>
