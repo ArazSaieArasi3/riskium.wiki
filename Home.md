@@ -8,7 +8,7 @@ A source reports an **unfavorable** effect on a delivery objective. It later dec
 
 [See the version-by-version example](Using-the-Model#risk-nature-history) → [inspect the query contract](Database-Assurance#risk-nature-retrieval) → [run it](Reproduce#risk-nature-example).
 
-**[Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6)** includes assessment selection using SQL 0.8.0/schema 9. **Risk-nature retrieval is executed development for proposed v0.3.7**, using SQL 0.9.0/schema 10. The model and OWL remain **0.3.1**. Documentation **0.4.4** explains both source roles; [artifact versions](Artifact-Versions) and [the work plan](Work-Plan) show the release boundary.
+**[Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7)** includes versioned risk-nature retrieval using **SQL 0.9.0/schema 10**, with exact terms, context, documentary sources and correction history. The model and OWL remain **0.3.1**. Documentation **0.4.5** explains the released package and its artifact roles; [artifact versions](Artifact-Versions) and [the work plan](Work-Plan) show the release boundary.
 
 ## Choose a reading path
 
@@ -22,13 +22,13 @@ A source reports an **unfavorable** effect on a delivery objective. It later dec
 
 ## What the evidence supports
 
-The nature task has **60 completed engineering controls and 51 malformed-request variants**. These differ from historical HermiT/SHACL populations and semantic review. All eleven organizational admissions remain **WITHHELD**; independent semantic ratings remain **zero**. [Evaluation](Evaluation) explains the populations and [the work plan](Work-Plan) identifies the remaining release and research work.
+The nature task has **60 completed engineering controls and 51 malformed-request variants**. These differ from historical HermiT/SHACL populations and semantic review. All eleven organizational admissions remain **WITHHELD**; independent semantic ratings remain **zero**. [Evaluation](Evaluation) explains the populations and [the work plan](Work-Plan) identifies the ordered research work after publication.
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Home.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Home.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Home.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Home.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `6dc0bb3ef5e95b9db2d1b6dfc55ecd8d5e7a4de47be9bb4c585848cf51b9e48f`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `69e9be8214ec65535679c4921566ede2986b0418d04fd37cf96e4a3e5f3a32a4`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
