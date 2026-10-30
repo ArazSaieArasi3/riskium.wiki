@@ -1,5 +1,61 @@
 # Reproduce a specific result
 
+## Risk-nature example
+
+Use **Python 3.12** with SQLite supporting `STRICT` tables. The recorded R2 runs used SQLite **3.45.1** on the host and **3.53.1** locally; they are finite engine-specific results. Start from an empty working folder with Git and network access for this public checkout and the pinned Python packages. The commands below use a separate virtual environment. No private file or credential is needed for the synthetic example.
+
+```sh
+git clone https://github.com/ArazSaieArasi3/riskium.git riskium
+cd riskium
+```
+
+The remaining commands run inside that folder:
+
+```sh
+git checkout --detach 674886381b5520e0771b3a958919e735327572c2
+python -m venv ../riskium-env
+../riskium-env/bin/python -m pip install -r tools/requirements-shacl.txt -r tools/publication/requirements.txt
+../riskium-env/bin/python - <<'PYEXAMPLE'
+import sys
+sys.path.insert(0, 'tools')
+import run_relational_risk_nature as fixture
+import relational_risk_nature as api
+u = fixture.U
+db = fixture.fresh()
+fixture.later(db)
+for version in ('A-v1', 'A-v2', 'A-v3', 'B-v1', 'A-v4', 'U-v1', 'Z-v1'):
+    row = api.get(db, u(version))['row']
+    print(version, row['term_version_id'].split(':')[-1],
+          (row['context_version_id'] or 'NONE').split(':')[-1],
+          [v.split(':')[-1] for v in row['objective_version_ids']], row['readiness'])
+print('family', [r[0].split(':')[-1] for r in api.family(db, u('A-v1'))['lineage']])
+print('case-2', [r['version_id'].split(':')[-1] for r in api.by_case(db, u('case-2'))['rows']])
+db.close()
+PYEXAMPLE
+```
+
+On Windows, activate the environment or use `..\riskium-env\Scripts\python.exe` in place of `../riskium-env/bin/python`; run the Python example in a Python file if the shell does not support a heredoc.
+
+Expected complete printed values:
+
+```text
+A-v1 negative-v1 context-v1 ['objective-v1'] READY_FOR_DECLARED_RETRIEVAL
+A-v2 positive-v1 context-v2 ['objective-v2'] READY_FOR_DECLARED_RETRIEVAL
+A-v3 mixed-v1 context-v1 ['objective-v1'] READY_FOR_DECLARED_RETRIEVAL
+B-v1 other-negative-v1 context-v1 ['objective-v1'] READY_FOR_DECLARED_RETRIEVAL
+A-v4 positive-v2 context-v2 ['objective-v2'] READY_FOR_DECLARED_RETRIEVAL
+U-v1 negative-v1 NONE [] NOT_READY_CONTEXT_UNRECORDED
+Z-v1 negative-v1 context-empty-v1 [] NOT_READY_OBJECTIVES_UNRECORDED
+family ['A-v1', 'A-v2', 'A-v3']
+case-2 ['C-v1']
+```
+
+This uses synthetic source records and an in-memory populated database. `fresh()` constructs the prior schema-9 population, upgrades additively and issues the declared records. `later()` adds the unlinked A-v4 bundle. No latest-version argument is implicit.
+
+For complete literal rows, sources, dependencies and RDF triples, inspect [the committed actual receipt](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/integration/v0.3.7/inputs/r2-completion.json) and [the R1 literal oracles](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/implementation/relational/0.9.0/query-oracles.json). Run `python tools/audit_risk_nature_alignment.py --check` at the pinned source to reconcile them. `python tools/run_relational_risk_nature.py --output build/nature-runtime.json` replays 59 controls and honestly leaves the external hosted-download control pending; the separately completed receipt in [#65](https://github.com/ArazSaieArasi3/riskium/issues/65) records its actual independent readback.
+
+The immutable published **v0.3.6 offline package** is a separate reproduction path below. The v0.3.7 development example is not an offline release archive.
+
 Begin with the exact artifact and source you want to inspect. The published **[v0.3.6 source](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6)** contains the code, fixed expectations and saved receipts for that release. A new run has its own source and runtime; it does not replace the historical evidence automatically.
 
 ## Get and verify the release
@@ -21,7 +77,7 @@ For Git-aware source and documentation checks, use a full Git checkout, then sel
 ```bash
 git checkout v0.3.6
 git rev-parse HEAD
-python -m venv .venv-shacl
+python -m venv ../riskium-env-shacl
 . .venv-shacl/bin/activate
 python -m pip install -r tools/requirements-shacl.txt -r tools/publication/requirements.txt
 python tools/run_relational_source_scenario.py --check
@@ -73,7 +129,7 @@ X's withdrawal preserves both earlier answers. Y keeps its separate selected bun
 
 At the exact v0.3.6 source above, run `python tools/run_assessment_selection.py --output build/asl-report.json`, `python tools/audit_assessment_alignment.py --check` and `python -m unittest discover -s tests -p test_assessment_alignment.py -v`. Expect **44 PASS, zero FAIL and zero ERROR**, and **460 accounted routes**. Those are bounded synthetic engineering outcomes, separate from the historical 54/54/62/43 populations. The published-source suite runner executes the ten frozen older reader tests at their own reviewed source; a direct unqualified discovery command does not resolve their historical publisher contract.
 
-Documentation 0.4.3 lives after the source-release checkpoint. Use a full checkout of the documentation commit named in the page's source record, install `tools/publication/requirements.txt`, then run:
+Documentation 0.4.4 lives after the source-release checkpoint. Use a full checkout of the documentation commit named in the page's source record, install `tools/publication/requirements.txt`, then run:
 
 ```bash
 python tools/publication/released_documentation.py --check
@@ -91,8 +147,8 @@ If Git-history checks fail, verify that the checkout includes the pinned history
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Reproduce.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Reproduce.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Reproduce.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Reproduce.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `d519ac13094b9a15129551189d2851280df0bbccf0465042d0409086fb936adf`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
+Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `6105d931386ec650c58ccdc662db0a515de524c6162e8ac2b084ce97de6d94a7`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
