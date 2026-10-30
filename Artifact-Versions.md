@@ -1,46 +1,31 @@
 # Versions and artifact roles
 
-## Published package and executed development
-
-| Artifact role | Current identity | Source |
+| Artifact role | Identity | Scope |
 | --- | --- | --- |
-| Published source package | **v0.3.6**; SQL 0.8.0/schema 9 | [Immutable tag and six assets](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6) |
-| Next proposed package | **v0.3.7**, pending final freeze/publication | [#66](https://github.com/ArazSaieArasi3/riskium/issues/66) |
-| Executed development component | SQL **0.9.0/schema 10** | [Exact runtime source](https://github.com/ArazSaieArasi3/riskium/commit/7f3f8440b22690d28cea750bd441dde78b1e0337) |
-| Development trace overlay | Consistency **0.5.0**, 470 routes | [Exact integration source](https://github.com/ArazSaieArasi3/riskium/commit/674886381b5520e0771b3a958919e735327572c2) |
-| Shared current explanation | Documentation **0.4.4** | Source and actual channel verification are linked from [#66](https://github.com/ArazSaieArasi3/riskium/issues/66) |
-| Native model and OWL | **0.3.1** | Unchanged authoritative semantic source |
-| Approved manuscript | **7.0.8** | Later engineering remains outside its approved claims |
-
-The documentation 0.4.2 checkpoint stays inside v0.3.6. Documentation 0.4.3 remains preserved as a dated post-publication explanation. The version tables below retain the published baseline.
-
-**[v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6) is the published source distribution.** It selects SQL **0.8.0 / schema 9**, current consistency **0.4.0** and the reviewed **0.4.2** reader checkpoint. Maintained documentation **0.4.4** updates the explanation after publication. Source, model, documentation and manuscript versions describe different artifacts.
-
-| Artifact | Version | Role |
-| --- | --- | --- |
-| Published source distribution | **v0.3.6** | 30 selected components and six independently verified assets |
-| Native conceptual model / exchange / bounded OWL | **0.3.1** | Unchanged semantic source and bounded representations |
+| Published source package | **v0.3.7** | 31 components, 904 selected files, 82 dependencies and six verified assets |
+| Risk-nature SQL/API | **0.9.0/schema 10** | 60 controls and 51 negative variants; exact versions, context, sources and correction history |
+| Current consistency | **0.5.0** | 470 routes; 306 native dispositions retained and 31 bounded nature-task witnesses |
+| Reader checkpoint inside the package | **0.4.4** | Reviewed prepublication explanation retained with its dated wording |
+| Maintained Wiki/Pages reader | **0.4.5** | Shared current publication status and reading paths |
+| Native model, exchange and bounded OWL | **0.3.1** | Unchanged semantic source and bounded representations |
 | Ontology requirements (ORSD) | **0.4.3** | Original definitions, priorities and acceptance populations |
-| Original relational requirements (DRSD) | **0.1.0** | Original requirements; later profiles have explicit supplements |
-| Public SQL profiles | **0.1.0–0.8.0** | Additive profiles through schema 9; whole-assessment selection is 0.8.0 |
-| Current consistency | **0.4.0** | 460 accounted routes and 49 scoped current claim routes |
-| Reader checkpoint selected in v0.3.6 | **0.4.2** | The release retains its R4 prepublication wording as a dated source |
-| Maintained Wiki/Pages explanation | **0.4.4** | Shared guides, current published status, reading paths and evidence links |
-| Approved manuscript | **7.0.8** | Checked baseline; later engineering is not silently added to its claims |
+| Original relational requirements (DRSD) | **0.1.0** | Later profiles retain explicit supplements |
+| Approved manuscript | **7.0.8** | Later engineering is outside its approved claims |
+| Next source release | **Unallocated** | [#37 → #13](Work-Plan), then supported #4/#5 consolidation |
+
+The [exact v0.3.7 release](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7) points to `86accc6695e4738dd1337d5b9addd73b82c73c3d`. Its archive contains **1,365 tracked files**. All **779 protected v0.3.6 files** are retained. [The publication record](https://github.com/ArazSaieArasi3/riskium/issues/66) verifies the actual public downloads and preserves all thirteen prior release inventories, their tags and seventy assets.
 
 ## Current views and frozen history
 
-Wiki and `/current/` are maintained reading surfaces. They point to governed sources and exact publication evidence. Cite a specific source tag or commit for reproduction rather than assuming a current page will always retain the same wording. The release's `artifact-versions.json` binds 780 selected source files and 74 dependency edges; all 687 selected v0.3.5 hashes were preserved. Source-file accounting is not semantic validation.
+Wiki and `/current/` are maintained reading surfaces. Use an exact tag or commit for reproduction. The package's documentation 0.4.4 checkpoint and earlier 0.4.1–0.4.3 namespaces remain preserved. Their pending-release language describes their own dated checkpoints.
 
-The [version index](https://arazsaiearasi3.github.io/riskium/versions/index.html) retains four frozen documentation snapshots. The old 0.4.1 repository landing and 0.4.2 guide namespaces also remain available. Their statements about a pending release describe their own checkpoints, not the current release state.
-
-At this maintenance checkpoint there are **thirteen published source releases**: seven development prereleases and six stable source distributions. The [v0.3.6 completion record](https://github.com/ArazSaieArasi3/riskium/issues/61#issuecomment-6507087968) verifies all six public downloads, the exact tag/Latest source and twelve prior inventories. Documentation 0.4.4 is not a fourteenth source release. The next **proposed** source distribution is v0.3.7; its declaration, implementation and publication gates remain [planned work](Work-Plan).
+The [version index](https://arazsaiearasi3.github.io/riskium/versions/index.html) retains four frozen documentation snapshots. There are now **fourteen published source releases**: seven historical prereleases and seven stable distributions. Reader 0.4.5 is a status-maintenance version, not another source release. Source-file accounting and software tests do not establish semantic acceptance.
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Artifact-Versions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Artifact-Versions.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Artifact-Versions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Artifact-Versions.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `98a58388c8fb8b59cdcda6a5b5e3ebfcbbf65524284dff9971aef7ccfd3fcff8`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `6b92588c203a328eb351890730af939f9ec0458f8d22d1c8199e716b179843e1`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
