@@ -12,7 +12,7 @@ cd riskium
 The remaining commands run inside that folder:
 
 ```sh
-git checkout --detach 674886381b5520e0771b3a958919e735327572c2
+git checkout --detach 86accc6695e4738dd1337d5b9addd73b82c73c3d
 python -m venv ../riskium-env
 ../riskium-env/bin/python -m pip install -r tools/requirements-shacl.txt -r tools/publication/requirements.txt
 ../riskium-env/bin/python - <<'PYEXAMPLE'
@@ -54,9 +54,9 @@ This uses synthetic source records and an in-memory populated database. `fresh()
 
 For complete literal rows, sources, dependencies and RDF triples, inspect [the committed actual receipt](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/integration/v0.3.7/inputs/r2-completion.json) and [the R1 literal oracles](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/implementation/relational/0.9.0/query-oracles.json). Run `python tools/audit_risk_nature_alignment.py --check` at the pinned source to reconcile them. `python tools/run_relational_risk_nature.py --output build/nature-runtime.json` replays 59 controls and honestly leaves the external hosted-download control pending; the separately completed receipt in [#65](https://github.com/ArazSaieArasi3/riskium/issues/65) records its actual independent readback.
 
-The immutable published **v0.3.6 offline package** is a separate reproduction path below. The v0.3.7 development example is not an offline release archive.
+The same nature example is included in the published **v0.3.7 offline package**. Its standard-library verifier is the release reproduction path below; running Git-aware checks requires a full checkout.
 
-Begin with the exact artifact and source you want to inspect. The published **[v0.3.6 source](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6)** contains the code, fixed expectations and saved receipts for that release. A new run has its own source and runtime; it does not replace the historical evidence automatically.
+Begin with the exact artifact and source you want to inspect. The published **[v0.3.7 source](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7)** contains the code, fixed expectations and saved receipts for that release. A new run has its own source and runtime; it does not replace the historical evidence automatically.
 
 ## Get and verify the release
 
@@ -64,21 +64,21 @@ Download all six assets from the exact release page into one directory. From tha
 
 ```bash
 sha256sum -c SHA256SUMS.txt
-tar -xzf riskium-v0.3.6-source.tar.gz
-python v0.3.6/tools/release_v036.py verify --folder . --source 58ff468ec4e8f3500ace6869601a25ea263c3d9f
+tar -xzf riskium-v0.3.7-source.tar.gz
+python -S v0.3.7/tools/releases/v037/freeze.py verify --folder . --source 86accc6695e4738dd1337d5b9addd73b82c73c3d
 ```
 
-Expected result: the five listed payloads report `OK`, and the extracted standard-library-only verifier reports `V036_SIX_ASSET_OFFLINE_PASS` without requiring Git. Inspect `source-manifest.json` for the archived paths and exact source identity. The [publication record](https://github.com/ArazSaieArasi3/riskium/issues/61#issuecomment-6507087968) reports independent byte checks for all 1,234 archived source files. `freeze-receipt.json` records the earlier freeze phase; the publication record supplies the later public-download evidence.
+Expected result: the five listed payloads report `OK`, and the extracted standard-library-only verifier reports `V037_SIX_ASSET_OFFLINE_PASS` without requiring Git. Inspect `source-manifest.json` for the archived paths and exact source identity. The [publication record](https://github.com/ArazSaieArasi3/riskium/issues/66) reports independent byte checks for all 1,365 archived source files. `freeze-receipt.json` records the earlier freeze phase; the publication record supplies the later public-download evidence.
 
 ## Run the public software checks
 
 For Git-aware source and documentation checks, use a full Git checkout, then select the release:
 
 ```bash
-git checkout v0.3.6
+git checkout v0.3.7
 git rev-parse HEAD
 python -m venv ../riskium-env-shacl
-. .venv-shacl/bin/activate
+. ../riskium-env-shacl/bin/activate
 python -m pip install -r tools/requirements-shacl.txt -r tools/publication/requirements.txt
 python tools/run_relational_source_scenario.py --check
 python tools/run_relational_source_scenario_lineage.py --check
@@ -88,7 +88,7 @@ python tools/audit_current_alignment.py --check
 python tools/run_v036_versioned_suite.py
 ```
 
-`HEAD` should be `58ff468ec4e8f3500ace6869601a25ea263c3d9f`. At publication, the source-qualified suite passed **533 current tests and ten pinned historical reader tests**; the four SQL populations contained **54, 54, 62 and 43 fixed controls**, respectively. Runners compare their observed results with the declared expectations and fail on differences. Runtime-specific values follow each receipt's rules. The retained v0.3.5 28-core/13-release gate populations describe their historical checkpoint. The later v0.3.6 freeze binds its actual suite, reader and affected-check receipts separately; these are not additional independent scientific experiments.
+`HEAD` should be `86accc6695e4738dd1337d5b9addd73b82c73c3d`. At publication, the source-qualified suite passed **577 current tests and 16 unchanged historical reader tests**; the four SQL populations contained **54, 54, 62 and 43 fixed controls**, respectively. Runners compare their observed results with the declared expectations and fail on differences. Runtime-specific values follow each receipt's rules. The retained v0.3.5 28-core/13-release gate populations describe their historical checkpoint. The later v0.3.6 freeze binds its actual suite, reader and affected-check receipts separately; these are not additional independent scientific experiments.
 
 An extracted source archive supports its documented offline checks; commands that inspect Git history need a full checkout. [The formal-method guide](Formalization) identifies reasoner/SHACL prerequisites and commands separately. Running this software sequence does not repeat every historical engine experiment.
 
@@ -127,13 +127,13 @@ X's withdrawal preserves both earlier answers. Y keeps its separate selected bun
 
 ## Rebuild the maintained documentation
 
-At the exact v0.3.6 source above, run `python tools/run_assessment_selection.py --output build/asl-report.json`, `python tools/audit_assessment_alignment.py --check` and `python -m unittest discover -s tests -p test_assessment_alignment.py -v`. Expect **44 PASS, zero FAIL and zero ERROR**, and **460 accounted routes**. Those are bounded synthetic engineering outcomes, separate from the historical 54/54/62/43 populations. The published-source suite runner executes the ten frozen older reader tests at their own reviewed source; a direct unqualified discovery command does not resolve their historical publisher contract.
+At the historical v0.3.6 source `58ff468ec4e8f3500ace6869601a25ea263c3d9f`, run `python tools/run_assessment_selection.py --output build/asl-report.json`, `python tools/audit_assessment_alignment.py --check` and `python -m unittest discover -s tests -p test_assessment_alignment.py -v`. Expect **44 PASS, zero FAIL and zero ERROR**, and **460 accounted routes**. Those are bounded synthetic engineering outcomes, separate from the historical 54/54/62/43 populations. The published-source suite runner executes the ten frozen older reader tests at their own reviewed source; a direct unqualified discovery command does not resolve their historical publisher contract.
 
-Documentation 0.4.4 lives after the source-release checkpoint. Use a full checkout of the documentation commit named in the page's source record, install `tools/publication/requirements.txt`, then run:
+Documentation 0.4.5 lives after the source-release checkpoint. Use a full checkout of the documentation commit named in the page's source record, install `tools/publication/requirements.txt`, then run:
 
 ```bash
-python tools/publication/released_documentation.py --check
-python tools/publication/released_documentation.py --output build/released-site
+python tools/publication/released_nature_documentation.py --check
+python tools/publication/released_nature_documentation.py --output build/released-site
 ```
 
 Expected result: local guide, link, source-binding and frozen-snapshot checks pass, and a static site appears under `build/released-site`. This builds a local package. Live publication agreement requires separate actual Wiki/HTTP readback.
@@ -147,8 +147,8 @@ If Git-history checks fail, verify that the checkout includes the pinned history
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Reproduce.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Reproduce.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Reproduce.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Reproduce.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `6105d931386ec650c58ccdc662db0a515de524c6162e8ac2b084ce97de6d94a7`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `36a30f43ed19b5e9939636022a8176f8815889b93e64aedf39ed6b73b7a6afd3`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
