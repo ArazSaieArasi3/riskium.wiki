@@ -15,8 +15,8 @@ The preferred artifact title is **Riskium: An Ontology for Modeling Enterprise R
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Citation.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Citation.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Citation.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Citation.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `035b5f5136571cef218fbcb16abd6907e782f7212bba6c2d6a79ce34bea5f2e5`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
+Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `035b5f5136571cef218fbcb16abd6907e782f7212bba6c2d6a79ce34bea5f2e5`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
