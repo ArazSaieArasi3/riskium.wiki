@@ -2,7 +2,7 @@
 
 ## Risk-nature retrieval
 
-The **SQL 0.9.0/schema 10 development implementation** retrieves a source-qualified nature assertion version and its exact term, local scheme, context, objective and recording-entry versions. It adds eight guarded tables to the populated schema-9 baseline; the existing published SQL 0.8.0/schema 9 distribution remains v0.3.6.
+The **published SQL 0.9.0/schema 10 implementation** retrieves a source-qualified nature assertion version and its exact term, local scheme, context, objective and recording-entry versions. It adds eight guarded tables to the populated schema-9 baseline; the preceding SQL 0.8.0/schema 9 distribution remains available in v0.3.6; v0.3.7 adds the nature task.
 
 | Operation | Required identifier | Returned meaning |
 | --- | --- | --- |
@@ -51,8 +51,8 @@ All 306 native IDs retain current dispositions. **236 are deferred**, with fourt
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Database-Assurance.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Database-Assurance.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Database-Assurance.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Database-Assurance.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `7cbdb881fc2b5a6bb2a0cc0f60d7cae514f59a78bcbb0d8b7191c37f5630196b`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `d966f26346e0839d455432718484ff1ce84ca6240f13359ed0d1d4c09e82f191`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
