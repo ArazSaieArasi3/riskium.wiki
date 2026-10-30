@@ -853,11 +853,13 @@ The 25 detailed clauses above retain their original scientific populations and a
 
 The published v0.3.6 distribution additionally selects SQL 0.8.0 (44 assessment-selection controls) and consistency 0.4.0 (460 accounted routes). These documentary selection and history contracts introduce no new native OWL predicate and do not rerun or enlarge the historical engine populations. [Database assurance](Database-Assurance) explains the released task.
 
+Published v0.3.7 subsequently adds SQL 0.9.0/schema 10 risk-nature retrieval (60 controls and 51 negative variants) and consistency 0.5.0 (470 routes). This package introduces no new native OWL predicate or new HermiT/SHACL engine population. Model and OWL remain 0.3.1.
+
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Formalization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Formalization.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Formalization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Formalization.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `d07964e190f5bfc1376ac3f9b8d58e7c194ae30f7dbb03dc19e27c1bdc8bf9d1`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `056f5a43f50490649b02f3a6b92c18261c25fddff82f885936c5e45a6f4ffce3`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
