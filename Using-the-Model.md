@@ -50,8 +50,8 @@ Follow [reproduction](Reproduce), declare the task and expected counterexamples,
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Using-the-Model.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Using-the-Model.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Using-the-Model.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Using-the-Model.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `b9676322c3daf51fa20b5e93fb0dc960faa386956a07d4d54317f155a578efe2`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `b9676322c3daf51fa20b5e93fb0dc960faa386956a07d4d54317f155a578efe2`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
