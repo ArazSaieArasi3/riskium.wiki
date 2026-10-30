@@ -4,7 +4,7 @@ The [dated OntoSPK comparison](https://github.com/ArazSaieArasi3/riskium/blob/58
 
 ## Current reading surfaces
 
-The current explanation is shared between native Wiki and Pages. Pages also exposes the conceptual reference, bounded OWL/WIDOCO reference, graph tools, downloads and four frozen documentation snapshots. Source **v0.3.6** is published; documentation **0.4.4** maintains its reader-facing explanation.
+The current explanation is shared between native Wiki and Pages. Pages also exposes the conceptual reference, bounded OWL/WIDOCO reference, graph tools, downloads and four frozen documentation snapshots. Source **v0.3.7** is published; documentation **0.4.5** maintains its reader-facing explanation.
 
 The Wiki provides curated explanations and reader navigation. Pages adds generated references and interactive exploration. Both point to the same governed sources rather than defining separate models. [Visualization](Visualization) explains the roles of each reference tool.
 
@@ -17,8 +17,8 @@ Available reading routes support inspection and reproduction. They do not establ
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Publication-Comparison.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Publication-Comparison.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Publication-Comparison.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Publication-Comparison.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `d4e05821b582774984e6a989d5aa9ab58442f138fb5128dcee52451163bc3bc4`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `b0fa0f3e9ec16e46812eca34e9dc76f214ddc90efa109c813d1ad294a9949fd0`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
