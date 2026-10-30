@@ -1,1 +1,1 @@
-Documentation **0.4.4** · Model **0.3.1** · [Source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6) · [Pages](https://arazsaiearasi3.github.io/riskium/current/index.html) · [Citation](Citation) · [Limitations](Limitations)
+Documentation **0.4.5** · Model **0.3.1** · [Source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7) · [Pages](https://arazsaiearasi3.github.io/riskium/current/index.html) · [Citation](Citation) · [Limitations](Limitations)
