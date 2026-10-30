@@ -1,5 +1,11 @@
 # Release, documentation and citation
 
+## Next source distribution
+
+**v0.3.7 is in preparation.** Its nature-task SQL/API and trace are executed development, explained in this reader. The currently downloadable package is still **v0.3.6**. [#66](https://github.com/ArazSaieArasi3/riskium/issues/66) records actual reader acceptance separately from the later exact-source freeze and publication. The next package must select exact component versions, pass final compatibility, freeze six assets, verify an extracted offline validator and independently verify its actual public downloads, tag/source/Latest and all previous inventories.
+
+Use [the development reproduction](Reproduce#risk-nature-example) to inspect the nature task now. Use the published package and checksums below to reproduce v0.3.6. Neither path silently changes the native model/OWL version 0.3.1.
+
 **[v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6) is published.** The distribution selects 30 components, including assessment selection 0.8.0, current consistency 0.4.0 and the reviewed documentation 0.4.2 checkpoint. All six uploaded assets were independently downloaded and verified against the authenticated freeze.
 
 ## Choose the right version
@@ -7,12 +13,12 @@
 | Need | Use |
 | --- | --- |
 | Cite or reproduce the released artifacts | [Exact v0.3.6 release](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6), checksums, source manifest and artifact-versions.json |
-| Read the maintained explanation | Documentation **0.4.3**, on [Wiki](https://github.com/ArazSaieArasi3/riskium/wiki) or [Pages](https://arazsaiearasi3.github.io/riskium/current/index.html) |
+| Read the maintained explanation | Documentation **0.4.4**, on [Wiki](https://github.com/ArazSaieArasi3/riskium/wiki) or [Pages](https://arazsaiearasi3.github.io/riskium/current/index.html) |
 | Inspect conceptual or formal meaning | Model **0.3.1**, its [native source](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json) and [bounded OWL mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/owl-mapping-review.md) |
 | Compare documentation checkpoints | [Four frozen snapshots](https://arazsaiearasi3.github.io/riskium/versions/index.html) and preserved source namespaces |
 | Identify the approved paper baseline | Manuscript **7.0.8**; [paper alignment](Traceability) |
 
-Documentation 0.4.3 maintains published status and shared reading paths. It creates no new source distribution, native model or manuscript revision. The release's original 0.4.2 source checkpoint and the four frozen snapshots retain their bytes and dated statements.
+Documentation 0.4.4 maintains published status and shared reading paths. It creates no new source distribution, native model or manuscript revision. The release's original 0.4.2 source checkpoint and the four frozen snapshots retain their bytes and dated statements.
 
 ## Download and verify
 
@@ -34,8 +40,8 @@ Source: `58ff468ec4e8f3500ace6869601a25ea263c3d9f`. Release ID: `428331704`. Pub
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Publication.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Publication.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Publication.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Publication.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `adf685c9a76e681083b673606c701a9926d9f549a21873d24c096b525eb45baa`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
+Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `66bcf0df7a4971a45d306db6ca630367b24ba51befeee3c0a74750230a8f5c8a`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
