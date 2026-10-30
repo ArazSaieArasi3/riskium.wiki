@@ -9,7 +9,7 @@ The completed development runtime has **60 fixed controls**, **51 concrete malfo
 | R2 runtime | `7f3f8440b22690d28cea750bd441dde78b1e0337`; hosted Python 3.12.15 / SQLite 3.45.1; local full vectors Python 3.12.14 / SQLite 3.53.1 |
 | R3 alignment | `674886381b5520e0771b3a958919e735327572c2`; 560 current software tests plus 12 historical reader tests; all alignment and independently downloaded artifact checks passed |
 | Native/task routes | 31 bounded documentary projection witnesses, with historical mapping dispositions preserved |
-| Reader delivery | Documentation 0.4.4; actual rendered/keyboard and cross-channel observations are recorded separately in [#66](https://github.com/ArazSaieArasi3/riskium/issues/66) |
+| Reader delivery | Documentation 0.4.5; actual rendered/keyboard and cross-channel observations are recorded separately in [#66](https://github.com/ArazSaieArasi3/riskium/issues/66) |
 
 The [complete actual R2 receipt](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/integration/v0.3.7/inputs/r2-completion.json) and [R3 completion](https://github.com/ArazSaieArasi3/riskium/issues/66) preserve source roles. A raw hosted runtime report honestly retains F60 pending until its independent download. The completed receipt records that later phase. These are software and finite projection results; original HermiT/SHACL populations, organizational admission and independent semantic judgments remain distinct below.
 
@@ -56,8 +56,8 @@ The [v0.3.6 completion record](https://github.com/ArazSaieArasi3/riskium/issues/
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Evaluation.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Evaluation.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Evaluation.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Evaluation.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `6086276bd7f2e29c29fc2b7bf9018c1dddf6970dd25e92dc0f43cd7792b608ea`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `d9bcff4323bb3602bd04d3a1e895844e0d4ef4960a71d367f5eade21be02d7f9`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
