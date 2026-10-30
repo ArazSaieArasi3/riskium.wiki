@@ -1,5 +1,20 @@
 # Database assurance
 
+## Risk-nature retrieval
+
+The **SQL 0.9.0/schema 10 development implementation** retrieves a source-qualified nature assertion version and its exact term, local scheme, context, objective and recording-entry versions. It adds eight guarded tables to the populated schema-9 baseline; the existing published SQL 0.8.0/schema 9 distribution remains v0.3.6.
+
+| Operation | Required identifier | Returned meaning |
+| --- | --- | --- |
+| `get(db, version)` | Exact issued version, such as A-v1 | Complete literal row, original source JSON by role, pinned dependency rows and explicit non-endorsement envelope |
+| `by_case(db, case)` | Known case identity | Every issued report for that case; a known empty case returns an empty list, an unknown case is rejected |
+| `family(db, root)` | Explicit issued root version | Only that root and declared correction descendants, including branches; no automatic latest or preferred report |
+| `native_graph(db, version)` | Exact issued version | Separate named-graph projection using unchanged model 0.3.1 identifiers |
+
+[The domain example](Using-the-Model#risk-nature-history) explains the result before its implementation. [The executable example](Reproduce#risk-nature-example) supplies prerequisites, source pins and fixed expected answers. [Schema dictionary](https://github.com/ArazSaieArasi3/riskium/blob/7f3f8440b22690d28cea750bd441dde78b1e0337/implementation/relational/0.9.0/schema-dictionary.md) and [runtime guide](https://github.com/ArazSaieArasi3/riskium/blob/7f3f8440b22690d28cea750bd441dde78b1e0337/implementation/relational/0.9.0/README.runtime.md) define fields, keys, guards, transactions and the trusted-digest recovery boundary.
+
+No new native correction predicate or direct assertion-to-objective relation is introduced. Context-to-objective RK2-011 remains the native route. A separate engineering correction declaration records the documentary claim. Sources are attributed records, not verified authority or independent corroboration.
+
 The current public SQLite implementation is a sequence of additive, separately versioned profiles. It preserves original model identities and declares supplementary application fields explicitly. The [original DRSD](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/requirements/relational-requirements.json) and [earlier assessment assurance](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/docs/relational-assurance.md) retain their original source populations.
 
 | Profile | Bounded behavior | Actual evidence |
@@ -36,8 +51,8 @@ All 306 native IDs retain current dispositions. **236 are deferred**, with fourt
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Database-Assurance.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Database-Assurance.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Database-Assurance.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Database-Assurance.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `9d41d25e0c6fb7f28e71fff253fe26ba466f4c9ced79b66ef133e97078b5a697`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
+Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `7cbdb881fc2b5a6bb2a0cc0f60d7cae514f59a78bcbb0d8b7191c37f5630196b`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
