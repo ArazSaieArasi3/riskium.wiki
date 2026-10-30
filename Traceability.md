@@ -2,7 +2,7 @@
 
 ## Executed nature-task alignment
 
-The proposed v0.3.7 integration adds **consistency 0.5.0**: [470 routes](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/consistency/current-0.5.0/traceability.json) retain all 460 predecessor rows and add ten nature requirements. [All 306 native dispositions](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/consistency/current-0.5.0/native-accounting.json) keep their original definitions and historical status, with separate finite witnesses for **31 selected routes**. Twenty witnesses concern historically deferred identities; the original **236 deferred mappings remain 236**. Projection evidence does not establish complete native mapping or identity semantics.
+The published v0.3.7 integration adds **consistency 0.5.0**: [470 routes](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/consistency/current-0.5.0/traceability.json) retain all 460 predecessor rows and add ten nature requirements. [All 306 native dispositions](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/consistency/current-0.5.0/native-accounting.json) keep their original definitions and historical status, with separate finite witnesses for **31 selected routes**. Twenty witnesses concern historically deferred identities; the original **236 deferred mappings remain 236**. Projection evidence does not establish complete native mapping or identity semantics.
 
 A concrete reviewer route is **NRA-02** in the [contract](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/implementation/relational/0.9.0/contract.json): follow its original RKRS and DBR IDs and native clauses, its fixed controls, the [declared expected rows](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/implementation/relational/0.9.0/query-oracles.json), then the [separate actual receipt](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/integration/v0.3.7/inputs/r2-completion.json). The receipt's `actual_local_full_vectors` preserves every complete query/source/dependency vector and all eight graph-specific triple sets. `actual_hosted_and_independent_completion` preserves controls, runtimes and the actual downloaded CI proof. Each version graph is inspected independently; combining A-v1/A-v2/A-v3 would introduce three distinct nature terms and is rejected by the differential oracle.
 
@@ -28,7 +28,7 @@ The actual approved **7.0.8 Word/PDF** bytes matched delivery hashes and sizes. 
 
 ## Publication and acceptance
 
-The earlier published [v0.3.5 package](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5) includes the selected consistency sources. Its freeze repeated affected alignment and channel checks, and its six public assets were independently verified. Documentation 0.4.4 explains the later v0.3.6 selection while preserving this earlier checkpoint and its released sources.
+The earlier published [v0.3.5 package](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.5) includes the selected consistency sources. Its freeze repeated affected alignment and channel checks, and its six public assets were independently verified. Documentation 0.4.5 explains the later v0.3.7 selection while preserving this earlier checkpoint and its released sources.
 
 Trace accounting and channel agreement do not establish complete native mapping, original MUST fulfillment, semantic correctness or submission readiness. [Evaluation](Evaluation) separates the evidence populations; [the work plan](Work-Plan) identifies the remaining decisions.
 
@@ -42,8 +42,8 @@ The [consistency checkpoint](https://github.com/ArazSaieArasi3/riskium/issues/54
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Traceability.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Traceability.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Traceability.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Traceability.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `798fc444517c0fd9c16aae1edd8d853042cc742ba1592639b8c59191bb23fbe2`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `4369a2516d45f2a6fe32cbbe1ebd0a7f61e546357d17b6288438f3f4ad32e823`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
