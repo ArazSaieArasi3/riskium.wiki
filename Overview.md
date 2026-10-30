@@ -21,8 +21,8 @@ For a concrete inspection task, read [using the model](Using-the-Model). For a r
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Overview.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Overview.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Overview.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Overview.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `cb0d8b99c9de9b242c62e3914cbbda9e1de80128e7320057904bee18821db88b`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
+Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `cb0d8b99c9de9b242c62e3914cbbda9e1de80128e7320057904bee18821db88b`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
