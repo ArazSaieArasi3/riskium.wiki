@@ -1,5 +1,27 @@
 # Inspect and use the model
 
+## Risk-nature history
+
+A source reports an **unfavorable** effect on a delivery objective. It later declares two alternative corrections: one **favorable**, one **mixed**. A second source retains its own unfavorable report. Riskium keeps each report, source and recorded context separately. It does not choose which report is true.
+
+| Exact version | Recorded nature and pins | Relationship |
+| --- | --- | --- |
+| A-v1 | Unfavorable; context-v1, objective-v1 | Original report; two recording revisions |
+| A-v2 | Favorable; context-v2, objective-v2 | Explicit correction of A-v1 |
+| A-v3 | Mixed; context-v1, objective-v1 | Alternative correction of A-v1 |
+| B-v1 | Unfavorable in another local scheme; context-v1, objective-v1 | Independent documentary report; corroboration unassessed |
+| A-v4 | Favorable with later term/scheme versions | Later issue without a correction declaration; outside A-v1's correction family |
+
+Retrieving A-v1 keeps its original values after A-v2 or A-v4 exists. The correction family rooted at A-v1 contains **A-v1, A-v2 and A-v3**. An entry's revision chain alone does not establish a correction. These records are an authored synthetic example.
+
+## Missing information and readiness
+
+A record without a mandatory case, nature term or source stays **raw**. It does not acquire an invented case identity or become an issued assertion. An **issued documentary version** is sealed content that passed its declared storage contract. That status does not establish that its report is true.
+
+Context is optional in the native relation. An issued version without context is **NOT_READY_CONTEXT_UNRECORDED** for this retrieval task. A context without objective pins yields **NOT_READY_OBJECTIVES_UNRECORDED**. Both retain their actual missing values. A complete pinned context with explicit objective versions is **READY_FOR_DECLARED_RETRIEVAL**. This is task readiness, not factual correctness, decision approval or a risk score.
+
+Use an exact issued version identifier to ask what it recorded. Use a case query to inspect all issued reports for that case. Use an explicit root version to inspect declared correction branches. [Reproduce](Reproduce#risk-nature-example) shows exact IDs and expected answers.
+
 Begin with the [scope](Scope), then choose a question: identify a case, interpret an assessment, follow a documentary version or inspect supporting evidence. The [term search](https://arazsaiearasi3.github.io/riskium/current/reference/search.html) leads to definitions and the views that actually contain each term.
 
 ## Keep the entities distinct
@@ -28,8 +50,8 @@ Follow [reproduction](Reproduce), declare the task and expected counterexamples,
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Using-the-Model.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Using-the-Model.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Using-the-Model.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Using-the-Model.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `b1912bdf48b7fe9da22d5ee98055b5c70548c6c8724077c62eeb8f92af14b442`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
+Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `b9676322c3daf51fa20b5e93fb0dc960faa386956a07d4d54317f155a578efe2`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
