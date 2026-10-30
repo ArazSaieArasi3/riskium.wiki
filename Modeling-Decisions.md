@@ -29,8 +29,8 @@ The native exchange now has official schema and SDK interoperability checks, pre
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Decisions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Decisions.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Decisions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Decisions.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `e0296cd25d5c698b3b9a210b573e202815e47f33e733d1d93d28e1597050309d`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
+Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `e0296cd25d5c698b3b9a210b573e202815e47f33e733d1d93d28e1597050309d`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
