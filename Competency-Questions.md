@@ -17,8 +17,8 @@ CQ06 separately inspects 13 source statements. CQ07/CQ08 separately inspect five
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Competency-Questions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Competency-Questions.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Competency-Questions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Competency-Questions.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `91b6e9d68dd00a8aad101a7e1cd4725030abe0a2f737498be3383e10e6446626`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `91b6e9d68dd00a8aad101a7e1cd4725030abe0a2f737498be3383e10e6446626`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
