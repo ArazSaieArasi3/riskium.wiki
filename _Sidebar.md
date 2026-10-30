@@ -1,6 +1,6 @@
 **Riskium**
 
-[Home](Home) · [Published v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6)
+[Home](Home) · [Published v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7)
 
 ### Understand
 
