@@ -1,47 +1,47 @@
 # Release, documentation and citation
 
-## Next source distribution
+## Published source distribution
 
-**v0.3.7 is in preparation.** Its nature-task SQL/API and trace are executed development, explained in this reader. The currently downloadable package is still **v0.3.6**. [#66](https://github.com/ArazSaieArasi3/riskium/issues/66) records actual reader acceptance separately from the later exact-source freeze and publication. The next package must select exact component versions, pass final compatibility, freeze six assets, verify an extracted offline validator and independently verify its actual public downloads, tag/source/Latest and all previous inventories.
+**[v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7) is published.** It delivers bounded, source-qualified risk-nature assertion retrieval, preserving exact term/scheme versions, context and objectives, documentary sources, independent correction branches and append-only recording history. It makes no implicit latest-version or truth choice.
 
-Use [the development reproduction](Reproduce#risk-nature-example) to inspect the nature task now. Use the published package and checksums below to reproduce v0.3.6. Neither path silently changes the native model/OWL version 0.3.1.
-
-**[v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6) is published.** The distribution selects 30 components, including assessment selection 0.8.0, current consistency 0.4.0 and the reviewed documentation 0.4.2 checkpoint. All six uploaded assets were independently downloaded and verified against the authenticated freeze.
+The exact source is `86accc6695e4738dd1337d5b9addd73b82c73c3d`. The package selects **31 components, 904 selected files and 82 dependency edges**: SQL **0.9.0/schema 10**, consistency **0.5.0** with **470 routes**, and reviewed documentation **0.4.4**. The full archive contains **1,365 tracked source files**. All **779 protected v0.3.6 files** remain intact. All six public assets were independently downloaded and matched against the authenticated freeze.
 
 ## Choose the right version
 
 | Need | Use |
 | --- | --- |
-| Cite or reproduce the released artifacts | [Exact v0.3.6 release](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6), checksums, source manifest and artifact-versions.json |
-| Read the maintained explanation | Documentation **0.4.4**, on [Wiki](https://github.com/ArazSaieArasi3/riskium/wiki) or [Pages](https://arazsaiearasi3.github.io/riskium/current/index.html) |
-| Inspect conceptual or formal meaning | Model **0.3.1**, its [native source](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json) and [bounded OWL mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/owl-mapping-review.md) |
-| Compare documentation checkpoints | [Four frozen snapshots](https://arazsaiearasi3.github.io/riskium/versions/index.html) and preserved source namespaces |
+| Cite or reproduce the released artifacts | [Exact v0.3.7 release](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7), checksums, source manifest and artifact-versions.json |
+| Read the maintained explanation | Documentation **0.4.5**, on [Wiki](https://github.com/ArazSaieArasi3/riskium/wiki) or [Pages](https://arazsaiearasi3.github.io/riskium/current/index.html) |
+| Inspect conceptual or formal meaning | Model **0.3.1**, its [native source](https://github.com/ArazSaieArasi3/riskium/blob/86accc6695e4738dd1337d5b9addd73b82c73c3d/ontology/riskium-model.json) and [bounded OWL mapping](https://github.com/ArazSaieArasi3/riskium/blob/86accc6695e4738dd1337d5b9addd73b82c73c3d/evaluation/owl-mapping-review.md) |
+| Compare documentation checkpoints | [Four frozen snapshots](https://arazsaiearasi3.github.io/riskium/versions/index.html) and preserved reader namespaces |
 | Identify the approved paper baseline | Manuscript **7.0.8**; [paper alignment](Traceability) |
 
-Documentation 0.4.4 maintains published status and shared reading paths. It creates no new source distribution, native model or manuscript revision. The release's original 0.4.2 source checkpoint and the four frozen snapshots retain their bytes and dated statements.
+The package retains reviewed reader **0.4.4**, including its dated prepublication statements. Maintained reader **0.4.5** records the subsequent publication status. It introduces no model or manuscript revision. Four frozen snapshots keep their original bytes and dated claims.
 
 ## Download and verify
 
-Download `riskium-v0.3.6-source.tar.gz`, `source-manifest.json`, `artifact-versions.json`, `freeze-receipt.json`, `release-notes.md` and `SHA256SUMS.txt`. Check the five payload hashes, then run the verifier from the extracted archive. [Reproduction](Reproduce) gives exact commands and expected results. GitHub also offers two automatically generated source archives; these are separate from the six uploaded assets.
+Download `riskium-v0.3.7-source.tar.gz`, `source-manifest.json`, `artifact-versions.json`, `freeze-receipt.json`, `release-notes.md` and `SHA256SUMS.txt`. Verify all five payload checksums, then run the standard-library-only verifier from the extracted archive. [Reproduction](Reproduce) gives exact commands and expected results. GitHub's automatically generated source ZIP/tar files are separate from the six uploaded assets.
 
-The frozen receipt retains `FROZEN_NOT_PUBLISHED` and `publication_executed: false`: those are its prepublication observations. The [later completion record](https://github.com/ArazSaieArasi3/riskium/issues/61#issuecomment-6507087968) establishes actual publication and independent public downloads without rewriting that receipt. The [live Latest destination](https://github.com/ArazSaieArasi3/riskium/releases/latest) is convenient; use the exact release when citing results.
+The frozen receipt retains `FROZEN_NOT_PUBLISHED` and `publication_executed: false`: those are its earlier freeze observations. [The later completion record](https://github.com/ArazSaieArasi3/riskium/issues/66) establishes publication, actual public-download checks and channel reconciliation without rewriting that receipt. Use the exact release when citing results; [Latest](https://github.com/ArazSaieArasi3/riskium/releases/latest) is a moving convenience.
 
-## Rights and scholarly status
+## Evidence and scholarly status
 
-[Citation and attribution](Citation) identify the authors and their respective contributions. Research content is CC BY 4.0 and original software is MIT, subject to retained rights and third-party notices. Private manuscript/database files are not redistributed here. Software publication does not establish conference acceptance, independent semantic validation or organizational benefits. [Limitations](Limitations) retain those boundaries.
+The released source passed **577 current software tests and 16 unchanged historical tests**. **60 controls and 51 negative variants** passed after separate authenticated artifact readback. These engineering populations do not enlarge historical HermiT/SHACL results or establish full semantic correctness. Eleven organizational admissions remain WITHHELD; independent semantic ratings remain zero.
+
+[Citation and attribution](Citation) identify authors and contributions. Research content is CC BY 4.0 and original software is MIT, subject to retained rights and third-party notices. [Limitations](Limitations) retain the scientific boundaries.
 
 <details>
 <summary>Exact source and publication evidence</summary>
 
-Source: `58ff468ec4e8f3500ace6869601a25ea263c3d9f`. Release ID: `428331704`. Published: `2026-10-29T20:01:51Z`. The exact-source execution passed 533 current software tests and ten pinned historical reader tests. The 44 declared assessment controls and 460-route accounting audit are separate populations. All six public downloads matched the authenticated freeze; all twelve prior release/tag/asset inventories were preserved. [Publication completion](https://github.com/ArazSaieArasi3/riskium/issues/61#issuecomment-6507087968) · [Maintained reader verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
+Release ID: `429036645`. Published: `2026-10-30T12:58:55Z`. [Authenticated freeze](https://github.com/ArazSaieArasi3/riskium/actions/runs/41051824077) · [Actual publication and download run](https://github.com/ArazSaieArasi3/riskium/actions/runs/41059429349) · [Completion record](https://github.com/ArazSaieArasi3/riskium/issues/66). All thirteen previous releases and seventy previous assets are preserved.
 
 </details>
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Publication.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Publication.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Publication.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Publication.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `66bcf0df7a4971a45d306db6ca630367b24ba51befeee3c0a74750230a8f5c8a`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `64b4ec8c0d50e9508418be8853a50f6fd9de7b8939c4f8443a4aefad22305d50`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
