@@ -1,26 +1,26 @@
 # Development and research priorities
 
-**v0.3.6 is the published Latest source distribution.** Risk-nature retrieval for proposed **v0.3.7** is implemented and its engineering evidence is reconciled. Documentation **0.4.4** explains these separate states. Model/OWL remain **0.3.1**, ORSD **0.4.3**, original DRSD **0.1.0** and manuscript **7.0.8**.
+**v0.3.7 is the published Latest source distribution.** Its risk-nature retrieval uses SQL **0.9.0/schema 10**, consistency **0.5.0** and reviewed reader **0.4.4**. Maintained reader **0.4.5** reconciles the public release status. Model/OWL remain **0.3.1**, ORSD **0.4.3**, original DRSD **0.1.0** and manuscript **7.0.8**.
 
 | Order | Outcome | Tracking and dependency |
 | --- | --- | --- |
-| Complete | Finite declaration and actual SQL 0.9.0/schema 10 implementation | [#64](https://github.com/ArazSaieArasi3/riskium/issues/64), [#65](https://github.com/ArazSaieArasi3/riskium/issues/65); 60 controls and 51 negative variants |
-| Complete | Reconcile source, native/task routes and paper boundaries | [#66 R3](https://github.com/ArazSaieArasi3/riskium/issues/66); 470 trace routes, 306 retained native dispositions and 31 bounded witnesses |
-| Current | Shared reader, three audience paths and actual repository/Wiki/Pages verification | [#66 R4](https://github.com/ArazSaieArasi3/riskium/issues/66); source generation and actual delivery have separate evidence |
-| Next | Exact component closure, final-source checks, six-asset/offline freeze and verified v0.3.7 publication | [#66 R5](https://github.com/ArazSaieArasi3/riskium/issues/66), after actual R4 verification |
-| Later | Source/case adequacy and justified research population | [#37](https://github.com/ArazSaieArasi3/riskium/issues/37), then [#13](https://github.com/ArazSaieArasi3/riskium/issues/13) |
-| Later | Supported formal/data and manuscript/evaluation consolidation | [#4](https://github.com/ArazSaieArasi3/riskium/issues/4), [#5](https://github.com/ArazSaieArasi3/riskium/issues/5), informed by real source/case findings |
+| Complete | Declaration, implementation and reconciled nature evidence | [#64](https://github.com/ArazSaieArasi3/riskium/issues/64), [#65](https://github.com/ArazSaieArasi3/riskium/issues/65), [#66](https://github.com/ArazSaieArasi3/riskium/issues/66); 60 controls, 51 negative variants and 470 routes |
+| Published | Exact-source six-asset freeze, offline verifier and actual public downloads | [v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7); source `86accc6695e4738dd1337d5b9addd73b82c73c3d` |
+| Final verification | Repository, native Wiki and actual served Pages released status | [#66 completion evidence](https://github.com/ArazSaieArasi3/riskium/issues/66); close the packet only after actual channel readback |
+| 1 | Source and case adequacy | [#37](https://github.com/ArazSaieArasi3/riskium/issues/37); define a finite evidence-backed scope |
+| 2 | Justified research population and evaluation inputs | [#13](https://github.com/ArazSaieArasi3/riskium/issues/13), informed by #37 |
+| 3 | Supported formal/data and manuscript/evaluation consolidation | [#4](https://github.com/ArazSaieArasi3/riskium/issues/4), [#5](https://github.com/ArazSaieArasi3/riskium/issues/5), after actual source/case findings |
 | Conditional | Independent judgments and deployment acceptance | [#23](https://github.com/ArazSaieArasi3/riskium/issues/23), [#36](https://github.com/ArazSaieArasi3/riskium/issues/36); real eligible reviewers or a scoped target are prerequisites |
 
-The [source-qualified integration checkpoint](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/integration/v0.3.7/next-steps.md) retains the R3 evidence. Subsequent live completion is recorded in #66. Later release numbers are unallocated until inputs and finite acceptance scope are defined.
+The [release notes](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7) identify the delivered scope. Later release numbers remain **unallocated** until inputs and finite acceptance criteria are defined. The publication record in #66 is authoritative for completed live checks; this guide does not turn a generated source into actual delivery evidence.
 
 All 306 native identities are accounted; historical deferred mappings remain 236. Broad classification/record-state assertions, formulas, workflow/authority, PostgreSQL/private migration and deployment remain separately scoped. Eleven organizational admissions remain WITHHELD and independent semantic ratings remain zero. A source release is separate from conference submission readiness.
 
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Work-Plan.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Work-Plan.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Work-Plan.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Work-Plan.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
 
-Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `8863cfd7dc82789da6164ef98391dcaff7957d834ce874784ea1bacac91da28b`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
+Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `bd1a1b87de854e1375f2871f2b4155884cc8f721513cbcab9b1ded98779a4376`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
