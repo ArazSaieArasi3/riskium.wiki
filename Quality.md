@@ -20,8 +20,8 @@ The [historical quality synthesis](https://github.com/ArazSaieArasi3/riskium/blo
 <details>
 <summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/765cb4507d925037cf82c1dc42bdea0a52bf9dca/documentation/0.4.3/guides/Quality.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Quality.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
+[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/a09ff2d2a460db412ac1a505fef7eb330c0c341e/documentation/0.4.4/guides/Quality.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Quality.html) · [Published source v0.3.6](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.6).
 
-Documentation **0.4.3** · Model **0.3.1**. Guide SHA-256: `b419313e34613975d1e7f94bb38259a28f5a08d2dfaeaa5a311c22f34b758350`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/63).
+Documentation **0.4.4** · Model **0.3.1**. Guide SHA-256: `b419313e34613975d1e7f94bb38259a28f5a08d2dfaeaa5a311c22f34b758350`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
