@@ -22,3 +22,5 @@ CQ06 separately inspects 13 source statements. CQ07/CQ08 separately inspect five
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `91b6e9d68dd00a8aad101a7e1cd4725030abe0a2f737498be3383e10e6446626`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
