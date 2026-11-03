@@ -18,3 +18,5 @@ Related-work comparisons describe inspected contributions and unassessed documen
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `8c8a3e684a0668c14d10d6b2f58cb1c99a7b1cd2c70b06e82c7c70958f381e47`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
