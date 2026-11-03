@@ -32,3 +32,5 @@ Research/submission readiness still needs adequate source and related-work evide
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `0160f88bd10673c8395c88fa20eabae32018e572bd21eb5152eae059c2cd2e71`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
