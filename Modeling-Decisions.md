@@ -34,3 +34,5 @@ The native exchange now has official schema and SDK interoperability checks, pre
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `e0296cd25d5c698b3b9a210b573e202815e47f33e733d1d93d28e1597050309d`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
