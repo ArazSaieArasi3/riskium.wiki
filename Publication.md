@@ -45,3 +45,5 @@ Release ID: `429036645`. Published: `2026-10-30T12:58:55Z`. [Authenticated freez
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `64b4ec8c0d50e9508418be8853a50f6fd9de7b8939c4f8443a4aefad22305d50`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
