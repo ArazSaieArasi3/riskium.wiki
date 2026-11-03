@@ -1,3 +1,9 @@
+## Concept dictionary
+
+[All 80 concepts](Concept-Index) · [Subdomains and relationships](Subdomains) · [Pages](https://arazsaiearasi3.github.io/riskium/current/index.html) · [Repository](https://github.com/ArazSaieArasi3/riskium)
+
+Reader **0.4.6** adds model-derived concepts; original guide content remains **0.4.5**. Published source remains **v0.3.7**, model **0.3.1**.
+
 # Riskium: organizational risk knowledge
 
 Riskium is a conceptual ontology for organizing organizational risk knowledge. It connects a continuing risk case with its register entries, scenarios, objectives, assessments and evidence while preserving their identities, versions and sources.
