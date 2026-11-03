@@ -20,3 +20,5 @@ The preferred artifact title is **Riskium: An Ontology for Modeling Enterprise R
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `035b5f5136571cef218fbcb16abd6907e782f7212bba6c2d6a79ce34bea5f2e5`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
