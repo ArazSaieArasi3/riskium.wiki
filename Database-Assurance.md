@@ -56,3 +56,5 @@ All 306 native IDs retain current dispositions. **236 are deferred**, with fourt
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `d966f26346e0839d455432718484ff1ce84ca6240f13359ed0d1d4c09e82f191`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
