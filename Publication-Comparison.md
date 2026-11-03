@@ -22,3 +22,5 @@ Available reading routes support inspection and reproduction. They do not establ
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `b0fa0f3e9ec16e46812eca34e9dc76f214ddc90efa109c813d1ad294a9949fd0`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
