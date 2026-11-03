@@ -30,3 +30,5 @@ The [text explorer](https://arazsaiearasi3.github.io/riskium/current/explore/ind
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `791010a7e15187915a3b6adfecc81049dda9d6366beab67bc49121f8afb65530`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
