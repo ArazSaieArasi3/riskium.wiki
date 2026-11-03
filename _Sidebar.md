@@ -1,3 +1,10 @@
+### Concept dictionary
+
+- [All concepts](Concept-Index)
+- [Subdomains and relationships](Subdomains)
+- [Pages](https://arazsaiearasi3.github.io/riskium/current/index.html)
+- [Repository](https://github.com/ArazSaieArasi3/riskium)
+
 **Riskium**
 
 [Home](Home) · [Published v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7)
