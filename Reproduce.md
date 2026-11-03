@@ -152,3 +152,5 @@ If Git-history checks fail, verify that the checkout includes the pinned history
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `36a30f43ed19b5e9939636022a8176f8815889b93e64aedf39ed6b73b7a6afd3`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
