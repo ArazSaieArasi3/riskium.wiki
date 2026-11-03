@@ -29,3 +29,5 @@ The [version index](https://arazsaiearasi3.github.io/riskium/versions/index.html
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `6b92588c203a328eb351890730af939f9ec0458f8d22d1c8199e716b179843e1`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
