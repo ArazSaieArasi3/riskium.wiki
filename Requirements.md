@@ -23,3 +23,5 @@ Each supplement retains exact source requirements/CQs, native clause boundaries,
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `69511aa98d0a7cd7c07c4a17ed0a9184199d0cb700334416fa9f5018a34535a2`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
