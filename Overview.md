@@ -26,3 +26,5 @@ For a concrete inspection task, read [using the model](Using-the-Model). For a r
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `cb0d8b99c9de9b242c62e3914cbbda9e1de80128e7320057904bee18821db88b`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
