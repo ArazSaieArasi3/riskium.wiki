@@ -47,3 +47,5 @@ The [consistency checkpoint](https://github.com/ArazSaieArasi3/riskium/issues/54
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `4369a2516d45f2a6fe32cbbe1ebd0a7f61e546357d17b6288438f3f4ad32e823`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
