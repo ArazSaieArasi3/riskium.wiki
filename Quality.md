@@ -25,3 +25,5 @@ The [historical quality synthesis](https://github.com/ArazSaieArasi3/riskium/blo
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `b419313e34613975d1e7f94bb38259a28f5a08d2dfaeaa5a311c22f34b758350`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
