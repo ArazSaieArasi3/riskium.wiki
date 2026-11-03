@@ -863,3 +863,5 @@ Published v0.3.7 subsequently adds SQL 0.9.0/schema 10 risk-nature retrieval (60
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `056f5a43f50490649b02f3a6b92c18261c25fddff82f885936c5e45a6f4ffce3`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
