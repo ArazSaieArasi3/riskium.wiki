@@ -61,3 +61,5 @@ The [v0.3.6 completion record](https://github.com/ArazSaieArasi3/riskium/issues/
 Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `d9bcff4323bb3602bd04d3a1e895844e0d4ef4960a71d367f5eade21be02d7f9`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
 
 </details>
+
+[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
