@@ -1,5 +1,11 @@
 # Current traceability and paper alignment
 
+> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+
+## Retained technical checkpoint
+
+The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+
 ## Executed nature-task alignment
 
 The published v0.3.7 integration adds **consistency 0.5.0**: [470 routes](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/consistency/current-0.5.0/traceability.json) retain all 460 predecessor rows and add ten nature requirements. [All 306 native dispositions](https://github.com/ArazSaieArasi3/riskium/blob/674886381b5520e0771b3a958919e735327572c2/evaluation/consistency/current-0.5.0/native-accounting.json) keep their original definitions and historical status, with separate finite witnesses for **31 selected routes**. Twenty witnesses concern historically deferred identities; the original **236 deferred mappings remain 236**. Projection evidence does not establish complete native mapping or identity semantics.
@@ -39,13 +45,5 @@ The [consistency checkpoint](https://github.com/ArazSaieArasi3/riskium/issues/54
 
 </details>
 
-<details>
-<summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Traceability.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Traceability.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `4369a2516d45f2a6fe32cbbe1ebd0a7f61e546357d17b6288438f3f4ad32e823`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Traceability.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Traceability.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
