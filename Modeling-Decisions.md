@@ -1,5 +1,11 @@
 # Modeling decisions
 
+> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+
+## Retained technical checkpoint
+
+The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+
 ## Cases, entries and scenarios
 
 Case identity persists across descriptions, reassessments and administrative record changes. Equal text or equal scores do not automatically merge cases. A change in subject or context may require an explicit identity review.
@@ -26,13 +32,5 @@ Heterogeneous real-world referents are optional boundaries. A vulnerability mode
 
 The native exchange now has official schema and SDK interoperability checks, preserved source fields and explicit generalization-set decisions. See the [native review](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/native-model-review.md) for its scope and legacy-tool limitations. A [bounded OWL mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/owl-mapping-review.md) and scoped HermiT/SHACL modules have executed. Complete semantic verification and independent semantic review remain open; the engineering evidence retains its documented scope.
 
-<details>
-<summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Decisions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Decisions.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `e0296cd25d5c698b3b9a210b573e202815e47f33e733d1d93d28e1597050309d`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Decisions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Decisions.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
