@@ -1,33 +1,19 @@
-# Versions and artifact roles
+# Artifact versions and source roles
 
-| Artifact role | Identity | Scope |
+A source-distribution version, model version, SQL profile, reader version and article version identify different artifacts.
+
+| Artifact | Version | Role |
 | --- | --- | --- |
-| Published source package | **v0.3.7** | 31 components, 904 selected files, 82 dependencies and six verified assets |
-| Risk-nature SQL/API | **0.9.0/schema 10** | 60 controls and 51 negative variants; exact versions, context, sources and correction history |
-| Current consistency | **0.5.0** | 470 routes; 306 native dispositions retained and 31 bounded nature-task witnesses |
-| Reader checkpoint inside the package | **0.4.4** | Reviewed prepublication explanation retained with its dated wording |
-| Maintained Wiki/Pages reader | **0.4.5** | Shared current publication status and reading paths |
-| Native model, exchange and bounded OWL | **0.3.1** | Unchanged semantic source and bounded representations |
-| Ontology requirements (ORSD) | **0.4.3** | Original definitions, priorities and acceptance populations |
-| Original relational requirements (DRSD) | **0.1.0** | Later profiles retain explicit supplements |
-| Approved manuscript | **7.0.8** | Later engineering is outside its approved claims |
-| Next source release | **Unallocated** | [#37 → #13](Work-Plan), then supported #4/#5 consolidation |
+| Selected source distribution | v0.3.8 | 32 component families: 30 retained, DOCUMENTATION replaced, MANUSCRIPT_REVIEW added; six assets and an exact source manifest |
+| Conceptual model and OWL | 0.3.1 | Unchanged semantic source; 80 catalog concepts in eleven subdomains |
+| ORSD / original DRSD | 0.4.3 / 0.1.0 | Original requirements and their bounded evidence |
+| SQL / schema | 0.9.0 / 10 | Existing SQLite engineering; PostgreSQL execution remains outside the completed scope |
+| Maintained reader | 0.4.7 | Updated publication, artifact roles and article routes; model-derived dictionary content retains its source 0.4.6 binding |
+| Current author-held paper | 7.2.3 | Ten pages, 36 references and six requested author papers; Word/PDF remain outside the public source assets |
+| Historical manuscript component | 7.0.8 | Original approved checkpoint retained with its historical claims and receipts |
+| Historical consistency component | 0.5.0 | Original 470-route checkpoint; original engine and admission populations are not reclassified |
 
-The [exact v0.3.7 release](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7) points to `86accc6695e4738dd1337d5b9addd73b82c73c3d`. Its archive contains **1,365 tracked files**. All **779 protected v0.3.6 files** are retained. [The publication record](https://github.com/ArazSaieArasi3/riskium/issues/66) verifies the actual public downloads and preserves all thirteen prior release inventories, their tags and seventy assets.
+All 904 predecessor-selected file bodies remain available, including fifteen delivery files at explicitly declared archival aliases where current delivery changed. A source manifest separately binds every committed file in the new archive. The four frozen site snapshots retain their bytes. [Publication](Publication) supplies the actual phase/readback, not a generated assertion of publication.
 
-## Current views and frozen history
 
-Wiki and `/current/` are maintained reading surfaces. Use an exact tag or commit for reproduction. The package's documentation 0.4.4 checkpoint and earlier 0.4.1–0.4.3 namespaces remain preserved. Their pending-release language describes their own dated checkpoints.
-
-The [version index](https://arazsaiearasi3.github.io/riskium/versions/index.html) retains four frozen documentation snapshots. There are now **fourteen published source releases**: seven historical prereleases and seven stable distributions. Reader 0.4.5 is a status-maintenance version, not another source release. Source-file accounting and software tests do not establish semantic acceptance.
-
-<details>
-<summary>Sources and publication record</summary>
-
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Artifact-Versions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Artifact-Versions.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `6b92588c203a328eb351890730af939f9ec0458f8d22d1c8199e716b179843e1`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Artifact-Versions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Artifact-Versions.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
