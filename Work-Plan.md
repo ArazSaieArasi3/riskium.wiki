@@ -1,28 +1,19 @@
 # Development and research priorities
 
-**v0.3.7 is the published Latest source distribution.** Its risk-nature retrieval uses SQL **0.9.0/schema 10**, consistency **0.5.0** and reviewed reader **0.4.4**. Maintained reader **0.4.5** reconciles the public release status. Model/OWL remain **0.3.1**, ORSD **0.4.3**, original DRSD **0.1.0** and manuscript **7.0.8**.
+The v0.3.8 source package consolidates the current reader and the public review evidence for author-held manuscript 7.2.3. Publication is established only by its separate verified record. Model/OWL remain 0.3.1, SQL remains 0.9.0/schema 10, and no new independent rating is reported.
 
-| Order | Outcome | Tracking and dependency |
+| Order | Work | Owner and completion boundary |
 | --- | --- | --- |
-| Complete | Declaration, implementation and reconciled nature evidence | [#64](https://github.com/ArazSaieArasi3/riskium/issues/64), [#65](https://github.com/ArazSaieArasi3/riskium/issues/65), [#66](https://github.com/ArazSaieArasi3/riskium/issues/66); 60 controls, 51 negative variants and 470 routes |
-| Published | Exact-source six-asset freeze, offline verifier and actual public downloads | [v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7); source `86accc6695e4738dd1337d5b9addd73b82c73c3d` |
-| Final verification | Repository, native Wiki and actual served Pages released status | [#66 completion evidence](https://github.com/ArazSaieArasi3/riskium/issues/66); close the packet only after actual channel readback |
-| 1 | Source and case adequacy | [#37](https://github.com/ArazSaieArasi3/riskium/issues/37); define a finite evidence-backed scope |
-| 2 | Justified research population and evaluation inputs | [#13](https://github.com/ArazSaieArasi3/riskium/issues/13), informed by #37 |
-| 3 | Supported formal/data and manuscript/evaluation consolidation | [#4](https://github.com/ArazSaieArasi3/riskium/issues/4), [#5](https://github.com/ArazSaieArasi3/riskium/issues/5), after actual source/case findings |
-| Conditional | Independent judgments and deployment acceptance | [#23](https://github.com/ArazSaieArasi3/riskium/issues/23), [#36](https://github.com/ArazSaieArasi3/riskium/issues/36); real eligible reviewers or a scoped target are prerequisites |
+| Completed | Source-aware historical CI, article evidence review and dictionary publication | #81, #83 and #69; dated receipts retain their original source roles |
+| Current package | Exact 32-component selection, six-asset freeze/publication and selected channel reconciliation | #76; actual publication/readback is separately recorded |
+| 1 | External definitions and source-qualified term relationships | #85; all 80 concepts need explicit reviewed dispositions; licensed normative adoption remains #78 |
+| 2 | Explicit modules and defensible semantic design measures | #77; COH/COP remain uncomputed until the module/symbol/axiom populations are justified |
+| 3 | RiskCase interpretation and independent semantic adjudication | #23; actual eligible judgments must precede acceptance claims |
+| 4 | Literature-derived dataset and small synthetic/database pilot | #13/#71, with mapping #12/#35; preserve context, rewriting provenance and withheld admissions |
+| 5 | Enterprise, holding and ecosystem use | #72; finite contexts and literal acceptance criteria before claims |
+| Future | Product definition, service architecture and interoperability | #73; separate from the present article package |
 
-The [release notes](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7) identify the delivered scope. Later release numbers remain **unallocated** until inputs and finite acceptance criteria are defined. The publication record in #66 is authoritative for completed live checks; this guide does not turn a generated source into actual delivery evidence.
+A possible v0.3.9 is a planning slot, not an allocated release. The first major v1.0.0 remains a goal: accept a finite core task/claim set, resolve critical interpretations with eligible review, reproduce its declared checks and demonstrate only the contexts claimed, then qualify and read back the package. No production, PostgreSQL, private migration or complete product claim is required unless deliberately selected.
 
-All 306 native identities are accounted; historical deferred mappings remain 236. Broad classification/record-state assertions, formulas, workflow/authority, PostgreSQL/private migration and deployment remain separately scoped. Eleven organizational admissions remain WITHHELD and independent semantic ratings remain zero. A source release is separate from conference submission readiness.
 
-<details>
-<summary>Sources and publication record</summary>
-
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Work-Plan.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Work-Plan.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `bd1a1b87de854e1375f2871f2b4155884cc8f721513cbcab9b1ded98779a4376`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Work-Plan.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Work-Plan.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
