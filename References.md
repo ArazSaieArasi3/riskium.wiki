@@ -1,22 +1,12 @@
 # Sources and interpretation limits
 
-The source register distinguishes **eleven selected sources and thirteen inspected-portion interpretation rows** by edition, inspected portion, correspondence, divergence and access limits. Standards supply selected semantic anchors; the register does not establish a comprehensive normative crosswalk, compliance or an exhaustive literature search.
+The original register distinguishes eleven selected sources and thirteen inspected-portion interpretation rows. Those normative and conceptual anchors retain their dated edition/access limits. The current article's literature context is separately traced through its review receipts and source notes; a page definition or a shared label does not establish external equivalence.
 
-[Full unchanged source register](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/references/README.md) · [machine-readable corpus](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/references/corpus.json) · [source review report](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/references/report.json). Historical follow-up links in the full register retain their dates. Normative/prior-art work, broader case/source adequacy and independent semantic adjudication remain open; [the work plan](Work-Plan) links their current tracking records.
+- [Source register](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/references/README.md) and [machine-readable corpus](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/references/corpus.json).
+- [Focused literature follow-up](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/references/followup-2026-11-03.md) and [full-PDF update](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/references/full-pdf-update-2026-11-04.md).
+- [Current manuscript receipt](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/evaluation/manuscript-review/v7.2.3/receipt.json): 36 ordered references, six requested author papers and ten inspected pages; no new model or human-review result.
 
-## Read the evidence at its declared strength
+Source results, including the IROn language-model experiment and a review's 93-study corpus, are not Riskium experiments or an independently re-reviewed corpus. Exact licensed normative mappings remain #78; concept-specific external definitions remain #85. [The work plan](Work-Plan) preserves these limits without an exhaustive novelty or superiority claim.
 
-A documentary source link preserves provenance; it does not establish truth, endorsement, occurrence, organizational authority or independent corroboration. Public ISO/ISACA overview descriptions support only their inspected comparisons. Exact normative definitions and conformance require legitimate corresponding sources and a declared comparison population.
 
-Related-work comparisons describe inspected contributions and unassessed documentary-version contracts. They do not assert that equivalent capabilities are absent from every prior ontology or that Riskium outperforms them. [Publication comparison](Publication-Comparison) concerns documentation routes and presentation evidence at its dated checkpoint, not scientific superiority.
-
-<details>
-<summary>Sources and publication record</summary>
-
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/References.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/References.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `8c8a3e684a0668c14d10d6b2f58cb1c99a7b1cd2c70b06e82c7c70958f381e47`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/References.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/References.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
