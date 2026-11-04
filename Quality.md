@@ -1,5 +1,11 @@
 # Quality claims and limits
 
+> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+
+## Retained technical checkpoint
+
+The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+
 The current evidence supports catalog integrity, selected bounded formal consequences, source-preserving retrieval and finite engineering contracts. It does not establish whole-ontology semantic correctness, universal standards compliance, full native mapping or organizational benefit.
 
 ## Assess the right population
@@ -17,13 +23,5 @@ The original synthetic CQ suite has 32 answer cases and eight query mutants; ori
 
 The [historical quality synthesis](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/quality/README.md) remains inspectable at its own dated checkpoint. Original owner/author acceptance concerns the declared bounded release scope and does not substitute for independent review or original MUST completion. No aggregate semantic-correctness percentage is reported.
 
-<details>
-<summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Quality.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Quality.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `b419313e34613975d1e7f94bb38259a28f5a08d2dfaeaa5a311c22f34b758350`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Quality.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Quality.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
