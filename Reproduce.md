@@ -1,4 +1,23 @@
-# Reproduce a specific result
+# Reproduction at the selected source
+
+## v0.3.8 six-asset package
+
+Download the six uploaded assets together; obtain the exact source and archive digest from the trusted publication. With Python 3.12, run:
+
+```sh
+sha256sum -c SHA256SUMS.txt
+tar -xzf riskium-v0.3.8-source.tar.gz
+python -S v0.3.8/tools/releases/v038/release.py verify --folder . --source EXACT_RELEASE_SOURCE_SHA
+```
+
+The verifier checks every archived source body, component closure, dependency versions, archived predecessor delivery bodies and exact-source qualification witnesses. It needs no Git, network or third-party Python package. This proves internal agreement; authenticity still depends on the independently obtained source/archive digest.
+
+To rebuild the maintained reader, use a full checkout, install `tools/publication/requirements.txt`, then run `python tools/publication/v038_documentation.py --output build/site --wiki-output build/wiki`. An actual publication record is required before published-state deployment; source archives retain their freeze-time phase. Public article receipts are available; private Word/PDF and case-source archives remain author-held.
+
+## Historical reproduction routes
+
+The following unchanged instructions concern their explicitly named older source/reader checkpoints. Their test counts, pending external controls and manuscript 7.0.8 are historical observations, not current manuscript claims.
+
 
 ## Risk-nature example
 
@@ -144,13 +163,5 @@ The approved manuscript 7.0.8 was checked against the actual Word/PDF files. Pub
 
 If Git-history checks fail, verify that the checkout includes the pinned history and that dependencies were installed in the active environment. If checksums fail, obtain the exact release assets again and investigate before using the files. [Limitations](Limitations) distinguish reproducible engineering results from scientific acceptance.
 
-<details>
-<summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Reproduce.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Reproduce.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `36a30f43ed19b5e9939636022a8176f8815889b93e64aedf39ed6b73b7a6afd3`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Reproduce.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Reproduce.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
