@@ -1,5 +1,11 @@
 # Scope and limitations
 
+> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+
+## Retained technical checkpoint
+
+The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+
 Assessment selection is included in **v0.3.6**. Choosing a version records an application decision, not its validity, comparability or authority. The six original reader criteria were accepted in the [R4 agent editorial/rendered review](https://github.com/ArazSaieArasi3/riskium/issues/61#issuecomment-6505377948); that is not an independent expert study. This maintained reader's actual channel and rendering observations have their own [verification record](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
 Riskium's published **[v0.3.7 package](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7)** supports a bounded conceptual model and selected formal, data and software checks. Successful software tests, source agreement and readable documentation do not establish whole-model semantic correctness or operational readiness.
@@ -24,13 +30,5 @@ Documentation **0.4.5** updates status and reading paths for the existing releas
 
 Research/submission readiness still needs adequate source and related-work evidence, supported cases and independent scrutiny, a final manuscript/reproduction package, and venue/coauthor decisions. [The work plan](Work-Plan) explains these priorities without assigning a submission date.
 
-<details>
-<summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Limitations.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Limitations.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `0160f88bd10673c8395c88fa20eabae32018e572bd21eb5152eae059c2cd2e71`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Limitations.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Limitations.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
