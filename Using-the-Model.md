@@ -1,5 +1,11 @@
 # Inspect and use the model
 
+> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+
+## Retained technical checkpoint
+
+The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+
 ## Risk-nature history
 
 A source reports an **unfavorable** effect on a delivery objective. It later declares two alternative corrections: one **favorable**, one **mixed**. A second source retains its own unfavorable report. Riskium keeps each report, source and recorded context separately. It does not choose which report is true.
@@ -47,13 +53,5 @@ SQLite profiles through lifecycle 0.7.0 implement selected, version-owned slices
 
 Follow [reproduction](Reproduce), declare the task and expected counterexamples, then inspect the affected source and [traceability](Traceability). A change in model, profile, schema, query or fixture requires the affected evidence to be checked again before acceptance.
 
-<details>
-<summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Using-the-Model.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Using-the-Model.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `b9676322c3daf51fa20b5e93fb0dc960faa386956a07d4d54317f155a578efe2`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Using-the-Model.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Using-the-Model.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
