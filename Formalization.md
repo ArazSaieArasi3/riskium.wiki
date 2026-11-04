@@ -1,5 +1,11 @@
 # How Riskium's formal checks fit together
 
+> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+
+## Retained technical checkpoint
+
+The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+
 A well-formed ontology, a conforming record and a trustworthy risk assessment answer different questions. Riskium therefore keeps its conceptual commitments, OWL reasoning, explicit-data validation and application history separate. This page explains their connection and gives every interpretation constraint a route to its evidence and remaining work.
 
 ## Choose the question first
@@ -855,13 +861,5 @@ The published v0.3.6 distribution additionally selects SQL 0.8.0 (44 assessment-
 
 Published v0.3.7 subsequently adds SQL 0.9.0/schema 10 risk-nature retrieval (60 controls and 51 negative variants) and consistency 0.5.0 (470 routes). This package introduces no new native OWL predicate or new HermiT/SHACL engine population. Model and OWL remain 0.3.1.
 
-<details>
-<summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Formalization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Formalization.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `056f5a43f50490649b02f3a6b92c18261c25fddff82f885936c5e45a6f4ffce3`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Formalization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Formalization.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
