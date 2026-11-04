@@ -7,7 +7,7 @@
 
 **Riskium**
 
-[Home](Home) · [Published v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7)
+[Home](Home) · [Published v0.3.8](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.8)
 
 ### Understand
 
