@@ -1,5 +1,11 @@
 # Evaluation: results and their limits
 
+> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+
+## Retained technical checkpoint
+
+The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+
 ## Nature-task engineering evidence
 
 The completed development runtime has **60 fixed controls**, **51 concrete malformed-request variants**, **eight full query vectors**, **eight named graphs / 306 RDF quads** and **nine RDF query rows**. The 306 quads are a different population from the 306 native model identities.
@@ -53,13 +59,5 @@ All eleven organizational case admissions remain withheld. Source-faithful extra
 
 The [v0.3.6 completion record](https://github.com/ArazSaieArasi3/riskium/issues/61#issuecomment-6507087968) binds **533 current-source software tests and ten pinned historical reader tests**, the separately declared **44 assessment-selection controls**, **460 accounted trace routes**, six independently downloaded assets and preservation of all twelve prior release inventories. These populations have different purposes and are not combined into a semantic accuracy score. New assessment-selection routes are NOT_CLAIMED_IN_PAPER against manuscript 7.0.8. The later 0.4.3 reader/status maintenance and actual channel observations are recorded separately in [#63](https://github.com/ArazSaieArasi3/riskium/issues/63).
 
-<details>
-<summary>Sources and publication record</summary>
 
-[Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/50f731aa5e065233c81fceeadaab8d87f5569de6/documentation/0.4.5/guides/Evaluation.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Evaluation.html) · [Published source v0.3.7](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7).
-
-Documentation **0.4.5** · Model **0.3.1**. Guide SHA-256: `d9bcff4323bb3602bd04d3a1e895844e0d4ef4960a71d367f5eade21be02d7f9`. [Reader maintenance verification](https://github.com/ArazSaieArasi3/riskium/issues/66).
-
-</details>
-
-[Concept dictionary](Concept-Index) · [Reader 0.4.6](https://arazsaiearasi3.github.io/riskium/current/index.html)
+Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Evaluation.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Evaluation.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
