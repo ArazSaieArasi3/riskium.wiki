@@ -26,14 +26,28 @@ Specialized by: none recorded.
 
 ## External definition and alignment status
 
-No separately sourced external definition or term-level standards equivalence is recorded for this identifier in the model catalog. The [inspected source register](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/references/README.md) is context, not proof of one-to-one alignment. A future alignment requires the exact source passage, edition, relation type, reviewer and rationale; absent that record, status is **unassessed**.
+**Documentary disposition:** `ANALOGY` · reviewed 2026-11-05.
+
+**Authored comparison:** A metric-qualified output illustrates how to document a score; Riskium’s numeric risk output is not dataset quality or the risk itself.
+
+### dqv:QualityMeasurement
+
+**External source definition (paraphrase):** Evaluation of a dataset or distribution against a quality metric.
+
+**Source:** Data on the Web Best Practices: Data Quality Vocabulary. W3C Working Group Note, 15 December 2016. [§4.1](https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/#dqv:QualityMeasurement). Accessed 2026-11-05.
+
+**Inspected scope:** Dataset-quality vocabulary used by analogy only. This Note is work in progress, not a W3C Recommendation.
+
+Formal equivalence and subsumption remain **unassessed**. This documentary comparison asserts no OWL or SKOS alignment axiom and records no independent semantic rating.
+
+[Review method, source register and all 80 decisions](External-Definitions).
 
 ## Evidence and limits
 
 Bounded review and finite tests; native OntoUML and independent semantic validation pending
-The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/evaluation/quality/README.md) keeps formal and application outcomes separate.
+The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/evaluation/quality/README.md) keeps formal and application outcomes separate.
 
-[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/ontology/riskium-model.json)
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/ontology/riskium-model.json)
 
 
-[Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C037.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
+Reader **0.4.8** · documentary review **0.1.0** · [Source dossier](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/documentation/0.4.8/concepts/RKM-C037.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C037.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
