@@ -18,21 +18,45 @@ An intrinsic susceptibility of a bearer to specified risk-relevant conditions or
 | ID | Source reading | Endpoint | Cardinalities |
 | --- | --- | --- | --- |
 | `RK2-002` | incoming `refersToVulnerability` | [Risk Context Specification](RKM-C002) | 0..* → 0..* |
-| `RK3-004` | incoming `bearsVulnerability` | EXT-OBJECT (external anchor; [source catalog](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/ontology/riskium-model.json)) | 1 → 0..* |
+| `RK3-004` | incoming `bearsVulnerability` | EXT-OBJECT (external anchor; [source catalog](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/ontology/riskium-model.json)) | 1 → 0..* |
 
 Generalizes: none recorded.  
 Specialized by: none recorded.
 
 ## External definition and alignment status
 
-No separately sourced external definition or term-level standards equivalence is recorded for this identifier in the model catalog. The [inspected source register](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/references/README.md) is context, not proof of one-to-one alignment. A future alignment requires the exact source passage, edition, relation type, reviewer and rationale; absent that record, status is **unassessed**.
+**Documentary disposition:** `RELATED` · reviewed 2026-11-05.
+
+**Authored comparison:** The security weakness account informs one use; the intrinsic-mode interpretation separately requires a bearer. Neither source equates all vulnerabilities with one domain class.
+
+### Vulnerability
+
+**External source definition (paraphrase):** A weakness susceptible to exploitation by a threat source.
+
+**Source:** Guide for Conducting Risk Assessments, NIST SP 800-30 Revision 1. September 2012; DOI 10.6028/NIST.SP.800-30r1. [Appendix B, printed B-13, PDF page 63; attributed there to CNSSI 4009](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf#page=63). Accessed 2026-11-05.
+
+**Inspected scope:** Security-specific terms, selected glossary entries and tables only; not a universal enterprise-risk vocabulary. Glossary entries retain their original attributions.
+
+### «Mode»
+
+**External source definition (paraphrase):** An individual intrinsic property dependent on one bearer.
+
+**Source:** OntoUML specification: Mode. Unversioned latest documentation, inspected 5 November 2026. [Definition; Constraints C1-C2](https://ontouml.readthedocs.io/en/latest/classes/aspects/mode/index.html#definition). Accessed 2026-11-05.
+
+**Inspected scope:** Definition and constraints C1-C2 inspected through public indexed full text; direct response returned HTTP 403, so no response-body hash is claimed.
+
+**Separate follow-up:** [#23](https://github.com/ArazSaieArasi3/riskium/issues/23).
+
+Formal equivalence and subsumption remain **unassessed**. This documentary comparison asserts no OWL or SKOS alignment axiom and records no independent semantic rating.
+
+[Review method, source register and all 80 decisions](External-Definitions).
 
 ## Evidence and limits
 
 Bounded review and finite tests; native OntoUML and independent semantic validation pending
-The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/evaluation/quality/README.md) keeps formal and application outcomes separate.
+The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/evaluation/quality/README.md) keeps formal and application outcomes separate.
 
-[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/ontology/riskium-model.json)
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/ontology/riskium-model.json)
 
 
-[Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C011.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
+Reader **0.4.8** · documentary review **0.1.0** · [Source dossier](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/documentation/0.4.8/concepts/RKM-C011.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C011.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
