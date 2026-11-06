@@ -27,14 +27,28 @@ Specialized by: none recorded.
 
 ## External definition and alignment status
 
-No separately sourced external definition or term-level standards equivalence is recorded for this identifier in the model catalog. The [inspected source register](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/references/README.md) is context, not proof of one-to-one alignment. A future alignment requires the exact source passage, edition, relation type, reviewer and rationale; absent that record, status is **unassessed**.
+**Documentary disposition:** `RELATED` · reviewed 2026-11-05.
+
+**Authored comparison:** An annotation can express information about a target; Riskium additionally records source-qualified record-state claims and available time precision.
+
+### oa:Annotation
+
+**External source definition (paraphrase):** An association involving body and target resources.
+
+**Source:** Web Annotation Data Model. W3C Recommendation, 23 February 2017. [§3.1](https://www.w3.org/TR/2017/REC-annotation-model-20170223/#annotations). Accessed 2026-11-05.
+
+**Inspected scope:** Selected motivations and annotation/body distinction only; no serialization conformance asserted.
+
+Formal equivalence and subsumption remain **unassessed**. This documentary comparison asserts no OWL or SKOS alignment axiom and records no independent semantic rating.
+
+[Review method, source register and all 80 decisions](External-Definitions).
 
 ## Evidence and limits
 
 Bounded review and finite tests; native OntoUML and independent semantic validation pending
-The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/evaluation/quality/README.md) keeps formal and application outcomes separate.
+The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/evaluation/quality/README.md) keeps formal and application outcomes separate.
 
-[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/ontology/riskium-model.json)
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/ontology/riskium-model.json)
 
 
-[Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C062.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
+Reader **0.4.8** · documentary review **0.1.0** · [Source dossier](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/documentation/0.4.8/concepts/RKM-C062.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C062.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
