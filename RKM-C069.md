@@ -25,14 +25,36 @@ Specialized by: none recorded.
 
 ## External definition and alignment status
 
-No separately sourced external definition or term-level standards equivalence is recorded for this identifier in the model catalog. The [inspected source register](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/references/README.md) is context, not proof of one-to-one alignment. A future alignment requires the exact source passage, edition, relation type, reviewer and rationale; absent that record, status is **unassessed**.
+**Documentary disposition:** `ANALOGY` · reviewed 2026-11-05.
+
+**Authored comparison:** The indicator is a versioned information specification; it is neither SOSA’s observable property nor a DQV dataset-quality metric as such.
+
+### dqv:Metric
+
+**External source definition (paraphrase):** A standard for measuring a quality dimension; a measurement provides its observed value.
+
+**Source:** Data on the Web Best Practices: Data Quality Vocabulary. W3C Working Group Note, 15 December 2016. [§4.2](https://www.w3.org/TR/2016/NOTE-vocab-dqv-20161215/#dqv:Metric). Accessed 2026-11-05.
+
+**Inspected scope:** Dataset-quality vocabulary used by analogy only. This Note is work in progress, not a W3C Recommendation.
+
+### sosa:ObservableProperty
+
+**External source definition (paraphrase):** An observable quality of a feature, rather than a specification describing that quality.
+
+**Source:** Semantic Sensor Network Ontology. W3C Recommendation, 19 October 2017; SOSA/SSN. [§4.3.2.1](https://www.w3.org/TR/2017/REC-vocab-ssn-20171019/#SOSAObservableProperty). Accessed 2026-11-05.
+
+**Inspected scope:** Selected core classes only; observed properties and their specifications remain distinct.
+
+Formal equivalence and subsumption remain **unassessed**. This documentary comparison asserts no OWL or SKOS alignment axiom and records no independent semantic rating.
+
+[Review method, source register and all 80 decisions](External-Definitions).
 
 ## Evidence and limits
 
 Bounded review and finite tests; native OntoUML and independent semantic validation pending
-The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/evaluation/quality/README.md) keeps formal and application outcomes separate.
+The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/evaluation/quality/README.md) keeps formal and application outcomes separate.
 
-[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/ontology/riskium-model.json)
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/ontology/riskium-model.json)
 
 
-[Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C069.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
+Reader **0.4.8** · documentary review **0.1.0** · [Source dossier](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/documentation/0.4.8/concepts/RKM-C069.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C069.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
