@@ -1,19 +1,18 @@
-# Artifact versions and source roles
+# Artifact version roles
 
-A source-distribution version, model version, SQL profile, reader version and article version identify different artifacts.
+| Artifact | Current role |
+|---|---|
+| Package v0.3.9. | This is the coordinated public source distribution with six verified assets. |
+| Scientific model/native/OWL 0.3.2. | These contain the adopted analytical RiskCase meaning, grounded EvidenceItem use and explicit set policy. |
+| Explicit-data profile 0.1.0. | This distinguishes analytical readiness from a declared local operational-register task. |
+| Reader 0.4.9. | This explains the qualified 0.3.2 source through complete concept pages and maintained navigation. |
+| Article 7.2.21. | This is the separately supplied author-held manuscript; its selected evidence and figures retain their original bindings. It is not a release asset. |
+| Historical model 0.3.1 and SQL/corpus components. | These preserve earlier sources and actual receipts. Inclusion in the package does not make them newly qualified full 0.3.2 implementations. |
 
-| Artifact | Version | Role |
-| --- | --- | --- |
-| Selected source distribution | v0.3.8 | 32 component families: 30 retained, DOCUMENTATION replaced, MANUSCRIPT_REVIEW added; six assets and an exact source manifest |
-| Conceptual model and OWL | 0.3.1 | Unchanged semantic source; 80 catalog concepts in eleven subdomains |
-| ORSD / original DRSD | 0.4.3 / 0.1.0 | Original requirements and their bounded evidence |
-| SQL / schema | 0.9.0 / 10 | Existing SQLite engineering; PostgreSQL execution remains outside the completed scope |
-| Maintained reader | 0.4.7 | Updated publication, artifact roles and article routes; model-derived dictionary content retains its source 0.4.6 binding |
-| Current author-held paper | 7.2.3 | Ten pages, 36 references and six requested author papers; Word/PDF remain outside the public source assets |
-| Historical manuscript component | 7.0.8 | Original approved checkpoint retained with its historical claims and receipts |
-| Historical consistency component | 0.5.0 | Original 470-route checkpoint; original engine and admission populations are not reclassified |
+The established concept namespace is retained for compatibility while the source version IRI and hashes identify model 0.3.2. Version numbers need not be equal because their artifacts have different roles.
 
-All 904 predecessor-selected file bodies remain available, including fifteen delivery files at explicitly declared archival aliases where current delivery changed. A source manifest separately binds every committed file in the new archive. The four frozen site snapshots retain their bytes. [Publication](Publication) supplies the actual phase/readback, not a generated assertion of publication.
+[Publication](Publication) · [Traceability](Traceability) · [Current source citation](https://github.com/ArazSaieArasi3/riskium/blob/main/tools/releases/v039/delivery/CITATION.cff)
 
+---
 
-Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Artifact-Versions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Artifact-Versions.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/0820e520984d1f9001c405b848a4d63961fc75da/tools/releases/v039/delivery/guides/Artifact-Versions.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/guide/Artifact-Versions.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
