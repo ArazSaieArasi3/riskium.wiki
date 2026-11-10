@@ -1,61 +1,50 @@
 # Classification Assertion
 
-**Source ID:** `RKM-C020` · **Subdomain:** [D03 · Risk Classification](Subdomains) · **Layer:** `FORMAL_CORE`
+Published scientific source **0.3.2** in package **v0.3.9**; reader **0.4.9**. Source SHA-256: `060357495ee9c35d11e58ff9cf82bb7e64d88f1aa135a70c50966b44522226cb`.
 
-## Current authored definition
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Relations](Relations) · [Inheritance](Generalizations) · [Constraints](Constraints) · [Set policy](Set-policy)
+
+**Source ID:** `RKM-C020`; **source title:** `ClassificationAssertion`; **layer:** `FORMAL_CORE`; **native representation:** `Class`.
+
+**Subdomain:** [D03 · Risk Classification](Subdomains#d03)
+
+## Authored source definition
 
 A source-qualified assignment of a classification term to a subject in a specified context.
 
-## Identity and modeling
+## Identity and source typing
 
 - OntoUML stereotype: `subkind`; abstract: `false`.
-- Identity supplier: [Information Artifact](RKM-C014).
+- Identity supplier: [Information Artifact](RKM-C014)
 - Identity basis: Inherits documentary identity from InformationArtifact, or version identity from ArtifactVersion through an explicit generalization path.
 - Typing rationale: Essential documentary specialization in the bounded risk-knowledge profile; label equality does not establish identity.
+- Source aliases: None recorded.
 
-## Direct source relations
+## Direct catalog associations
 
-| ID | Source reading | Endpoint | Cardinalities |
-| --- | --- | --- | --- |
-| `R-03` | outgoing `classifies` | [Risk Case](RKM-X01) | 0..* → 1 |
-| `R-04` | outgoing `selectsTerm` | [Classification Term](RKM-C019) | 0..* → 1 |
-| `R-29` | incoming `documentsClassification` | [Entry Revision](RKM-C023) | 1..* → 0..* |
+| ID | Position and source predicate | Other endpoint | Source-end multiplicity | Target-end multiplicity | Layer |
+|---|---|---|---|---|---|
+| R-03 | outgoing `classifies` | [Risk Case](RKM-X01) | 0..* | 1 | FORMAL_CORE |
+| R-04 | outgoing `selectsTerm` | [Classification Term](RKM-C019) | 0..* | 1 | FORMAL_CORE |
+| R-29 | incoming `documentsClassification` | [Entry Revision](RKM-C023) | 1..* | 0..* | FORMAL_CORE |
 
-Generalizes: [Information Artifact](RKM-C014).  
-Specialized by: none recorded.
+The source-end multiplicity counts sources per target; the target-end multiplicity counts targets per source. Position describes the source record, not asserted navigability. Optional bridges are catalog information, not typed-core relations.
 
-## External definition and alignment status
+## Direct inheritance
 
-**Documentary disposition:** `RELATED` · reviewed 2026-11-05.
+Direct supertypes: [Information Artifact](RKM-C014)<br>
+Direct subtypes: None recorded.
 
-**Authored comparison:** A classification motivation helps distinguish the assignment statement from its subject; Riskium additionally requires source and context qualification.
+## Evidence and alignment boundary
 
-### oa:classifying
+**Authored source status:** Bounded review and finite tests; native OntoUML and independent semantic validation pending
 
-**External source definition (paraphrase):** A motivation for classifying a target.
+The source status is preserved verbatim. The [qualification and publication plan](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/plans/v0.3.9.md) separately report the current bounded structural and engine checks. Neither the source label nor this generated page supplies independent semantic acceptance, a sourced external definition or standards equivalence. Term-level external alignment is not inferred here.
 
-**Source:** Web Annotation Data Model. W3C Recommendation, 23 February 2017. [§3.3.5, motivation classifying](https://www.w3.org/TR/2017/REC-annotation-model-20170223/#motivation-and-purpose). Accessed 2026-11-05.
+[Rebuildable source recipe](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/tools/releases/v039/source.py) · [Export contract](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/ontology/0.3.2/source-contract.json) · [Structural binding](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/documentation/0.4.9/reader/structural-binding.json)
 
-**Inspected scope:** Selected motivations and annotation/body distinction only; no serialization conformance asserted.
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Relations](Relations) · [Inheritance](Generalizations) · [Constraints](Constraints) · [Set policy](Set-policy)
 
-### oa:Annotation
+---
 
-**External source definition (paraphrase):** An association involving body and target resources.
-
-**Source:** Web Annotation Data Model. W3C Recommendation, 23 February 2017. [§3.1](https://www.w3.org/TR/2017/REC-annotation-model-20170223/#annotations). Accessed 2026-11-05.
-
-**Inspected scope:** Selected motivations and annotation/body distinction only; no serialization conformance asserted.
-
-Formal equivalence and subsumption remain **unassessed**. This documentary comparison asserts no OWL or SKOS alignment axiom and records no independent semantic rating.
-
-[Review method, source register and all 80 decisions](External-Definitions).
-
-## Evidence and limits
-
-Bounded review and finite tests; native OntoUML and independent semantic validation pending
-The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/evaluation/quality/README.md) keeps formal and application outcomes separate.
-
-[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/ontology/riskium-model.json)
-
-
-Reader **0.4.8** · documentary review **0.1.0** · [Source dossier](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/documentation/0.4.8/concepts/RKM-C020.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C020.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/documentation/0.4.9/reader/RKM-C020.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C020.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
