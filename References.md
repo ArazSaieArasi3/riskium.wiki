@@ -1,3 +1,5 @@
+> Historical reference guide: the body below retains its model 0.3.1 / reader 0.4.7 source binding. It is not a new model 0.3.2 alignment or acceptance result. Use the [current dictionary](Concept-Index), [current version roles](Artifact-Versions) and [earlier external-definition review](External-Definitions) for the appropriate source populations. The predecessor Wiki source is commit `33de1cbe1bbd11ffa7dff4bc781a33e21866064b`.
+
 # Sources and interpretation limits
 
 The original register distinguishes eleven selected sources and thirteen inspected-portion interpretation rows. Those normative and conceptual anchors retain their dated edition/access limits. The current article's literature context is separately traced through its review receipts and source notes; a page definition or a shared label does not establish external equivalence.
