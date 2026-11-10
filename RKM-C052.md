@@ -1,57 +1,52 @@
 # Responsibility Relator
 
-**Source ID:** `RKM-C052` · **Subdomain:** [D07 · Risk Responsibility](Subdomains) · **Layer:** `FORMAL_CORE`
+Published scientific source **0.3.2** in package **v0.3.9**; reader **0.4.9**. Source SHA-256: `060357495ee9c35d11e58ff9cf82bb7e64d88f1aa135a70c50966b44522226cb`.
 
-## Current authored definition
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Relations](Relations) · [Inheritance](Generalizations) · [Constraints](Constraints) · [Set policy](Set-policy)
+
+**Source ID:** `RKM-C052`; **source title:** `ResponsibilityRelator`; **layer:** `FORMAL_CORE`; **native representation:** `Class`.
+
+**Subdomain:** [D07 · Risk Responsibility](Subdomains#d07)
+
+## Authored source definition
 
 A temporally qualified responsibility relationship connecting its participants, responsibility scope and grounding assignment.
 
-## Identity and modeling
+## Identity and source typing
 
 - OntoUML stereotype: `relator`; abstract: `false`.
-- Identity supplier: [Responsibility Relator](RKM-C052).
+- Identity supplier: [Responsibility Relator](RKM-C052)
 - Identity basis: A grounded responsibility relationship with at least two distinct mediated individuals.
 - Typing rationale: Relator proposal. Same actor at both named role ends is insufficient to establish two distinct participants; retain only assignment information until grounding is resolved.
+- Source aliases: None recorded.
 
-## Direct source relations
+## Direct catalog associations
 
-| ID | Source reading | Endpoint | Cardinalities |
-| --- | --- | --- | --- |
-| `R-55` | incoming `documentsActualMandate` | [Responsibility Assignment Information](RKM-C051) | 0..* → 0..1 |
-| `R-56` | outgoing `mediatesBearer` | [Responsible Agent Role](RKM-C053) | 1..* → 1 |
-| `R-57` | outgoing `mediatesAuthority` | [Authorizing Agent Role](RKM-C054) | 1..* → 1 |
-| `R-58` | outgoing `mandateAbout` | [Risk Case](RKM-X01) | 0..* → 1..* |
-| `R-59` | outgoing `mandateRole` | [Responsibility Role Term](RKM-C059) | 0..* → 1 |
+| ID | Position and source predicate | Other endpoint | Source-end multiplicity | Target-end multiplicity | Layer |
+|---|---|---|---|---|---|
+| R-55 | incoming `documentsActualMandate` | [Responsibility Assignment Information](RKM-C051) | 0..* | 0..1 | FORMAL_CORE |
+| R-56 | outgoing `mediatesBearer` | [Responsible Agent Role](RKM-C053) | 1..* | 1 | FORMAL_CORE |
+| R-57 | outgoing `mediatesAuthority` | [Authorizing Agent Role](RKM-C054) | 1..* | 1 | FORMAL_CORE |
+| R-58 | outgoing `mandateAbout` | [Risk Case](RKM-X01) | 0..* | 1..* | FORMAL_CORE |
+| R-59 | outgoing `mandateRole` | [Responsibility Role Term](RKM-C059) | 0..* | 1 | FORMAL_CORE |
 
-Generalizes: none recorded.  
-Specialized by: none recorded.
+The source-end multiplicity counts sources per target; the target-end multiplicity counts targets per source. Position describes the source record, not asserted navigability. Optional bridges are catalog information, not typed-core relations.
 
-## External definition and alignment status
+## Direct inheritance
 
-**Documentary disposition:** `RELATED` · reviewed 2026-11-05.
+Direct supertypes: None recorded.<br>
+Direct subtypes: None recorded.
 
-**Authored comparison:** Relator gives the multiple-participant grounding pattern; mandate, temporal scope and responsibility semantics remain Riskium-specific and need semantic judgment.
+## Evidence and alignment boundary
 
-### «Relator»
+**Authored source status:** Bounded review and finite tests; native OntoUML and independent semantic validation pending
 
-**External source definition (paraphrase):** A dependent truth-maker connecting multiple participants through material relations.
+The source status is preserved verbatim. The [qualification and publication plan](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/plans/v0.3.9.md) separately report the current bounded structural and engine checks. Neither the source label nor this generated page supplies independent semantic acceptance, a sourced external definition or standards equivalence. Term-level external alignment is not inferred here.
 
-**Source:** OntoUML specification: Relator. Unversioned latest documentation, retrieved 5 November 2026; response SHA-256 retained. [Definition; Constraints C1-C2](https://ontouml.readthedocs.io/en/latest/classes/sortals/relator/index.html#definition). Accessed 2026-11-05.
+[Rebuildable source recipe](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/tools/releases/v039/source.py) · [Export contract](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/ontology/0.3.2/source-contract.json) · [Structural binding](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/documentation/0.4.9/reader/structural-binding.json)
 
-**Inspected scope:** Definition and constraints C1-C2 only; this modeling construct is not the definition of a responsibility mandate.
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Relations](Relations) · [Inheritance](Generalizations) · [Constraints](Constraints) · [Set policy](Set-policy)
 
-**Separate follow-up:** [#23](https://github.com/ArazSaieArasi3/riskium/issues/23).
+---
 
-Formal equivalence and subsumption remain **unassessed**. This documentary comparison asserts no OWL or SKOS alignment axiom and records no independent semantic rating.
-
-[Review method, source register and all 80 decisions](External-Definitions).
-
-## Evidence and limits
-
-Bounded review and finite tests; native OntoUML and independent semantic validation pending
-The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/evaluation/quality/README.md) keeps formal and application outcomes separate.
-
-[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/ontology/riskium-model.json)
-
-
-Reader **0.4.8** · documentary review **0.1.0** · [Source dossier](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/documentation/0.4.8/concepts/RKM-C052.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C052.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/documentation/0.4.9/reader/RKM-C052.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C052.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
