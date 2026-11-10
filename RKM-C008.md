@@ -1,51 +1,48 @@
 # Predisposing Condition
 
-**Source ID:** `RKM-C008` · **Subdomain:** [D01 · Risk Phenomena](Subdomains) · **Layer:** `FORMAL_CORE`
+Published scientific source **0.3.2** in package **v0.3.9**; reader **0.4.9**. Source SHA-256: `060357495ee9c35d11e58ff9cf82bb7e64d88f1aa135a70c50966b44522226cb`.
 
-## Current authored definition
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Relations](Relations) · [Inheritance](Generalizations) · [Constraints](Constraints) · [Set policy](Set-policy)
+
+**Source ID:** `RKM-C008`; **source title:** `PredisposingCondition`; **layer:** `FORMAL_CORE`; **native representation:** `Class`.
+
+**Subdomain:** [D01 · Risk Phenomena](Subdomains#d01)
+
+## Authored source definition
 
 A risk-relevant situation that increases susceptibility to specified occurrences or effects. Reference to it requires explicit source support and does not establish a causal mechanism.
 
-## Identity and modeling
+## Identity and source typing
 
 - OntoUML stereotype: `situation`; abstract: `false`.
-- Identity supplier: `None`.
+- Identity supplier: No identity supplier is assigned in this source record.
 - Identity basis: A time-qualified configuration whose participants and context must be evidenced.
 - Typing rationale: Situation interpretation; neither a workflow label nor an assessment score is the situation itself.
+- Source aliases: None recorded.
 
-## Direct source relations
+## Direct catalog associations
 
-| ID | Source reading | Endpoint | Cardinalities |
-| --- | --- | --- | --- |
-| `RK2-001` | incoming `refersToCondition` | [Risk Context Specification](RKM-C002) | 0..* → 0..* |
+| ID | Position and source predicate | Other endpoint | Source-end multiplicity | Target-end multiplicity | Layer |
+|---|---|---|---|---|---|
+| RK2-001 | incoming `refersToCondition` | [Risk Context Specification](RKM-C002) | 0..* | 0..* | FORMAL_CORE |
 
-Generalizes: none recorded.  
-Specialized by: none recorded.
+The source-end multiplicity counts sources per target; the target-end multiplicity counts targets per source. Position describes the source record, not asserted navigability. Optional bridges are catalog information, not typed-core relations.
 
-## External definition and alignment status
+## Direct inheritance
 
-**Documentary disposition:** `RELATED` · reviewed 2026-11-05.
+Direct supertypes: None recorded.<br>
+Direct subtypes: None recorded.
 
-**Authored comparison:** The source allows likelihood to increase or decrease; the Riskium definition selects susceptibility-increasing conditions and does not assert causation.
+## Evidence and alignment boundary
 
-### Predisposing Condition
+**Authored source status:** Bounded review and finite tests; native OntoUML and independent semantic validation pending
 
-**External source definition (paraphrase):** A condition affecting the likelihood of threat-related adverse effects.
+The source status is preserved verbatim. The [qualification and publication plan](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/plans/v0.3.9.md) separately report the current bounded structural and engine checks. Neither the source label nor this generated page supplies independent semantic acceptance, a sourced external definition or standards equivalence. Term-level external alignment is not inferred here.
 
-**Source:** Guide for Conducting Risk Assessments, NIST SP 800-30 Revision 1. September 2012; DOI 10.6028/NIST.SP.800-30r1. [Appendix B, printed B-8, PDF page 58](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-30r1.pdf#page=58). Accessed 2026-11-05.
+[Rebuildable source recipe](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/tools/releases/v039/source.py) · [Export contract](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/ontology/0.3.2/source-contract.json) · [Structural binding](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/documentation/0.4.9/reader/structural-binding.json)
 
-**Inspected scope:** Security-specific terms, selected glossary entries and tables only; not a universal enterprise-risk vocabulary. Glossary entries retain their original attributions.
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Relations](Relations) · [Inheritance](Generalizations) · [Constraints](Constraints) · [Set policy](Set-policy)
 
-Formal equivalence and subsumption remain **unassessed**. This documentary comparison asserts no OWL or SKOS alignment axiom and records no independent semantic rating.
+---
 
-[Review method, source register and all 80 decisions](External-Definitions).
-
-## Evidence and limits
-
-Bounded review and finite tests; native OntoUML and independent semantic validation pending
-The authored definition and link inventory are source facts; they do not constitute independent semantic validation. [Quality evidence](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/evaluation/quality/README.md) keeps formal and application outcomes separate.
-
-[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Model JSON](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/ontology/riskium-model.json)
-
-
-Reader **0.4.8** · documentary review **0.1.0** · [Source dossier](https://github.com/ArazSaieArasi3/riskium/blob/488db8a2336ffe963681e91144d7561e16bddded/documentation/0.4.8/concepts/RKM-C008.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C008.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/documentation/0.4.9/reader/RKM-C008.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/RKM-C008.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
