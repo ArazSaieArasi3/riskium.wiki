@@ -1,20 +1,15 @@
-# Purpose and scope
+# Scope and RiskCase identity
 
-> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+Riskium's domain is general risk knowledge, organized into eleven subdomains. Ecosystem and enterprise are intended application contexts; the pharmaceutical development material does not define the ontology's domain or establish operational validity at every scale.
 
-## Retained technical checkpoint
+A **RiskCase** is an identifiable risk item for analysis and tracking relative to objectives and context. Threat or opportunity depends on the stated perspective. Equal labels or scores do not establish identity. Several descriptions or register entries may concern one case. Documented continuity, split or merge decisions retain source references and lineage.
 
-The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+Formal organizational register acceptance is application-specific, not a universal existence condition. Each entry concerns one case; a case may have no entries. Context and objective constraints remain in the conceptual core. An incomplete explicit record can fail a selected data task without proving that the represented item cannot exist.
 
-Risk knowledge often mixes the subject under analysis with its records, possible scenarios, reported results and supporting sources. Riskium makes those subjects distinct so that information can be stored, interpreted and compared under declared conditions.
+The shared core preserves meanings and identity boundaries. A declared local profile may add approval, completeness, responsibility and authorization rules while keeping core identifiers and meanings stable. Ecosystem participants can retain their distinct objectives, contexts and local policies rather than treating one organization's acceptance as universal.
 
-A RiskCase is an identifiable subject of analysis and tracking. Several entries can record the same case, and several scenarios can concern it. An entry, a scenario specification and an actual occurrence are different entities. A description of a possible event does not establish its occurrence.
+[RiskCase dossier](RKM-X01) · [Use and profiles](Using-the-Model) · [Core/profile design decision](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/docs/design/semantic-core-and-application-profiles.md)
 
-The model separates an information artifact, an issued version and its expressed content. An issued payload remains historical; a later correction does not silently replace it. Assessment information needs the method, scale, dimension, basis, context and time justified for the particular task. Recorded responsibility does not establish a mandate; administrative closure does not establish risk cessation; a reported score is not automatically reproducible computation.
+---
 
-Riskium models risk knowledge. It does not prescribe a complete management lifecycle, establish regulatory compliance, predict losses or certify treatment effectiveness. Three heterogeneous phenomenon notions remain optional conceptual boundaries, and the local external anchor does not import an external ontology or resolve real-world identity.
-
-The [conceptual model](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/ontology/riskium-model.json), [original requirements](Requirements), [mapping review](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/owl-mapping-review.md) and [limits](Limitations) retain their separate authority and acceptance scopes.
-
-
-Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Scope.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Scope.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/0820e520984d1f9001c405b848a4d63961fc75da/tools/releases/v039/delivery/guides/Scope.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/guide/Scope.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
