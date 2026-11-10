@@ -1,18 +1,20 @@
-# Publication and verification
+# Publication and verified downloads
 
-The v0.3.8 package makes the model, current concept dictionary and manuscript-review evidence accessible in one source distribution. The verified publication banner and source record identify whether the package is prepared or actually published. A frozen receipt retains its prepublication phase after the later publication occurs.
+[Riskium v0.3.9](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.9) was published on 10 November 2026. It selects model 0.3.2, task profile 0.1.0 and reader 0.4.9. All six user-uploaded assets were independently downloaded from their public URLs and checked against their exact qualified source and checksums. Fifteen predecessor release inventories retain their original asset identities and digests.
 
-## Download and reproduce
+| Asset | Purpose |
+|---|---|
+| [Source archive](https://github.com/ArazSaieArasi3/riskium/releases/download/v0.3.9/riskium-v0.3.9-source.tar.gz) | This is the deterministic 2,091-file source distribution fixed to the qualified executable commit. |
+| [Source manifest](https://github.com/ArazSaieArasi3/riskium/releases/download/v0.3.9/source-manifest.json) | This binds archive paths and the complete source tree to the package. |
+| [Artifact versions](https://github.com/ArazSaieArasi3/riskium/releases/download/v0.3.9/artifact-versions.json) | This distinguishes six active components from 32 retained historical component references. |
+| [Freeze receipt](https://github.com/ArazSaieArasi3/riskium/releases/download/v0.3.9/freeze-receipt.json) | This records the package preparation and qualification bindings; its original preparation phase is retained. |
+| [Release notes](https://github.com/ArazSaieArasi3/riskium/releases/download/v0.3.9/release-notes.md) | These immutable notes describe the qualified package and its preparation boundary. The release page and publication receipt report the later publication event. |
+| [Checksums](https://github.com/ArazSaieArasi3/riskium/releases/download/v0.3.9/SHA256SUMS.txt) | This lists SHA-256 values for the other five assets without a circular self-checksum. |
 
-Obtain all six assets from the [exact release](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.8): `riskium-v0.3.8-source.tar.gz`, `source-manifest.json`, `artifact-versions.json`, `freeze-receipt.json`, `release-notes.md` and `SHA256SUMS.txt`. Verify all five payload checksums, extract the archive, then run its standard-library verifier with the exact source from the trusted publication. [Reproduction](Reproduce) provides commands.
+The source commit is `ce0baefa3495d1bc3b42f56ad578154d5bc4f178`; the actual qualifying/package run is [42776380967](https://github.com/ArazSaieArasi3/riskium/actions/runs/42776380967). Subsequent delivery commits maintain README/Wiki/Pages and append actual publication observations. They do not change the frozen six assets or the manuscript's scientific population.
 
-The six uploaded assets are distinct from GitHub's automatically generated source ZIP/tar files. Internal checksum agreement is not authenticity; compare the archive digest and source with a trusted publication. The public publication record follows qualification, draft verification and independent public downloads.
+[Reproduction](Reproduce) · [Publication receipt](https://github.com/ArazSaieArasi3/riskium/blob/main/evaluation/releases/v0.3.9/publication.json) · [Documentation history](https://arazsaiearasi3.github.io/riskium/versions/index.html) · [All GitHub releases — external history](https://github.com/ArazSaieArasi3/riskium/releases)
 
-## Separate roles
+---
 
-The model/OWL remain 0.3.1; SQL remains 0.9.0/schema 10. The historical manuscript component is 7.0.8; current author-held 7.2.3 has separate public review receipts. Its private Word/PDF and the private literature/case archives are not redistributed. No submission, conference acceptance, independent semantic rating or new dataset admission follows from source publication.
-
-Original releases, tags, assets and four frozen documentation snapshots are preserved. The current reader is maintained separately; cite a release or exact source for reproducibility. [Version roles](Artifact-Versions) and [remaining research](Work-Plan) identify the boundaries.
-
-
-Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Publication.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Publication.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/0820e520984d1f9001c405b848a4d63961fc75da/tools/releases/v039/delivery/guides/Publication.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/guide/Publication.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
