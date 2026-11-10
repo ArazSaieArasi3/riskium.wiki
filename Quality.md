@@ -1,27 +1,18 @@
-# Quality claims and limits
+# Ontology quality and supported evidence
 
-> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+Quality evidence is organized by verification, validation, evaluation, assessment and assurance roles. Each result binds its source, method, inputs and interpretation; these roles are complementary rather than interchangeable certificates.
 
-## Retained technical checkpoint
+| Evidence layer | Supported interpretation and boundary |
+|---|---|
+| Selected-source qualification. | Actual CI freshly matched all 20 predeclared successor expectations. This is evidence about the specified positive, negative and incomplete cases, not a whole-model correctness percentage. |
+| Native and logical checks. | The qualification recorded zero pinned exchange-schema errors, preservation of 596 SDK elements, OWL 2 DL acceptance and eight HermiT invocations with six satisfiable and two expected inconsistent controls. These check structural/logical commitments under the supplied inputs. |
+| Explicit-data checks. | Thirteen SHACL invocations included the deliberate approval-guard mutant. They check the declared data tasks and preserve unknown approval as unknown. |
+| SQL/RDF examples. | Bounded synthetic identity/history and evidence-use slices exercised selected relational/RDF behavior. They are not a full current SQL migration, PostgreSQL deployment or real-data validation. |
+| Package guards. | A separate 17-test packaging suite and independent six-asset reconstruction checked the package closure, checksums and provenance bindings. These are engineering checks, not semantic review ratings. |
+| Source/documentary interpretation. | Definitions, constraints and selected pattern decisions remain inspectable. Broader independent semantic review, normative alignments and semantic module COH/COP remain separately scoped research tasks. |
 
-The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+[Actual qualification and package CI](https://github.com/ArazSaieArasi3/riskium/actions/runs/42776380967) · [R1 outcome](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/evaluation/releases/v0.3.9/R1-outcome.md) · [R2a outcome](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/evaluation/releases/v0.3.9/R2a-outcome.md) · [Limitations](Limitations)
 
-The current evidence supports catalog integrity, selected bounded formal consequences, source-preserving retrieval and finite engineering contracts. It does not establish whole-ontology semantic correctness, universal standards compliance, full native mapping or organizational benefit.
+---
 
-## Assess the right population
-
-Historical HermiT remains **281 PASS and 14 NOT_RUN of 295**. Historical SHACL remains **341 scoped PASS, one PARTIAL and 17 NOT_RUN of 359**. Later source-backed, SQL and software tests retain their own input hashes and execution populations. Documentation and successful downloads add publication evidence, not new independent semantic judgments.
-
-The original synthetic CQ suite has 32 answer cases and eight query mutants; original independent population acceptance remains distinct from later finite CQ06–CQ08 source supplements. All 306 native IDs are accounted for, including 236 deferred mappings. Eleven source-local organizational admissions remain WITHHELD and independent ratings remain zero.
-
-## Current checkpoints
-
-- [Formalization](Formalization) preserves original statements, obligations, bounded accepted scopes and exclusions for all 25 clauses.
-- [Traceability](Traceability) explains 450 source-bound routes and actual paper dispositions.
-- [Database assurance](Database-Assurance) separates implemented SQL behavior from supplementary metadata and deferred native meaning.
-- [Work plan](Work-Plan) retains source/related-work, independent-review and deployment tasks.
-
-The [historical quality synthesis](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/quality/README.md) remains inspectable at its own dated checkpoint. Original owner/author acceptance concerns the declared bounded release scope and does not substitute for independent review or original MUST completion. No aggregate semantic-correctness percentage is reported.
-
-
-Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Quality.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Quality.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/0820e520984d1f9001c405b848a4d63961fc75da/tools/releases/v039/delivery/guides/Quality.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/guide/Quality.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
