@@ -1,36 +1,13 @@
 # Modeling decisions
 
-> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+The current source retains analytical case identity across its descriptions and administrative record states. Register membership and approval are local profile concerns. Documentary claims of responsibility are distinct from grounded responsibility relations; descriptions of vulnerabilities are distinct from their actual bearers and intrinsic conditions.
 
-## Retained technical checkpoint
+An EvidenceItem is contextual evidential participation. EvidenceUseRelator mediates it and a distinct EvidenceReferenceRole with explicit grounding, context and support/challenge/context purpose. An ordinary reference does not establish actual evidential use or make a claim true.
 
-The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+Generalization sets express declared common criteria. The two blanket mixed-criterion sets are removed, while all 67 subtype links are retained. The separate AgentKinds exclusivity remains; contextual roles are not made globally exclusive. The [set policy](Set-policy) gives the exact retained groups.
 
-## Cases, entries and scenarios
+[RiskCase](RKM-X01) · [EvidenceItem](RKM-C066) · [EvidenceUseRelator](RKM-C075) · [Reference participation](RKM-C076) · [Constraints](Constraints)
 
-Case identity persists across descriptions, reassessments and administrative record changes. Equal text or equal scores do not automatically merge cases. A change in subject or context may require an explicit identity review.
+---
 
-Entries document cases. Scenario specifications describe possibilities. Occurrences refer to actual phenomena and require their own evidence. These distinctions are preserved even when one source uses a shared everyday label.
-
-## Documentary identity
-
-An artifact, an issued version and expressed content have distinct identity roles. Issued payloads remain immutable; corrections create a new version and an explicit replacement relationship. Record time, reference time and validity time are different.
-
-## Results and comparison
-
-A supplied score is retained as reported unless the calculation has justified inputs and a pinned method. Equal values do not authorize comparison across incompatible scales, dimensions, contexts or versions. Missing information remains unknown.
-
-## Responsibility and workflow
-
-Assignment information can exist without an asserted actual mandate. Actual participants and mandate identity require evidence. A workflow label is interpreted under its declared scheme and rules; closure alone implies neither cessation nor treatment effectiveness.
-
-## Boundaries and dependence
-
-Heterogeneous real-world referents are optional boundaries. A vulnerability mode depends on one justified object bearer. A recorded claim about vulnerability is not itself an actual mode.
-
-## Current limits
-
-The native exchange now has official schema and SDK interoperability checks, preserved source fields and explicit generalization-set decisions. See the [native review](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/native-model-review.md) for its scope and legacy-tool limitations. A [bounded OWL mapping](https://github.com/ArazSaieArasi3/riskium/blob/58ff468ec4e8f3500ace6869601a25ea263c3d9f/evaluation/owl-mapping-review.md) and scoped HermiT/SHACL modules have executed. Complete semantic verification and independent semantic review remain open; the engineering evidence retains its documented scope.
-
-
-Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Decisions.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Decisions.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/0820e520984d1f9001c405b848a4d63961fc75da/tools/releases/v039/delivery/guides/Modeling-Decisions.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/guide/Modeling-Decisions.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
