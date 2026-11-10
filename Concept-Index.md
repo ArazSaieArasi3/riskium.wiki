@@ -1,10 +1,14 @@
 # Riskium concept dictionary
 
-Model **0.3.1** · **80 catalog concepts** in **11 subdomains** of one general organizational risk-knowledge domain. The imported foundational anchor `EXT-OBJECT` is outside this count. Each page is generated from the authoritative [model catalog](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/ontology/riskium-model.json); the pharmaceutical literature is a development case, not the ontology’s domain.
+Published scientific source **0.3.2** in package **v0.3.9**; reader **0.4.9**. Source SHA-256: `060357495ee9c35d11e58ff9cf82bb7e64d88f1aa135a70c50966b44522226cb`.
 
-[Subdomain purposes and relationships](Subdomains) · [Package relationship map](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/diagrams/subdomain-relationships.svg) · [Exact matrix](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/diagrams/subdomain-relationships-matrix.svg) · [Current reader](https://arazsaiearasi3.github.io/riskium/current/index.html) · [Wiki](https://github.com/ArazSaieArasi3/riskium/wiki)
+This source-bound reader covers **82 catalog concepts in eleven subdomains**, plus **one separately indexed external anchor**. Riskium has one general risk-knowledge domain; pharmaceutical material is a development case. The earlier eighty-concept dictionary remains available with its original source binding.
 
-Concept status: the source records an authored definition and bounded verification status. No term-specific external definition or standards equivalence is inferred merely from a general reference. [Source register](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/references/README.md) and [evidence limits](https://github.com/ArazSaieArasi3/riskium/blob/20b2983352d2a6491600fcdbd765259d3da456c2/evaluation/quality/README.md) explain the inspected portions and unresolved validation.
+[All concepts](Concept-Index) · [Subdomains](Subdomains) · [Relations](Relations) · [Inheritance](Generalizations) · [Constraints](Constraints) · [Set policy](Set-policy)
+
+[Rebuildable source recipe](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/tools/releases/v039/source.py) · [Export contract](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/ontology/0.3.2/source-contract.json) · [Structural binding](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/documentation/0.4.9/reader/structural-binding.json)
+
+[Subdomain matrix](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/documentation/0.4.9/reader/Subdomain-matrix.svg) · [Earlier selected evidence fragment](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/evaluation/manuscript-review/v7.2.3/issue93-integration/evidence-fragment.svg)
 
 ## D01 · Risk Phenomena
 
@@ -58,7 +62,7 @@ Preserve administrative history while keeping it distinct from real-world risk c
 
 Preserve provenance and prevent an evidence link from automatically endorsing a claim.
 
-[Evidence Reference](RKM-C065) · [Evidence Item](RKM-C066)
+[Evidence Reference](RKM-C065) · [Evidence Item](RKM-C066) · [Evidence Use Relator](RKM-C075) · [Evidence Reference Role](RKM-C076)
 
 ## D10 · Risk Monitoring
 
@@ -72,6 +76,10 @@ Preserve decision context and source-specific meanings without modeling a comple
 
 [Risk Criteria](RKM-C072) · [Risk Appetite Statement](RKM-C073) · [Risk Tolerance Statement](RKM-C074) · [Objective Reference](RKM-X02)
 
+## External anchor
 
+[External Object](EXT-OBJECT)
 
-[Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/index.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
+---
+
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/documentation/0.4.9/reader/README.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/concepts/index.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
