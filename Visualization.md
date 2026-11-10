@@ -1,32 +1,13 @@
-# Read the model through its different views
+# Visualization and source inspection
 
-> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+Use the [current subdomain matrix](https://arazsaiearasi3.github.io/riskium/current/concepts/Subdomain-matrix.svg) and [subdomain descriptions](Subdomains) for the eleven subdomains and their association structure. The [association index](Relations), [inheritance index](Generalizations), [constraints](Constraints) and [set policy](Set-policy) expose distinct structural relationships rather than treating every connecting line as one kind of relation.
 
-## Retained technical checkpoint
+The current formal artifacts are the [native OntoUML exchange](https://arazsaiearasi3.github.io/riskium/current/source/riskium.ontouml.json), [OWL/Turtle](https://arazsaiearasi3.github.io/riskium/current/source/riskium.owl.ttl) and [authored catalog](https://arazsaiearasi3.github.io/riskium/current/source/riskium-model.json). The complete dictionary offers one page per concept with its definition, identity basis, direct relationships and source references.
 
-The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+The retained [WebVOWL](https://arazsaiearasi3.github.io/riskium/current/webvowl/index.html), [WIDOCO](https://arazsaiearasi3.github.io/riskium/current/widoco/index-en.html) and [native graphical reference](https://arazsaiearasi3.github.io/riskium/current/reference/native/index.html) are historical **model 0.3.1** views, explicitly labeled as such. They are not presented as regenerated visualizations of 0.3.2. Use the current formal files or dictionary to inspect the successor repairs.
 
-The conceptual reference, OWL reference and graph answer different questions. Use the conceptual catalog to understand meaning, the formal reference to inspect asserted commitments, and the graph to follow selected connections. None replaces the semantic source.
+The earlier selected evidence fragment remains a [source-bound local view](https://github.com/ArazSaieArasi3/riskium/blob/ce0baefa3495d1bc3b42f56ad578154d5bc4f178/evaluation/manuscript-review/v7.2.3/issue93-integration/evidence-fragment.svg), not a substitute for the complete model.
 
-## Conceptual diagrams and lookup
+---
 
-The [diagram directory](https://arazsaiearasi3.github.io/riskium/current/reference/diagrams/index.html) links the selected and complete conceptual views. Begin with the selected diagram to follow the central distinctions; open the original SVG to zoom into labels. The complete diagram includes the full catalog and optional boundary concepts.
-
-The [term directory](https://arazsaiearasi3.github.io/riskium/current/reference/search.html) searches concept, relation and constraint labels, identifiers and definitions. Results link to the conceptual reference and, where the term belongs to the bounded export, its OWL declaration and text neighborhood.
-
-## WIDOCO reference
-
-The [WIDOCO reference](https://arazsaiearasi3.github.io/riskium/current/widoco/index-en.html) retains the generated class/property descriptions and asserted axioms. Authored sections explain the export's scope, OWL interpretation, namespace declarations and evidence. Local filtering supports lookup; in-page term links remain available without JavaScript.
-
-The original Turtle is preserved byte for byte. RDF/XML, JSON-LD and N-Triples downloads are checked for graph isomorphism. This establishes agreement of the serializations, not semantic correctness.
-
-## WebVOWL and the text alternative
-
-The [WebVOWL graph](https://arazsaiearasi3.github.io/riskium/current/webvowl/index.html) is deployed. It starts with a selected concept and its immediate asserted connections. Search for a class or relation to read its definition, switch to the complete projection when needed, or use fit, zoom and layout controls. The layout pauses after settling; moving the view does not edit the ontology.
-
-The fixed projection contains 78 named classes, 127 object properties and 66 named subclass links. It represents 808 of 2,087 RDF statements; 1,279 remain outside this view, including anonymous expressions and other axioms. The [coverage inventory](https://arazsaiearasi3.github.io/riskium/current/webvowl/coverage.json) lists omissions. A neighborhood is a further visible subset of this projection. No causal, SHACL, SQL or complete OntoUML interpretation follows from its edges.
-
-The [text explorer](https://arazsaiearasi3.github.io/riskium/current/explore/index.html) follows asserted parents, children, domains and ranges without requiring JavaScript. It provides a reading and keyboard alternative to the canvas. Neither explorer infers new facts, uploads an ontology or queries a remote conversion service.
-
-
-Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Visualization.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Visualization.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/0820e520984d1f9001c405b848a4d63961fc75da/tools/releases/v039/delivery/guides/Visualization.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/guide/Visualization.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
