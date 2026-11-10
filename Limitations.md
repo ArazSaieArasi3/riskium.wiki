@@ -1,34 +1,13 @@
-# Scope and limitations
+# Limitations and interpretation
 
-> Reader 0.4.7 accompanies the v0.3.8 source package. Model/OWL remain 0.3.1 and SQL remains 0.9.0/schema 10. The current author-held manuscript is 7.2.3; its public receipt records ten pages and 36 references. Release status is established by the separate publication record.
+Riskium is a developing ontology for ecosystem and enterprise risk knowledge. The current artifact has source-bound engineering evidence for selected structural, logical, data-task and packaging behavior. It does not establish independent whole-model semantic accuracy, optimal semantic modularization or successful use across every organizational scale.
 
-## Retained technical checkpoint
+The pharmaceutical literature and derived records provide a development context. Historical candidate/admission judgments retain their own profile; they are not evidence of current operational adoption. Bounded synthetic SQLite/RDF slices do not constitute full model-to-database coverage, production performance or PostgreSQL deployment.
 
-The following technical material retains its original 0.4.5 wording, source links and dated populations. Its references to manuscript 7.0.8 or earlier releases describe those checkpoints, not the current article or an extra validation claim. [Current artifact roles](Artifact-Versions), [publication](Publication) and [work plan](Work-Plan) distinguish them.
+The documentary source review is useful context, not a universal equivalence or standards certification. Broader expert assessment, curated source alignments and application evaluations retain their separate research plans. These limits do not erase the implemented identities, projections and tested cases; they define the evidence currently available for them.
 
-Assessment selection is included in **v0.3.6**. Choosing a version records an application decision, not its validity, comparability or authority. The six original reader criteria were accepted in the [R4 agent editorial/rendered review](https://github.com/ArazSaieArasi3/riskium/issues/61#issuecomment-6505377948); that is not an independent expert study. This maintained reader's actual channel and rendering observations have their own [verification record](https://github.com/ArazSaieArasi3/riskium/issues/63).
+[Quality evidence](Quality) · [Open research](Work-Plan)
 
-Riskium's published **[v0.3.7 package](https://github.com/ArazSaieArasi3/riskium/releases/tag/v0.3.7)** supports a bounded conceptual model and selected formal, data and software checks. Successful software tests, source agreement and readable documentation do not establish whole-model semantic correctness or operational readiness.
+---
 
-## Semantic and implementation limits
-
-The bounded OWL export excludes optional boundaries and their bridges and does not encode every native OntoUML rule. Native exchange/schema/SDK checks are not a full native-language or independent interpretation certificate. Historical HermiT and SHACL results retain their partial and unexecuted obligations.
-
-Public SQL implements selected storage/native-export/subclause mappings and documentary lifecycle behavior. All 306 native IDs have recorded dispositions; **236 mappings remain deferred**, and fourteen source/scenario/evidence routes are partial. Documentary provenance, actors and contexts do not establish truth, occurrence, authorization or corroboration.
-
-Reinstatement, broader assertions, formulas, workflow, full temporal rules, PostgreSQL/private migration and real operational acceptance remain open. The internal Python API is not a deployed HTTP service. See [database assurance](Database-Assurance) for implemented behavior and its limits.
-
-## Empirical and paper limits
-
-All **eleven organizational case admissions remain WITHHELD**. Independent semantic ratings remain **zero**. Source preservation and arithmetic fidelity do not establish independent RiskCases, calibrated prediction, generalization to held-out data or organizational benefits.
-
-The approved manuscript **7.0.8** has been checked against its actual Word/PDF baseline. Later SQL executions remain outside its evaluated claims. The engineering release does not imply article publication, a DOI or conference acceptance. [Paper alignment](Traceability) identifies the retained and withdrawn claim dispositions.
-
-## Documentation and future work
-
-Documentation **0.4.5** updates status and reading paths for the existing release. Four frozen snapshots and all prior source-release assets remain unchanged. Current Wiki and Pages are maintained conveniences; cite an exact release or commit for reproducibility.
-
-Research/submission readiness still needs adequate source and related-work evidence, supported cases and independent scrutiny, a final manuscript/reproduction package, and venue/coauthor decisions. [The work plan](Work-Plan) explains these priorities without assigning a submission date.
-
-
-Reader **0.4.7** · Published source v0.3.8 · [Explanatory source](https://github.com/ArazSaieArasi3/riskium/blob/4c31bd1dbe7f1e17c6f04543290488bc9d1ab0f1/documentation/0.4.7/guides/Limitations.md) · [Equivalent Pages guide](https://arazsaiearasi3.github.io/riskium/current/guide/Limitations.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Concept index](Concept-Index)
+Package v0.3.9 · scientific model 0.3.2 · task profile 0.1.0 · reader 0.4.9 · [Source](https://github.com/ArazSaieArasi3/riskium/blob/0820e520984d1f9001c405b848a4d63961fc75da/tools/releases/v039/delivery/guides/Limitations.md) · [Equivalent Pages page](https://arazsaiearasi3.github.io/riskium/current/guide/Limitations.html) · [Repository](https://github.com/ArazSaieArasi3/riskium) · [Wiki Home](Home)
